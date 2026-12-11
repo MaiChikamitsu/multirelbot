@@ -1,0 +1,541 @@
+﻿experiment,run,method,index,pair,prediction,human,respondent,target,label
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,-0.7,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,-0.3,9006,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,-0.5,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.1,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.0,9008,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.7,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,-0.3,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,-0.1,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.4,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,-0.2,9007,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.5,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,-0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.2,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.3,9009,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,-0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,-0.2,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.6,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,0.3,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.0,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.5,9010,individual,動画版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.0,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,0.3,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,-0.2,9001,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.0,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.2,9000,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.0,9004,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,0.0,9003,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-B,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-B,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-B,1.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,B-C,0.0,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,B-C,0.0,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,B-C,0.0,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,B-C,0.5,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,B-C,0.5,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,B-C,0.5,0.2,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,1,A-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,1,A-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,1,A-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,1,A-C,0.3,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,1,A-C,0.3,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,1,A-C,0.3,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-B,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-B,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-B,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-B,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,B-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,B-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,B-C,0.0,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,B-C,0.3,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,B-C,0.4,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,B-C,0.38888888888888884,0.0,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,2,A-C,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,2,A-C,1.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,2,A-C,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,2,A-C,0.5,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,2,A-C,0.4,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,2,A-C,0.44285714285714284,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-B,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-B,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-B,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-B,0.2,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-B,0.3333333333333333,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-B,0.3382716049382716,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,B-C,0.0,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,B-C,1.0,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,B-C,0.0,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,B-C,0.7,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,B-C,0.5,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,B-C,0.5163934426229507,0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Interaction Frequency,3,A-C,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Stance-based,3,A-C,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,Sentiment-based,3,A-C,0.0,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM-only,3,A-C,0.1,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,LLM + SMA,3,A-C,0.3,-0.1,9002,individual,文字版
+muzintou_ari,20261101_150118_378370,MAVeRD,3,A-C,0.337037037037037,-0.1,9002,individual,文字版

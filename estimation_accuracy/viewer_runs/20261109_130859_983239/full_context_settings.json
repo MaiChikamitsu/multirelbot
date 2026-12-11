@@ -1,0 +1,8 @@
+{
+  "step": 6,
+  "num_trials": 5,
+  "reference_mode": "window",
+  "window_size": 6,
+  "reference": "recent window",
+  "aggregation": "mean after per-trial MAVeRD; any missing trial leaves aggregate missing"
+}

@@ -1,5 +1,7 @@
 # 人の回答3グループの比較
 
+`human_rating_distribution.html` では個々の回答を1点ずつ表示し、横方向だけをずらして同じ値の重なりを軽減します。縦の座標は元の値のままです。箱は中央50%（包含型の四分位点）、中央値と最小〜最大も表示します。グループ平均同士の散布図は会話・ペア・評定番号が同じ点だけを対応させ、異なる個人間の架空の対応を作りません。合算と会話別を表示し、元の個人回答を `human_rating_raw_points.csv` に保存します。
+
 ページ先頭に会話別の4種類の比較図を表示します。①平均評価の高さ（点）、②同じ時点の回答者間標準偏差の平均（棒）、③グループ平均同士のピアソン相関（正負の棒）、④グループ平均同士のMAE（棒）です。数値一覧とペア別の詳細は折りたたみ表示です。SDとMAEの軸上限は両会話を通して共通にし、相関と平均評価は−1〜＋1に固定します。
 
 `python3 analyze_relations.py --config analysis_config.example.json` で `estimation_accuracy/questionnaire_analysis/human_group_report.html` と5つの `human_group_*.csv` を更新します。分析ファイル一覧・相関一覧・各実行のレポートから開けます。

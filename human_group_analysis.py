@@ -209,6 +209,7 @@ def render_report(out, data, humans, observers):
         '<style>body{font:16px system-ui;max-width:1300px;margin:32px auto;padding:0 18px;color:#182335}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:9px;border:1px solid #dce2ea;white-space:nowrap}th{background:#eef2f7}.table-scroll{overflow-x:auto}svg{width:100%;height:auto}section{margin:45px 0}details{margin:20px 0}p{line-height:1.7}a{color:#2457bb}</style>',
         '<p><a href="report.html">分析ファイル一覧へ</a> ／ <a href="correlation_report.html">システムとの相関比較へ</a></p>',
         '<h1>文字版・動画版・実験参加者版の比較</h1>',
+        '<p><a href="human_rating_distribution.html">個々の回答の分布図・3グループ同士の散布図を見る →</a></p>',
         '<p><a href="correlation_report.html#scatter-correlations">システムと3グループの相関の散布図（全ペアまとめ）を見る →</a></p>',
         '<p><a href="correlation_report.html#combined-comparison">AI＋無人島を合わせた3手法の散布図・相関・MAEを見る →</a></p>',
         '<style>.visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.visual-card{border:1px solid #dce2ea;border-radius:12px;padding:18px}.visual-card h4{font-size:19px;margin:0 0 10px}.visual-card p{min-height:70px;margin:0;font-size:15px}@media(max-width:1000px){.visual-grid{grid-template-columns:1fr}}</style>',
@@ -287,4 +288,6 @@ def build_report(out, humans, observers, correlation, ranks, write_csv):
     for key, rows in data.items():
         write_csv(out/('human_group_'+key+'.csv'),rows)
     render_report(out,data,humans,observers)
+    from human_rating_distributions import render_distribution_page
+    render_distribution_page(out,humans,observers,data['points'],correlation,ranks,write_csv)
     return data

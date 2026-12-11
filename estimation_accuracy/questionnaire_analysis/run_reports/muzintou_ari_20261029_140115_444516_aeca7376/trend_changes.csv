@@ -1,0 +1,1369 @@
+﻿experiment,run,method,pair,target,respondent,from_index,index,system_change,human_change,change_absolute_error,system_direction,human_direction,direction_match
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,3,4,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,4,5,0.0,-0.8,0.8,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,5,6,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,6,7,0.0,-0.8999999999999999,0.8999999999999999,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,7,8,0.0,1.2,1.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,9,10,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,10,11,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,11,12,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,14,15,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,15,16,0.0,1.2000000000000002,1.2000000000000002,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,17,18,0.0,-0.7,0.7,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,1,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,4,5,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,6,7,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,7,8,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,8,9,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,10,11,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,14,15,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,15,16,0.0,0.10000000000000003,0.10000000000000003,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,17,18,0.0,0.19999999999999996,0.19999999999999996,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,18,19,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,2,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,2,3,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,3,4,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,4,5,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,5,6,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,6,7,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,8,9,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,10,11,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,11,12,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,12,13,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,14,15,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,15,16,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,16,17,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,17,18,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,individual,3,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,1,2,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,2,3,0.0,-0.16666666666666669,0.16666666666666669,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,3,4,0.0,0.3666666666666667,0.3666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,4,5,0.0,-0.26666666666666666,0.26666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,5,6,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,6,7,0.0,-0.43333333333333335,0.43333333333333335,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,7,8,0.0,0.43333333333333335,0.43333333333333335,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,8,9,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,9,10,0.0,-0.16666666666666666,0.16666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,10,11,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,12,13,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,13,14,0.0,0.16666666666666663,0.16666666666666663,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,14,15,0.0,-0.6333333333333333,0.6333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,15,16,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,16,17,0.0,0.06666666666666665,0.06666666666666665,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,17,18,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,18,19,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-B,mean,all,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,1,2,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,2,3,0.0,0.19999999999999996,0.19999999999999996,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,3,4,0.0,-1.2,1.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,4,5,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,5,6,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,6,7,0.0,0.7000000000000001,0.7000000000000001,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,7,8,0.0,-0.20000000000000007,0.20000000000000007,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,8,9,0.0,-1.1,1.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,9,10,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,10,11,0.0,-0.7,0.7,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,11,12,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,14,15,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,15,16,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,16,17,0.0,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,17,18,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,1,19,20,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,4,5,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,6,7,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,7,8,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,8,9,0.0,-0.19999999999999998,0.19999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,9,10,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,10,11,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,11,12,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,14,15,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,15,16,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,17,18,0.0,0.10000000000000003,0.10000000000000003,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,18,19,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,2,19,20,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,1,2,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,3,4,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,4,5,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,5,6,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,6,7,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,8,9,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,9,10,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,10,11,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,13,14,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,14,15,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,15,16,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,16,17,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,17,18,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,individual,3,19,20,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,2,3,0.0,-0.06666666666666668,0.06666666666666668,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,3,4,0.0,-0.4333333333333333,0.4333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,4,5,0.0,0.1333333333333333,0.1333333333333333,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,5,6,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,6,7,0.0,0.43333333333333335,0.43333333333333335,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,7,8,0.0,-0.06666666666666671,0.06666666666666671,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,8,9,0.0,-0.6,0.6,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,9,10,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,10,11,0.0,-0.33333333333333337,0.33333333333333337,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,13,14,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,14,15,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,15,16,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,16,17,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,17,18,0.0,0.2666666666666667,0.2666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,18,19,0.0,-0.23333333333333336,0.23333333333333336,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,A-C,mean,all,19,20,0.0,-0.16666666666666663,0.16666666666666663,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,1,2,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,2,3,0.0,-1.5,1.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,3,4,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,4,5,0.0,1.1,1.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,5,6,0.0,0.20000000000000007,0.20000000000000007,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,6,7,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,7,8,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,9,10,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,10,11,0.0,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,14,15,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,15,16,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,16,17,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,17,18,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,18,19,0.0,-0.6,0.6,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,1,19,20,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,3,4,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,4,5,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,5,6,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,6,7,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,7,8,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,9,10,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,10,11,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,11,12,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,12,13,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,14,15,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,15,16,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,17,18,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,18,19,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,2,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,2,3,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,4,5,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,6,7,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,7,8,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,10,11,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,11,12,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,12,13,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,13,14,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,14,15,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,15,16,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,17,18,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,individual,3,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,1,2,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,2,3,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,3,4,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,4,5,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,5,6,0.0,0.1666666666666667,0.1666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,6,7,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,7,8,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,10,11,0.0,-0.4666666666666667,0.4666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,11,12,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,12,13,0.0,0.06666666666666665,0.06666666666666665,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,13,14,0.0,0.13333333333333336,0.13333333333333336,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,14,15,0.0,-0.13333333333333336,0.13333333333333336,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,15,16,0.0,-0.06666666666666665,0.06666666666666665,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,16,17,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,17,18,0.0,0.23333333333333334,0.23333333333333334,0,1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,18,19,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Interaction Frequency,B-C,mean,all,19,20,0.0,0.06666666666666668,0.06666666666666668,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,2,3,2.7755575615628914e-17,0.0,2.7755575615628914e-17,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,3,4,0.06666666666666662,1.0,0.9333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,4,5,0.03333333333333338,-0.8,0.8333333333333335,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,5,6,0.09999999999999992,0.6,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,6,7,-0.09999999999999998,-0.8999999999999999,0.7999999999999999,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,7,8,0.06666666666666671,1.2,1.1333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,8,9,-0.06666666666666671,0.0,0.06666666666666671,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,9,10,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,10,11,-0.033333333333333326,0.5,0.5333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,11,12,-0.1,-0.5,0.4,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,14,15,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,15,16,0.03333333333333338,1.2000000000000002,1.1666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,16,17,-0.06666666666666671,0.0,0.06666666666666671,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,17,18,0.06666666666666671,-0.7,0.7666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,18,19,0.06666666666666662,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,1,19,20,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,2,3,2.7755575615628914e-17,-0.2,0.20000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,3,4,0.06666666666666662,-0.3,0.3666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,4,5,0.03333333333333338,0.09999999999999998,0.0666666666666666,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,5,6,0.09999999999999992,0.0,0.09999999999999992,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,6,7,-0.09999999999999998,-0.09999999999999998,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,7,8,0.06666666666666671,0.3,0.23333333333333328,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,8,9,-0.06666666666666671,0.4,0.46666666666666673,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,10,11,-0.033333333333333326,0.3,0.3333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,11,12,-0.1,-0.09999999999999998,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,14,15,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,15,16,0.03333333333333338,0.10000000000000003,0.06666666666666665,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,16,17,-0.06666666666666671,0.0,0.06666666666666671,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,17,18,0.06666666666666671,0.19999999999999996,0.13333333333333325,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,18,19,0.06666666666666662,0.0,0.06666666666666662,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,2,19,20,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,2,3,2.7755575615628914e-17,-0.3,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,3,4,0.06666666666666662,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,4,5,0.03333333333333338,-0.10000000000000003,0.13333333333333341,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,5,6,0.09999999999999992,-0.3,0.3999999999999999,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,6,7,-0.09999999999999998,-0.3,0.2,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,7,8,0.06666666666666671,-0.2,0.2666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,8,9,-0.06666666666666671,0.5,0.5666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,10,11,-0.033333333333333326,-0.2,0.16666666666666669,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,11,12,-0.1,0.30000000000000004,0.4,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,12,13,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,14,15,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,15,16,0.03333333333333338,0.2,0.16666666666666663,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,16,17,-0.06666666666666671,0.2,0.2666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,17,18,0.06666666666666671,-0.4,0.46666666666666673,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,18,19,0.06666666666666662,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,individual,3,19,20,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,1,2,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,2,3,2.7755575615628914e-17,-0.16666666666666669,0.1666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,3,4,0.06666666666666662,0.3666666666666667,0.30000000000000004,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,4,5,0.03333333333333338,-0.26666666666666666,0.30000000000000004,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,5,6,0.09999999999999992,0.09999999999999998,5.551115123125783e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,6,7,-0.09999999999999998,-0.43333333333333335,0.33333333333333337,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,7,8,0.06666666666666671,0.43333333333333335,0.36666666666666664,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,8,9,-0.06666666666666671,0.3,0.3666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,9,10,0.0,-0.16666666666666666,0.16666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,10,11,-0.033333333333333326,0.19999999999999998,0.2333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,11,12,-0.1,-0.09999999999999998,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,12,13,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,13,14,0.0,0.16666666666666663,0.16666666666666663,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,14,15,0.0,-0.6333333333333333,0.6333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,15,16,0.03333333333333338,0.5,0.4666666666666666,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,16,17,-0.06666666666666671,0.06666666666666665,0.13333333333333336,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,17,18,0.06666666666666671,-0.3,0.3666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,18,19,0.06666666666666662,0.26666666666666666,0.20000000000000004,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-B,mean,all,19,20,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,1,2,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,2,3,-0.06666666666666668,0.19999999999999996,0.2666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,3,4,0.0,-1.2,1.2,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,4,5,-0.06666666666666665,0.5,0.5666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,5,6,0.06666666666666665,0.1,0.033333333333333354,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,6,7,0.06666666666666668,0.7000000000000001,0.6333333333333334,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,7,8,-0.033333333333333326,-0.20000000000000007,0.16666666666666674,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,8,9,-0.033333333333333354,-1.1,1.0666666666666667,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,9,10,-0.03333333333333327,0.6,0.6333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,10,11,0.16666666666666666,-0.7,0.8666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,11,12,0.06666666666666665,0.7,0.6333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,12,13,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,13,14,-0.06666666666666665,0.5,0.5666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,14,15,-5.551115123125783e-17,-0.5,0.49999999999999994,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,15,16,0.1333333333333333,0.4,0.2666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,16,17,5.551115123125783e-17,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,17,18,-0.03333333333333338,0.3,0.33333333333333337,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,18,19,-0.09999999999999998,-0.3,0.2,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,1,19,20,0.06666666666666671,-0.30000000000000004,0.36666666666666675,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,2,3,-0.06666666666666668,-0.2,0.13333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,4,5,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,5,6,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,6,7,0.06666666666666668,0.2,0.13333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,7,8,-0.033333333333333326,0.19999999999999998,0.2333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,8,9,-0.033333333333333354,-0.19999999999999998,0.16666666666666663,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,9,10,-0.03333333333333327,-0.2,0.16666666666666674,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,10,11,0.16666666666666666,0.0,0.16666666666666666,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,11,12,0.06666666666666665,0.09999999999999998,0.033333333333333326,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,12,13,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,13,14,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,14,15,-5.551115123125783e-17,0.0,5.551115123125783e-17,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,15,16,0.1333333333333333,0.0,0.1333333333333333,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,16,17,5.551115123125783e-17,0.0,5.551115123125783e-17,0,0,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,17,18,-0.03333333333333338,0.10000000000000003,0.13333333333333341,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,18,19,-0.09999999999999998,-0.10000000000000003,5.551115123125783e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,2,19,20,0.06666666666666671,-0.09999999999999998,0.16666666666666669,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,1,2,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,2,3,-0.06666666666666668,-0.2,0.13333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,3,4,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,4,5,-0.06666666666666665,-0.10000000000000003,0.03333333333333338,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,5,6,0.06666666666666665,-0.3,0.36666666666666664,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,6,7,0.06666666666666668,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,7,8,-0.033333333333333326,-0.2,0.16666666666666669,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,8,9,-0.033333333333333354,-0.5,0.4666666666666667,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,9,10,-0.03333333333333327,0.19999999999999998,0.23333333333333325,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,10,11,0.16666666666666666,-0.30000000000000004,0.4666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,11,12,0.06666666666666665,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,12,13,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,13,14,-0.06666666666666665,0.1,0.16666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,14,15,-5.551115123125783e-17,-0.4,0.39999999999999997,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,15,16,0.1333333333333333,0.09999999999999998,0.033333333333333326,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,16,17,5.551115123125783e-17,-0.2,0.20000000000000007,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,17,18,-0.03333333333333338,0.4,0.4333333333333334,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,18,19,-0.09999999999999998,-0.3,0.2,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,individual,3,19,20,0.06666666666666671,-0.10000000000000003,0.16666666666666674,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,2,3,-0.06666666666666668,-0.06666666666666668,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,3,4,0.0,-0.4333333333333333,0.4333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,4,5,-0.06666666666666665,0.1333333333333333,0.19999999999999996,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,5,6,0.06666666666666665,-0.06666666666666667,0.1333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,6,7,0.06666666666666668,0.43333333333333335,0.3666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,7,8,-0.033333333333333326,-0.06666666666666671,0.03333333333333338,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,8,9,-0.033333333333333354,-0.6,0.5666666666666667,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,9,10,-0.03333333333333327,0.19999999999999998,0.23333333333333325,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,10,11,0.16666666666666666,-0.33333333333333337,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,11,12,0.06666666666666665,0.4,0.33333333333333337,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,12,13,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,13,14,-0.06666666666666665,0.2,0.26666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,14,15,-5.551115123125783e-17,-0.3,0.29999999999999993,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,15,16,0.1333333333333333,0.16666666666666666,0.033333333333333354,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,16,17,5.551115123125783e-17,-0.4,0.4000000000000001,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,17,18,-0.03333333333333338,0.2666666666666667,0.3000000000000001,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,18,19,-0.09999999999999998,-0.23333333333333336,0.1333333333333334,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,A-C,mean,all,19,20,0.06666666666666671,-0.16666666666666663,0.23333333333333334,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,1,2,0.04999999999999999,1.0,0.95,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,2,3,0.11666666666666664,-1.5,1.6166666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,3,4,-0.09999999999999992,0.0,0.09999999999999992,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,4,5,0.03333333333333327,1.1,1.0666666666666669,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,5,6,-0.19999999999999998,0.20000000000000007,0.4,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,6,7,0.19999999999999998,-1.4,1.5999999999999999,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,7,8,-0.16666666666666666,0.7,0.8666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,8,9,0.033333333333333354,0.0,0.033333333333333354,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,9,10,-0.13333333333333333,0.6,0.7333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,10,11,0.09999999999999998,-1.0,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,11,12,-0.06666666666666665,0.4,0.4666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,12,13,0.13333333333333333,0.0,0.13333333333333333,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,13,14,-0.033333333333333326,0.5,0.5333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,14,15,0.033333333333333326,-0.3,0.3333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,15,16,-0.09999999999999995,-0.09999999999999998,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,16,17,-0.03333333333333338,-0.1,0.06666666666666662,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,17,18,0.1,0.4,0.30000000000000004,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,18,19,0.06666666666666665,-0.6,0.6666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,1,19,20,0.10000000000000003,0.2,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,1,2,0.04999999999999999,-0.5,0.55,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,2,3,0.11666666666666664,0.0,0.11666666666666664,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,3,4,-0.09999999999999992,0.3,0.3999999999999999,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,4,5,0.03333333333333327,0.1,0.06666666666666674,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,5,6,-0.19999999999999998,0.30000000000000004,0.5,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,6,7,0.19999999999999998,0.0,0.19999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,7,8,-0.16666666666666666,0.0,0.16666666666666666,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,8,9,0.033333333333333354,0.0,0.033333333333333354,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,9,10,-0.13333333333333333,0.2,0.33333333333333337,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,10,11,0.09999999999999998,0.0,0.09999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,11,12,-0.06666666666666665,0.0,0.06666666666666665,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,12,13,0.13333333333333333,0.09999999999999998,0.033333333333333354,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,13,14,-0.033333333333333326,0.0,0.033333333333333326,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,14,15,0.033333333333333326,0.0,0.033333333333333326,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,15,16,-0.09999999999999995,-0.09999999999999998,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,16,17,-0.03333333333333338,0.0,0.03333333333333338,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,17,18,0.1,0.0,0.1,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,18,19,0.06666666666666665,0.0,0.06666666666666665,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,2,19,20,0.10000000000000003,0.0,0.10000000000000003,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,1,2,0.04999999999999999,0.0,0.04999999999999999,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,2,3,0.11666666666666664,0.3,0.18333333333333335,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,3,4,-0.09999999999999992,-0.3,0.20000000000000007,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,4,5,0.03333333333333327,0.0,0.03333333333333327,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,5,6,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,6,7,0.19999999999999998,-0.1,0.3,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,7,8,-0.16666666666666666,0.1,0.26666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,8,9,0.033333333333333354,0.0,0.033333333333333354,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,9,10,-0.13333333333333333,0.4,0.5333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,10,11,0.09999999999999998,-0.4,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,11,12,-0.06666666666666665,0.1,0.16666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,12,13,0.13333333333333333,0.1,0.033333333333333326,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,13,14,-0.033333333333333326,-0.1,0.06666666666666668,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,14,15,0.033333333333333326,-0.1,0.13333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,15,16,-0.09999999999999995,0.0,0.09999999999999995,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,16,17,-0.03333333333333338,0.0,0.03333333333333338,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,17,18,0.1,0.3,0.19999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,18,19,0.06666666666666665,-0.3,0.36666666666666664,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,individual,3,19,20,0.10000000000000003,0.0,0.10000000000000003,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,1,2,0.04999999999999999,0.16666666666666666,0.11666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,2,3,0.11666666666666664,-0.4,0.5166666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,3,4,-0.09999999999999992,0.0,0.09999999999999992,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,4,5,0.03333333333333327,0.4,0.36666666666666675,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,5,6,-0.19999999999999998,0.1666666666666667,0.3666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,6,7,0.19999999999999998,-0.5,0.7,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,7,8,-0.16666666666666666,0.26666666666666666,0.43333333333333335,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,8,9,0.033333333333333354,0.0,0.033333333333333354,1,0,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,9,10,-0.13333333333333333,0.4,0.5333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,10,11,0.09999999999999998,-0.4666666666666667,0.5666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,11,12,-0.06666666666666665,0.16666666666666666,0.2333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,12,13,0.13333333333333333,0.06666666666666665,0.06666666666666668,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,13,14,-0.033333333333333326,0.13333333333333336,0.16666666666666669,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,14,15,0.033333333333333326,-0.13333333333333336,0.16666666666666669,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,15,16,-0.09999999999999995,-0.06666666666666665,0.0333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,16,17,-0.03333333333333338,-0.033333333333333326,5.551115123125783e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,17,18,0.1,0.23333333333333334,0.13333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,18,19,0.06666666666666665,-0.30000000000000004,0.3666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM + SMA,B-C,mean,all,19,20,0.10000000000000003,0.06666666666666668,0.033333333333333354,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,3,4,0.2,1.0,0.8,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,4,5,-0.10000000000000003,-0.8,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,5,6,0.2,0.6,0.39999999999999997,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,6,7,-0.4,-0.8999999999999999,0.4999999999999999,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,7,8,0.4,1.2,0.7999999999999999,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,8,9,-0.2,0.0,0.2,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,9,10,-0.19999999999999998,-0.5,0.30000000000000004,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,10,11,0.30000000000000004,0.5,0.19999999999999996,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,11,12,-0.4,-0.5,0.09999999999999998,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,12,13,0.1,0.0,0.1,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,13,14,0.30000000000000004,0.5,0.19999999999999996,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,14,15,-0.4,-1.4,0.9999999999999999,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,15,16,0.2,1.2000000000000002,1.0000000000000002,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,17,18,0.0,-0.7,0.7,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,18,19,0.2,0.4,0.2,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,1,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,3,4,0.2,-0.3,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,4,5,-0.10000000000000003,0.09999999999999998,0.2,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,5,6,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,6,7,-0.4,-0.09999999999999998,0.30000000000000004,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,7,8,0.4,0.3,0.10000000000000003,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,8,9,-0.2,0.4,0.6000000000000001,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,9,10,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,10,11,0.30000000000000004,0.3,5.551115123125783e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,11,12,-0.4,-0.09999999999999998,0.30000000000000004,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,12,13,0.1,0.0,0.1,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,13,14,0.30000000000000004,0.0,0.30000000000000004,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,14,15,-0.4,-0.10000000000000003,0.3,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,15,16,0.2,0.10000000000000003,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,17,18,0.0,0.19999999999999996,0.19999999999999996,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,18,19,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,2,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,2,3,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,3,4,0.2,0.4,0.2,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,4,5,-0.10000000000000003,-0.10000000000000003,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,5,6,0.2,-0.3,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,6,7,-0.4,-0.3,0.10000000000000003,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,7,8,0.4,-0.2,0.6000000000000001,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,8,9,-0.2,0.5,0.7,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,9,10,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,10,11,0.30000000000000004,-0.2,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,11,12,-0.4,0.30000000000000004,0.7000000000000001,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,12,13,0.1,-0.1,0.2,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,13,14,0.30000000000000004,0.0,0.30000000000000004,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,14,15,-0.4,-0.4,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,15,16,0.2,0.2,0.0,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,16,17,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,17,18,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,18,19,0.2,0.4,0.2,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,individual,3,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,1,2,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,2,3,0.0,-0.16666666666666669,0.16666666666666669,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,3,4,0.2,0.3666666666666667,0.16666666666666669,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,4,5,-0.10000000000000003,-0.26666666666666666,0.16666666666666663,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,5,6,0.2,0.09999999999999998,0.10000000000000003,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,6,7,-0.4,-0.43333333333333335,0.033333333333333326,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,7,8,0.4,0.43333333333333335,0.033333333333333326,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,8,9,-0.2,0.3,0.5,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,9,10,-0.19999999999999998,-0.16666666666666666,0.033333333333333326,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,10,11,0.30000000000000004,0.19999999999999998,0.10000000000000006,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,11,12,-0.4,-0.09999999999999998,0.30000000000000004,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,12,13,0.1,-0.033333333333333326,0.13333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,13,14,0.30000000000000004,0.16666666666666663,0.13333333333333341,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,14,15,-0.4,-0.6333333333333333,0.23333333333333328,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,15,16,0.2,0.5,0.3,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,16,17,0.0,0.06666666666666665,0.06666666666666665,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,17,18,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,18,19,0.2,0.26666666666666666,0.06666666666666665,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-B,mean,all,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,1,2,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,2,3,-0.19999999999999998,0.19999999999999996,0.3999999999999999,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,3,4,0.19999999999999998,-1.2,1.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,4,5,-0.19999999999999998,0.5,0.7,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,5,6,0.19999999999999998,0.1,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,6,7,0.2,0.7000000000000001,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,7,8,-0.5,-0.20000000000000007,0.29999999999999993,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,8,9,0.2,-1.1,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,9,10,0.2,0.6,0.39999999999999997,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,10,11,0.09999999999999998,-0.7,0.7999999999999999,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,11,12,-0.09999999999999998,0.7,0.7999999999999999,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,12,13,-0.2,0.0,0.2,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,13,14,0.09999999999999998,0.5,0.4,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,14,15,0.10000000000000003,-0.5,0.6000000000000001,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,15,16,0.19999999999999996,0.4,0.20000000000000007,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,16,17,-0.3,-1.0,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,17,18,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,1,19,20,0.2,-0.30000000000000004,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,2,3,-0.19999999999999998,-0.2,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,3,4,0.19999999999999998,-0.3,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,4,5,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,5,6,0.19999999999999998,0.0,0.19999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,6,7,0.2,0.2,0.0,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,7,8,-0.5,0.19999999999999998,0.7,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,8,9,0.2,-0.19999999999999998,0.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,9,10,0.2,-0.2,0.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,10,11,0.09999999999999998,0.0,0.09999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,11,12,-0.09999999999999998,0.09999999999999998,0.19999999999999996,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,12,13,-0.2,0.0,0.2,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,13,14,0.09999999999999998,0.0,0.09999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,14,15,0.10000000000000003,0.0,0.10000000000000003,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,15,16,0.19999999999999996,0.0,0.19999999999999996,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,16,17,-0.3,0.0,0.3,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,17,18,0.0,0.10000000000000003,0.10000000000000003,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,18,19,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,2,19,20,0.2,-0.09999999999999998,0.3,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,1,2,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,2,3,-0.19999999999999998,-0.2,2.7755575615628914e-17,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,3,4,0.19999999999999998,0.2,2.7755575615628914e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,4,5,-0.19999999999999998,-0.10000000000000003,0.09999999999999995,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,5,6,0.19999999999999998,-0.3,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,6,7,0.2,0.4,0.2,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,7,8,-0.5,-0.2,0.3,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,8,9,0.2,-0.5,0.7,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,9,10,0.2,0.19999999999999998,2.7755575615628914e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,10,11,0.09999999999999998,-0.30000000000000004,0.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,11,12,-0.09999999999999998,0.4,0.5,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,12,13,-0.2,0.0,0.2,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,13,14,0.09999999999999998,0.1,2.7755575615628914e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,14,15,0.10000000000000003,-0.4,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,15,16,0.19999999999999996,0.09999999999999998,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,16,17,-0.3,-0.2,0.09999999999999998,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,17,18,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,individual,3,19,20,0.2,-0.10000000000000003,0.30000000000000004,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,2,3,-0.19999999999999998,-0.06666666666666668,0.1333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,3,4,0.19999999999999998,-0.4333333333333333,0.6333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,4,5,-0.19999999999999998,0.1333333333333333,0.33333333333333326,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,5,6,0.19999999999999998,-0.06666666666666667,0.26666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,6,7,0.2,0.43333333333333335,0.23333333333333334,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,7,8,-0.5,-0.06666666666666671,0.4333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,8,9,0.2,-0.6,0.8,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,9,10,0.2,0.19999999999999998,2.7755575615628914e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,10,11,0.09999999999999998,-0.33333333333333337,0.43333333333333335,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,11,12,-0.09999999999999998,0.4,0.5,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,12,13,-0.2,0.0,0.2,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,13,14,0.09999999999999998,0.2,0.10000000000000003,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,14,15,0.10000000000000003,-0.3,0.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,15,16,0.19999999999999996,0.16666666666666666,0.0333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,16,17,-0.3,-0.4,0.10000000000000003,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,17,18,0.0,0.2666666666666667,0.2666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,18,19,0.0,-0.23333333333333336,0.23333333333333336,0,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,A-C,mean,all,19,20,0.2,-0.16666666666666663,0.36666666666666664,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,1,2,0.10000000000000003,1.0,0.8999999999999999,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,2,3,0.29999999999999993,-1.5,1.7999999999999998,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,3,4,-0.7,0.0,0.7,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,4,5,0.5,1.1,0.6000000000000001,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,5,6,-0.4,0.20000000000000007,0.6000000000000001,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,6,7,0.5,-1.4,1.9,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,7,8,-0.6,0.7,1.2999999999999998,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,8,9,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,9,10,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,10,11,0.09999999999999998,-1.0,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,11,12,-0.3,0.4,0.7,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,12,13,0.6,0.0,0.6,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,13,14,-0.39999999999999997,0.5,0.8999999999999999,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,14,15,-0.1,-0.3,0.19999999999999998,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,15,16,0.19999999999999998,-0.09999999999999998,0.29999999999999993,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,16,17,-0.19999999999999998,-0.1,0.09999999999999998,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,17,18,0.30000000000000004,0.4,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,18,19,0.09999999999999998,-0.6,0.7,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,1,19,20,-0.09999999999999998,0.2,0.3,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,1,2,0.10000000000000003,-0.5,0.6000000000000001,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,2,3,0.29999999999999993,0.0,0.29999999999999993,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,3,4,-0.7,0.3,1.0,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,4,5,0.5,0.1,0.4,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,5,6,-0.4,0.30000000000000004,0.7000000000000001,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,6,7,0.5,0.0,0.5,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,7,8,-0.6,0.0,0.6,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,8,9,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,9,10,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,10,11,0.09999999999999998,0.0,0.09999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,11,12,-0.3,0.0,0.3,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,12,13,0.6,0.09999999999999998,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,13,14,-0.39999999999999997,0.0,0.39999999999999997,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,14,15,-0.1,0.0,0.1,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,15,16,0.19999999999999998,-0.09999999999999998,0.29999999999999993,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,16,17,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,17,18,0.30000000000000004,0.0,0.30000000000000004,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,18,19,0.09999999999999998,0.0,0.09999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,2,19,20,-0.09999999999999998,0.0,0.09999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,1,2,0.10000000000000003,0.0,0.10000000000000003,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,2,3,0.29999999999999993,0.3,5.551115123125783e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,3,4,-0.7,-0.3,0.39999999999999997,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,4,5,0.5,0.0,0.5,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,5,6,-0.4,0.0,0.4,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,6,7,0.5,-0.1,0.6,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,7,8,-0.6,0.1,0.7,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,8,9,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,10,11,0.09999999999999998,-0.4,0.5,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,11,12,-0.3,0.1,0.4,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,12,13,0.6,0.1,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,13,14,-0.39999999999999997,-0.1,0.29999999999999993,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,14,15,-0.1,-0.1,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,15,16,0.19999999999999998,0.0,0.19999999999999998,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,16,17,-0.19999999999999998,0.0,0.19999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,17,18,0.30000000000000004,0.3,5.551115123125783e-17,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,18,19,0.09999999999999998,-0.3,0.39999999999999997,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,individual,3,19,20,-0.09999999999999998,0.0,0.09999999999999998,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,1,2,0.10000000000000003,0.16666666666666666,0.06666666666666662,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,2,3,0.29999999999999993,-0.4,0.7,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,3,4,-0.7,0.0,0.7,-1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,4,5,0.5,0.4,0.09999999999999998,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,5,6,-0.4,0.1666666666666667,0.5666666666666668,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,6,7,0.5,-0.5,1.0,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,7,8,-0.6,0.26666666666666666,0.8666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,8,9,0.2,0.0,0.2,1,0,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,10,11,0.09999999999999998,-0.4666666666666667,0.5666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,11,12,-0.3,0.16666666666666666,0.4666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,12,13,0.6,0.06666666666666665,0.5333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,13,14,-0.39999999999999997,0.13333333333333336,0.5333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,14,15,-0.1,-0.13333333333333336,0.033333333333333354,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,15,16,0.19999999999999998,-0.06666666666666665,0.2666666666666666,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,16,17,-0.19999999999999998,-0.033333333333333326,0.16666666666666666,-1,-1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,17,18,0.30000000000000004,0.23333333333333334,0.06666666666666671,1,1,1
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,18,19,0.09999999999999998,-0.30000000000000004,0.4,1,-1,0
+muzintou_ari,20261029_140115_444516,LLM-only,B-C,mean,all,19,20,-0.09999999999999998,0.06666666666666668,0.16666666666666666,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,2,3,-2.7755575615628914e-17,0.0,2.7755575615628914e-17,0,0,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,3,4,0.05567928730512248,1.0,0.9443207126948775,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,4,5,0.012794663018151686,-0.8,0.8127946630181517,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,5,6,0.11716905348012441,0.6,0.48283094651987557,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,6,7,-0.07613086455314455,-0.8999999999999999,0.8238691354468554,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,7,8,0.10219305834213843,1.2,1.0978069416578615,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,8,9,-0.036842083638651824,0.0,0.036842083638651824,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,9,10,-0.05462303536441587,-0.5,0.4453769646355841,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,10,11,0.01727901243732133,0.5,0.48272098756267867,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,11,12,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,12,13,-0.11037132482650841,0.0,0.11037132482650841,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,13,14,0.07476307690305461,0.5,0.4252369230969454,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,14,15,-0.12373395209147225,-1.4,1.2762660479085277,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,15,16,0.007392652096300828,1.2000000000000002,1.1926073479036994,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,16,17,0.004888366155819529,0.0,0.004888366155819529,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,17,18,0.003232415561029711,-0.7,0.7032324155610297,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,18,19,0.10440773035178641,0.4,0.2955922696482136,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,1,19,20,0.02715936695718113,0.0,0.02715936695718113,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,2,3,-2.7755575615628914e-17,-0.2,0.19999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,3,4,0.05567928730512248,-0.3,0.35567928730512244,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,4,5,0.012794663018151686,0.09999999999999998,0.08720533698184829,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,5,6,0.11716905348012441,0.0,0.11716905348012441,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,6,7,-0.07613086455314455,-0.09999999999999998,0.023869135446855427,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,7,8,0.10219305834213843,0.3,0.19780694165786156,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,8,9,-0.036842083638651824,0.4,0.43684208363865185,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,9,10,-0.05462303536441587,0.0,0.05462303536441587,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,10,11,0.01727901243732133,0.3,0.28272098756267866,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,12,13,-0.11037132482650841,0.0,0.11037132482650841,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,13,14,0.07476307690305461,0.0,0.07476307690305461,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,14,15,-0.12373395209147225,-0.10000000000000003,0.02373395209147222,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,15,16,0.007392652096300828,0.10000000000000003,0.0926073479036992,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,16,17,0.004888366155819529,0.0,0.004888366155819529,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,17,18,0.003232415561029711,0.19999999999999996,0.19676758443897024,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,18,19,0.10440773035178641,0.0,0.10440773035178641,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,2,19,20,0.02715936695718113,0.0,0.02715936695718113,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,2,3,-2.7755575615628914e-17,-0.3,0.29999999999999993,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,3,4,0.05567928730512248,0.4,0.3443207126948775,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,4,5,0.012794663018151686,-0.10000000000000003,0.11279466301815172,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,5,6,0.11716905348012441,-0.3,0.4171690534801244,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,6,7,-0.07613086455314455,-0.3,0.22386913544685544,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,7,8,0.10219305834213843,-0.2,0.30219305834213844,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,8,9,-0.036842083638651824,0.5,0.5368420836386518,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,9,10,-0.05462303536441587,0.0,0.05462303536441587,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,10,11,0.01727901243732133,-0.2,0.21727901243732134,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,11,12,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,12,13,-0.11037132482650841,-0.1,0.010371324826508405,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,13,14,0.07476307690305461,0.0,0.07476307690305461,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,14,15,-0.12373395209147225,-0.4,0.27626604790852777,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,15,16,0.007392652096300828,0.2,0.19260734790369918,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,16,17,0.004888366155819529,0.2,0.19511163384418048,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,17,18,0.003232415561029711,-0.4,0.40323241556102973,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,18,19,0.10440773035178641,0.4,0.2955922696482136,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,individual,3,19,20,0.02715936695718113,0.0,0.02715936695718113,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,1,2,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,2,3,-2.7755575615628914e-17,-0.16666666666666669,0.16666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,3,4,0.05567928730512248,0.3666666666666667,0.3109873793615442,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,4,5,0.012794663018151686,-0.26666666666666666,0.27946132968481835,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,5,6,0.11716905348012441,0.09999999999999998,0.01716905348012443,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,6,7,-0.07613086455314455,-0.43333333333333335,0.3572024687801888,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,7,8,0.10219305834213843,0.43333333333333335,0.3311402749911949,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,8,9,-0.036842083638651824,0.3,0.3368420836386518,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,9,10,-0.05462303536441587,-0.16666666666666666,0.11204363130225078,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,10,11,0.01727901243732133,0.19999999999999998,0.18272098756267866,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,12,13,-0.11037132482650841,-0.033333333333333326,0.07703799149317508,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,13,14,0.07476307690305461,0.16666666666666663,0.09190358976361201,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,14,15,-0.12373395209147225,-0.6333333333333333,0.5095993812418611,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,15,16,0.007392652096300828,0.5,0.4926073479036992,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,16,17,0.004888366155819529,0.06666666666666665,0.06177830051084712,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,17,18,0.003232415561029711,-0.3,0.3032324155610297,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,18,19,0.10440773035178641,0.26666666666666666,0.16225893631488025,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-B,mean,all,19,20,0.02715936695718113,0.0,0.02715936695718113,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,1,2,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,2,3,-0.06172839506172839,0.19999999999999996,0.26172839506172835,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,3,4,0.02688518948681551,-1.2,1.2268851894868154,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,4,5,-0.03873283171320052,0.5,0.5387328317132005,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,5,6,0.020483306594686335,0.1,0.07951669340531367,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,6,7,0.07306372133182071,0.7000000000000001,0.6269362786681794,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,7,8,0.0,-0.20000000000000007,0.20000000000000007,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,8,9,-0.07612372502436143,-1.1,1.0238762749756387,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,9,10,0.07594977353403104,0.6,0.524050226465969,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,10,11,0.07385367248030195,-0.7,0.7738536724803019,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,11,12,0.0027589607640360336,0.7,0.6972410392359639,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,12,13,-0.03443367328057523,0.0,0.03443367328057523,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,13,14,-0.021579386877376705,0.5,0.5215793868773767,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,14,15,0.02063829216258678,-0.5,0.5206382921625867,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,15,16,0.0886369048972418,0.4,0.3113630951027582,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,16,17,-0.050701832416760795,-1.0,0.9492981675832393,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,17,18,-0.03352641493140818,0.3,0.33352641493140817,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,18,19,-0.0221692283015274,-0.3,0.2778307716984726,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,1,19,20,0.05309135039140195,-0.30000000000000004,0.353091350391402,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,2,3,-0.06172839506172839,-0.2,0.13827160493827162,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,3,4,0.02688518948681551,-0.3,0.3268851894868155,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,4,5,-0.03873283171320052,0.0,0.03873283171320052,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,5,6,0.020483306594686335,0.0,0.020483306594686335,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,6,7,0.07306372133182071,0.2,0.1269362786681793,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,7,8,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,8,9,-0.07612372502436143,-0.19999999999999998,0.12387627497563855,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,9,10,0.07594977353403104,-0.2,0.27594977353403105,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,10,11,0.07385367248030195,0.0,0.07385367248030195,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,11,12,0.0027589607640360336,0.09999999999999998,0.09724103923596394,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,12,13,-0.03443367328057523,0.0,0.03443367328057523,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,13,14,-0.021579386877376705,0.0,0.021579386877376705,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,14,15,0.02063829216258678,0.0,0.02063829216258678,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,15,16,0.0886369048972418,0.0,0.0886369048972418,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,16,17,-0.050701832416760795,0.0,0.050701832416760795,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,17,18,-0.03352641493140818,0.10000000000000003,0.1335264149314082,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,18,19,-0.0221692283015274,-0.10000000000000003,0.07783077169847263,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,2,19,20,0.05309135039140195,-0.09999999999999998,0.15309135039140193,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,1,2,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,2,3,-0.06172839506172839,-0.2,0.13827160493827162,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,3,4,0.02688518948681551,0.2,0.1731148105131845,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,4,5,-0.03873283171320052,-0.10000000000000003,0.06126716828679951,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,5,6,0.020483306594686335,-0.3,0.3204833065946863,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,6,7,0.07306372133182071,0.4,0.3269362786681793,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,8,9,-0.07612372502436143,-0.5,0.42387627497563857,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,9,10,0.07594977353403104,0.19999999999999998,0.12405022646596894,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,10,11,0.07385367248030195,-0.30000000000000004,0.373853672480302,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,11,12,0.0027589607640360336,0.4,0.397241039235964,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,12,13,-0.03443367328057523,0.0,0.03443367328057523,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,13,14,-0.021579386877376705,0.1,0.12157938687737671,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,14,15,0.02063829216258678,-0.4,0.4206382921625868,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,15,16,0.0886369048972418,0.09999999999999998,0.01136309510275818,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,16,17,-0.050701832416760795,-0.2,0.14929816758323922,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,17,18,-0.03352641493140818,0.4,0.4335264149314082,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,18,19,-0.0221692283015274,-0.3,0.2778307716984726,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,individual,3,19,20,0.05309135039140195,-0.10000000000000003,0.15309135039140198,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,2,3,-0.06172839506172839,-0.06666666666666668,0.004938271604938288,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,3,4,0.02688518948681551,-0.4333333333333333,0.4602185228201488,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,4,5,-0.03873283171320052,0.1333333333333333,0.17206616504653383,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,5,6,0.020483306594686335,-0.06666666666666667,0.087149973261353,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,6,7,0.07306372133182071,0.43333333333333335,0.36026961200151264,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,7,8,0.0,-0.06666666666666671,0.06666666666666671,0,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,8,9,-0.07612372502436143,-0.6,0.5238762749756385,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,9,10,0.07594977353403104,0.19999999999999998,0.12405022646596894,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,10,11,0.07385367248030195,-0.33333333333333337,0.4071870058136353,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,11,12,0.0027589607640360336,0.4,0.397241039235964,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,12,13,-0.03443367328057523,0.0,0.03443367328057523,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,13,14,-0.021579386877376705,0.2,0.22157938687737672,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,14,15,0.02063829216258678,-0.3,0.32063829216258677,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,15,16,0.0886369048972418,0.16666666666666666,0.07802976176942486,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,16,17,-0.050701832416760795,-0.4,0.3492981675832392,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,17,18,-0.03352641493140818,0.2666666666666667,0.3001930815980749,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,18,19,-0.0221692283015274,-0.23333333333333336,0.21116410503180597,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,A-C,mean,all,19,20,0.05309135039140195,-0.16666666666666663,0.21975801705806858,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,1,2,0.05555555555555558,1.0,0.9444444444444444,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,2,3,0.1411657559198542,-1.5,1.6411657559198543,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,3,4,-0.10128901131227769,0.0,0.10128901131227769,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,4,5,0.04097480401131187,1.1,1.0590251959886883,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,5,6,-0.0788947242435375,0.20000000000000007,0.27889472424353756,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,6,7,0.06750768932881224,-1.4,1.4675076893288121,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,7,8,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,8,9,-0.14277923176378088,0.0,0.14277923176378088,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,9,10,-0.026427004336740945,0.6,0.6264270043367409,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,10,11,0.014346158065195791,-1.0,1.0143461580651958,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,12,13,0.20928934566980156,0.0,0.20928934566980156,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,13,14,-0.08979734476034512,0.5,0.5897973447603451,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,14,15,-0.09404285458891204,-0.3,0.20595714541108795,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,15,16,0.001267569992801032,-0.09999999999999998,0.10126756999280101,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,16,17,-0.06669265160492482,-0.1,0.03330734839507518,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,17,18,0.05752572631002262,0.4,0.3424742736899774,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,18,19,0.1074343207273098,-0.6,0.7074343207273097,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,1,19,20,0.0012942156262938376,0.2,0.19870578437370617,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,1,2,0.05555555555555558,-0.5,0.5555555555555556,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,2,3,0.1411657559198542,0.0,0.1411657559198542,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,3,4,-0.10128901131227769,0.3,0.4012890113122777,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,4,5,0.04097480401131187,0.1,0.059025195988688134,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,5,6,-0.0788947242435375,0.30000000000000004,0.37889472424353754,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,6,7,0.06750768932881224,0.0,0.06750768932881224,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,7,8,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,8,9,-0.14277923176378088,0.0,0.14277923176378088,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,9,10,-0.026427004336740945,0.2,0.22642700433674096,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,10,11,0.014346158065195791,0.0,0.014346158065195791,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,11,12,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,12,13,0.20928934566980156,0.09999999999999998,0.10928934566980159,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,13,14,-0.08979734476034512,0.0,0.08979734476034512,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,14,15,-0.09404285458891204,0.0,0.09404285458891204,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,15,16,0.001267569992801032,-0.09999999999999998,0.10126756999280101,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,16,17,-0.06669265160492482,0.0,0.06669265160492482,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,17,18,0.05752572631002262,0.0,0.05752572631002262,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,18,19,0.1074343207273098,0.0,0.1074343207273098,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,2,19,20,0.0012942156262938376,0.0,0.0012942156262938376,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,1,2,0.05555555555555558,0.0,0.05555555555555558,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,2,3,0.1411657559198542,0.3,0.1588342440801458,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,3,4,-0.10128901131227769,-0.3,0.1987109886877223,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,4,5,0.04097480401131187,0.0,0.04097480401131187,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,5,6,-0.0788947242435375,0.0,0.0788947242435375,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,6,7,0.06750768932881224,-0.1,0.16750768932881224,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,7,8,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,8,9,-0.14277923176378088,0.0,0.14277923176378088,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,9,10,-0.026427004336740945,0.4,0.42642700433674097,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,10,11,0.014346158065195791,-0.4,0.4143461580651958,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,11,12,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,12,13,0.20928934566980156,0.1,0.10928934566980156,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,13,14,-0.08979734476034512,-0.1,0.010202655239654884,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,14,15,-0.09404285458891204,-0.1,0.005957145411087966,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,15,16,0.001267569992801032,0.0,0.001267569992801032,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,16,17,-0.06669265160492482,0.0,0.06669265160492482,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,17,18,0.05752572631002262,0.3,0.24247427368997737,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,18,19,0.1074343207273098,-0.3,0.4074343207273098,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,individual,3,19,20,0.0012942156262938376,0.0,0.0012942156262938376,1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,1,2,0.05555555555555558,0.16666666666666666,0.11111111111111108,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,2,3,0.1411657559198542,-0.4,0.5411657559198542,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,3,4,-0.10128901131227769,0.0,0.10128901131227769,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,4,5,0.04097480401131187,0.4,0.35902519598868815,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,5,6,-0.0788947242435375,0.1666666666666667,0.2455613909102042,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,6,7,0.06750768932881224,-0.5,0.5675076893288122,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,7,8,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,8,9,-0.14277923176378088,0.0,0.14277923176378088,-1,0,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,9,10,-0.026427004336740945,0.4,0.42642700433674097,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,10,11,0.014346158065195791,-0.4666666666666667,0.48101282473186247,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,11,12,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,12,13,0.20928934566980156,0.06666666666666665,0.1426226790031349,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,13,14,-0.08979734476034512,0.13333333333333336,0.22313067809367848,-1,1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,14,15,-0.09404285458891204,-0.13333333333333336,0.03929047874442132,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,15,16,0.001267569992801032,-0.06666666666666665,0.06793423665946768,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,16,17,-0.06669265160492482,-0.033333333333333326,0.0333593182715915,-1,-1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,17,18,0.05752572631002262,0.23333333333333334,0.17580760702331072,1,1,1
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,18,19,0.1074343207273098,-0.30000000000000004,0.40743432072730984,1,-1,0
+muzintou_ari,20261029_140115_444516,MAVeRD,B-C,mean,all,19,20,0.0012942156262938376,0.06666666666666668,0.06537245104037284,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,1,2,-1.0,-0.5,0.5,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,3,4,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,4,5,0.0,-0.8,0.8,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,5,6,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,6,7,0.0,-0.8999999999999999,0.8999999999999999,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,7,8,0.0,1.2,1.2,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,9,10,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,10,11,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,11,12,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,12,13,-0.3333333333333333,0.0,0.3333333333333333,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,13,14,0.3333333333333333,0.5,0.16666666666666669,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,14,15,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,15,16,0.0,1.2000000000000002,1.2000000000000002,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,16,17,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,17,18,-1.0,-0.7,0.30000000000000004,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,1,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,1,2,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,4,5,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,6,7,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,7,8,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,8,9,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,10,11,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,12,13,-0.3333333333333333,0.0,0.3333333333333333,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,13,14,0.3333333333333333,0.0,0.3333333333333333,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,14,15,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,15,16,0.0,0.10000000000000003,0.10000000000000003,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,16,17,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,17,18,-1.0,0.19999999999999996,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,18,19,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,2,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,1,2,-1.0,0.3,1.3,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,2,3,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,3,4,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,4,5,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,5,6,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,6,7,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,8,9,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,9,10,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,10,11,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,11,12,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,12,13,-0.3333333333333333,-0.1,0.2333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,13,14,0.3333333333333333,0.0,0.3333333333333333,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,14,15,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,15,16,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,16,17,1.0,0.2,0.8,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,17,18,-1.0,-0.4,0.6,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,individual,3,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,1,2,-1.0,-0.06666666666666667,0.9333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,2,3,0.0,-0.16666666666666669,0.16666666666666669,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,3,4,0.0,0.3666666666666667,0.3666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,4,5,0.0,-0.26666666666666666,0.26666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,5,6,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,6,7,0.0,-0.43333333333333335,0.43333333333333335,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,7,8,0.0,0.43333333333333335,0.43333333333333335,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,8,9,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,9,10,0.0,-0.16666666666666666,0.16666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,10,11,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,12,13,-0.3333333333333333,-0.033333333333333326,0.3,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,13,14,0.3333333333333333,0.16666666666666663,0.16666666666666669,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,14,15,0.0,-0.6333333333333333,0.6333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,15,16,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,16,17,1.0,0.06666666666666665,0.9333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,17,18,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,18,19,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-B,mean,all,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,1,2,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,2,3,0.0,0.19999999999999996,0.19999999999999996,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,3,4,-1.0,-1.2,0.19999999999999996,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,4,5,1.0,0.5,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,5,6,1.0,0.1,0.9,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,6,7,-1.0,0.7000000000000001,1.7000000000000002,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,7,8,0.0,-0.20000000000000007,0.20000000000000007,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,8,9,0.0,-1.1,1.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,9,10,-1.0,0.6,1.6,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,10,11,2.0,-0.7,2.7,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,11,12,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,14,15,1.0,-0.5,1.5,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,15,16,-1.0,0.4,1.4,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,16,17,0.0,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,17,18,1.0,0.3,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,1,19,20,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,3,4,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,4,5,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,5,6,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,6,7,-1.0,0.2,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,7,8,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,8,9,0.0,-0.19999999999999998,0.19999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,9,10,-1.0,-0.2,0.8,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,10,11,2.0,0.0,2.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,11,12,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,14,15,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,15,16,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,17,18,1.0,0.10000000000000003,0.8999999999999999,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,18,19,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,2,19,20,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,1,2,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,3,4,-1.0,0.2,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,4,5,1.0,-0.10000000000000003,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,5,6,1.0,-0.3,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,6,7,-1.0,0.4,1.4,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,8,9,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,9,10,-1.0,0.19999999999999998,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,10,11,2.0,-0.30000000000000004,2.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,13,14,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,14,15,1.0,-0.4,1.4,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,15,16,-1.0,0.09999999999999998,1.1,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,16,17,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,17,18,1.0,0.4,0.6,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,individual,3,19,20,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,2,3,0.0,-0.06666666666666668,0.06666666666666668,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,3,4,-1.0,-0.4333333333333333,0.5666666666666667,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,4,5,1.0,0.1333333333333333,0.8666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,5,6,1.0,-0.06666666666666667,1.0666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,6,7,-1.0,0.43333333333333335,1.4333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,7,8,0.0,-0.06666666666666671,0.06666666666666671,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,8,9,0.0,-0.6,0.6,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,9,10,-1.0,0.19999999999999998,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,10,11,2.0,-0.33333333333333337,2.3333333333333335,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,13,14,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,14,15,1.0,-0.3,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,15,16,-1.0,0.16666666666666666,1.1666666666666667,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,16,17,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,17,18,1.0,0.2666666666666667,0.7333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,18,19,0.0,-0.23333333333333336,0.23333333333333336,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,A-C,mean,all,19,20,0.0,-0.16666666666666663,0.16666666666666663,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,1,2,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,2,3,0.0,-1.5,1.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,3,4,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,4,5,0.0,1.1,1.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,5,6,0.0,0.20000000000000007,0.20000000000000007,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,6,7,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,7,8,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,8,9,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,9,10,-1.0,0.6,1.6,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,10,11,0.0,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,14,15,1.0,-0.3,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,15,16,-1.0,-0.09999999999999998,0.9,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,16,17,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,17,18,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,18,19,0.0,-0.6,0.6,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,1,19,20,1.0,0.2,0.8,1,1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,3,4,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,4,5,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,5,6,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,6,7,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,7,8,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,8,9,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,9,10,-1.0,0.2,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,10,11,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,11,12,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,12,13,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,14,15,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,15,16,-1.0,-0.09999999999999998,0.9,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,17,18,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,18,19,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,2,19,20,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,2,3,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,4,5,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,6,7,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,7,8,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,8,9,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,9,10,-1.0,0.4,1.4,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,10,11,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,11,12,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,12,13,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,13,14,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,14,15,1.0,-0.1,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,15,16,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,17,18,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,individual,3,19,20,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,1,2,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,2,3,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,3,4,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,4,5,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,5,6,0.0,0.1666666666666667,0.1666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,6,7,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,7,8,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,8,9,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,9,10,-1.0,0.4,1.4,-1,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,10,11,0.0,-0.4666666666666667,0.4666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,11,12,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,12,13,0.0,0.06666666666666665,0.06666666666666665,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,13,14,0.0,0.13333333333333336,0.13333333333333336,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,14,15,1.0,-0.13333333333333336,1.1333333333333333,1,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,15,16,-1.0,-0.06666666666666665,0.9333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,16,17,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,17,18,0.0,0.23333333333333334,0.23333333333333334,0,1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,18,19,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Sentiment-based,B-C,mean,all,19,20,1.0,0.06666666666666668,0.9333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,2,3,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,3,4,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,4,5,0.0,-0.8,0.8,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,5,6,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,6,7,0.0,-0.8999999999999999,0.8999999999999999,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,7,8,1.0,1.2,0.19999999999999996,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,9,10,-1.0,-0.5,0.5,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,10,11,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,11,12,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,14,15,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,15,16,-1.0,1.2000000000000002,2.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,16,17,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,17,18,0.0,-0.7,0.7,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,1,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,2,3,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,4,5,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,5,6,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,6,7,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,7,8,1.0,0.3,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,8,9,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,9,10,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,10,11,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,12,13,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,14,15,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,15,16,-1.0,0.10000000000000003,1.1,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,16,17,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,17,18,0.0,0.19999999999999996,0.19999999999999996,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,18,19,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,2,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,1,2,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,2,3,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,3,4,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,4,5,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,5,6,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,6,7,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,7,8,1.0,-0.2,1.2,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,8,9,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,9,10,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,10,11,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,11,12,0.0,0.30000000000000004,0.30000000000000004,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,12,13,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,14,15,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,15,16,-1.0,0.2,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,16,17,1.0,0.2,0.8,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,17,18,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,18,19,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,individual,3,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,1,2,0.0,-0.06666666666666667,0.06666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,2,3,0.0,-0.16666666666666669,0.16666666666666669,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,3,4,0.0,0.3666666666666667,0.3666666666666667,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,4,5,0.0,-0.26666666666666666,0.26666666666666666,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,5,6,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,6,7,0.0,-0.43333333333333335,0.43333333333333335,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,7,8,1.0,0.43333333333333335,0.5666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,8,9,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,9,10,-1.0,-0.16666666666666666,0.8333333333333334,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,10,11,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,11,12,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,12,13,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,13,14,0.0,0.16666666666666663,0.16666666666666663,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,14,15,0.0,-0.6333333333333333,0.6333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,15,16,-1.0,0.5,1.5,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,16,17,1.0,0.06666666666666665,0.9333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,17,18,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,18,19,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-B,mean,all,19,20,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,1,2,1.0,0.5,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,2,3,-1.0,0.19999999999999996,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,3,4,0.0,-1.2,1.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,4,5,1.0,0.5,0.5,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,5,6,-1.0,0.1,1.1,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,6,7,0.0,0.7000000000000001,0.7000000000000001,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,7,8,0.0,-0.20000000000000007,0.20000000000000007,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,8,9,0.0,-1.1,1.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,9,10,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,10,11,1.0,-0.7,1.7,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,11,12,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,13,14,0.0,0.5,0.5,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,14,15,-1.0,-0.5,0.5,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,15,16,1.0,0.4,0.6,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,16,17,-1.0,-1.0,0.0,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,17,18,1.0,0.3,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,1,19,20,0.0,-0.30000000000000004,0.30000000000000004,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,1,2,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,2,3,-1.0,-0.2,0.8,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,3,4,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,4,5,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,5,6,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,6,7,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,7,8,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,8,9,0.0,-0.19999999999999998,0.19999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,9,10,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,10,11,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,11,12,0.0,0.09999999999999998,0.09999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,13,14,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,14,15,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,15,16,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,16,17,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,17,18,1.0,0.10000000000000003,0.8999999999999999,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,18,19,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,2,19,20,0.0,-0.09999999999999998,0.09999999999999998,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,1,2,1.0,0.4,0.6,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,2,3,-1.0,-0.2,0.8,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,3,4,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,4,5,1.0,-0.10000000000000003,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,5,6,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,6,7,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,7,8,0.0,-0.2,0.2,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,8,9,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,9,10,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,10,11,1.0,-0.30000000000000004,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,13,14,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,14,15,-1.0,-0.4,0.6,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,15,16,1.0,0.09999999999999998,0.9,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,16,17,-1.0,-0.2,0.8,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,17,18,1.0,0.4,0.6,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,18,19,0.0,-0.3,0.3,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,individual,3,19,20,0.0,-0.10000000000000003,0.10000000000000003,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,1,2,1.0,0.3,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,2,3,-1.0,-0.06666666666666668,0.9333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,3,4,0.0,-0.4333333333333333,0.4333333333333333,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,4,5,1.0,0.1333333333333333,0.8666666666666667,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,5,6,-1.0,-0.06666666666666667,0.9333333333333333,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,6,7,0.0,0.43333333333333335,0.43333333333333335,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,7,8,0.0,-0.06666666666666671,0.06666666666666671,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,8,9,0.0,-0.6,0.6,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,9,10,0.0,0.19999999999999998,0.19999999999999998,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,10,11,1.0,-0.33333333333333337,1.3333333333333335,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,12,13,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,13,14,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,14,15,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,15,16,1.0,0.16666666666666666,0.8333333333333334,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,16,17,-1.0,-0.4,0.6,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,17,18,1.0,0.2666666666666667,0.7333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,18,19,0.0,-0.23333333333333336,0.23333333333333336,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,A-C,mean,all,19,20,0.0,-0.16666666666666663,0.16666666666666663,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,1,2,0.0,1.0,1.0,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,2,3,1.0,-1.5,2.5,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,3,4,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,4,5,-1.0,1.1,2.1,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,5,6,1.0,0.20000000000000007,0.7999999999999999,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,6,7,0.0,-1.4,1.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,7,8,0.0,0.7,0.7,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,9,10,0.0,0.6,0.6,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,10,11,0.0,-1.0,1.0,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,11,12,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,12,13,-0.3333333333333333,0.0,0.3333333333333333,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,13,14,0.3333333333333333,0.5,0.16666666666666669,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,14,15,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,15,16,1.0,-0.09999999999999998,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,16,17,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,17,18,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,18,19,1.0,-0.6,1.6,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,1,19,20,-1.0,0.2,1.2,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,1,2,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,2,3,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,3,4,-1.0,0.3,1.3,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,4,5,-1.0,0.1,1.1,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,5,6,1.0,0.30000000000000004,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,6,7,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,7,8,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,9,10,0.0,0.2,0.2,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,10,11,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,11,12,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,12,13,-0.3333333333333333,0.09999999999999998,0.4333333333333333,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,13,14,0.3333333333333333,0.0,0.3333333333333333,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,14,15,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,15,16,1.0,-0.09999999999999998,1.1,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,17,18,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,18,19,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,2,19,20,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,1,2,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,2,3,1.0,0.3,0.7,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,3,4,-1.0,-0.3,0.7,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,4,5,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,5,6,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,6,7,0.0,-0.1,0.1,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,7,8,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,10,11,0.0,-0.4,0.4,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,11,12,0.0,0.1,0.1,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,12,13,-0.3333333333333333,0.1,0.43333333333333335,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,13,14,0.3333333333333333,-0.1,0.43333333333333335,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,14,15,-1.0,-0.1,0.9,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,15,16,1.0,0.0,1.0,1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,16,17,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,17,18,0.0,0.3,0.3,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,18,19,1.0,-0.3,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,individual,3,19,20,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,1,2,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,2,3,1.0,-0.4,1.4,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,3,4,-1.0,0.0,1.0,-1,0,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,4,5,-1.0,0.4,1.4,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,5,6,1.0,0.1666666666666667,0.8333333333333333,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,6,7,0.0,-0.5,0.5,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,7,8,0.0,0.26666666666666666,0.26666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,8,9,0.0,0.0,0.0,0,0,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,9,10,0.0,0.4,0.4,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,10,11,0.0,-0.4666666666666667,0.4666666666666667,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,11,12,0.0,0.16666666666666666,0.16666666666666666,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,12,13,-0.3333333333333333,0.06666666666666665,0.39999999999999997,-1,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,13,14,0.3333333333333333,0.13333333333333336,0.19999999999999996,1,1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,14,15,-1.0,-0.13333333333333336,0.8666666666666667,-1,-1,1
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,15,16,1.0,-0.06666666666666665,1.0666666666666667,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,16,17,0.0,-0.033333333333333326,0.033333333333333326,0,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,17,18,0.0,0.23333333333333334,0.23333333333333334,0,1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,18,19,1.0,-0.30000000000000004,1.3,1,-1,0
+muzintou_ari,20261029_140115_444516,Stance-based,B-C,mean,all,19,20,-1.0,0.06666666666666668,1.0666666666666667,-1,1,0

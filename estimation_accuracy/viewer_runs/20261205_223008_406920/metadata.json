@@ -1,0 +1,18 @@
+{
+  "input": "/Users/kinmai/Desktop/multirelbot/estimation_accuracy/conversation/1129_ai_nashi.txt",
+  "input_sha256": "00b592c062ea9efa37c56d44cfc1607b08e461d15b19c0d02732fc93a6d60884",
+  "step": 6,
+  "window_size": 6,
+  "sma_window": 3,
+  "num_trials": 5,
+  "aggregation": "mean across independent trials after per-trial smoothing",
+  "gamma": 0.8,
+  "max_history_sessions": 3,
+  "model": "gpt-5-chat",
+  "relation_temperature": 0.3,
+  "score_range": [
+    -1,
+    1
+  ],
+  "index_definition": "Round=turn/step; log_index is zero-based parsed conversation position; no recording time is available"
+}

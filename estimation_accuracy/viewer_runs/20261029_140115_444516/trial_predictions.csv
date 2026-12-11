@@ -1,0 +1,181 @@
+Method,Episode,Run,Round,Trial,Pair,Prediction
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,1,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,1,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,1,1,B–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,1,1,A–B,0.2
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,1,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,1,1,B–C,0.3
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,1,1,A–B,0.2
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,1,1,A–C,0.3
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,1,1,B–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,2,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,2,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,2,1,B–C,0.4
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,2,1,A–B,0.2
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,2,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,2,1,B–C,0.35
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,2,1,A–B,0.2
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,2,1,A–C,0.3
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,2,1,B–C,0.35555555555555557
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,3,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,3,1,A–C,0.1
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,3,1,B–C,0.7
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,3,1,A–B,0.20000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,3,1,A–C,0.2333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,3,1,B–C,0.4666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,3,1,A–B,0.19999999999999998
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,3,1,A–C,0.2382716049382716
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,3,1,B–C,0.49672131147540977
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,4,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,4,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,4,1,B–C,0.0
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,4,1,A–B,0.26666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,4,1,A–C,0.2333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,4,1,B–C,0.3666666666666667
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,4,1,A–B,0.25567928730512246
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,4,1,A–C,0.2651567944250871
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,4,1,B–C,0.3954323001631321
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,5,1,A–B,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,5,1,A–C,0.1
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,5,1,B–C,0.5
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,5,1,A–B,0.30000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,5,1,A–C,0.16666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,5,1,B–C,0.39999999999999997
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,5,1,A–B,0.26847395032327415
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,5,1,A–C,0.22642396271188658
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,5,1,B–C,0.43640710417444395
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,6,1,A–B,0.5
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,6,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,6,1,B–C,0.1
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,6,1,A–B,0.39999999999999997
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,6,1,A–C,0.2333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,6,1,B–C,0.19999999999999998
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,6,1,A–B,0.38564300380339855
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,6,1,A–C,0.24690726930657292
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,6,1,B–C,0.35751237993090645
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,7,1,A–B,0.1
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,7,1,A–C,0.5
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,7,1,B–C,0.6
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,7,1,A–B,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,7,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,7,1,B–C,0.39999999999999997
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,7,1,A–B,0.309512139250254
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,7,1,A–C,0.3199709906383936
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,7,1,B–C,0.4250200692597187
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,8,1,A–B,0.5
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,8,1,A–C,0.0
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,8,1,B–C,0.0
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,8,1,A–B,0.3666666666666667
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,8,1,A–C,0.26666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,8,1,B–C,0.2333333333333333
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,8,1,A–B,0.41170519759239244
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,8,1,A–C,0.3199709906383936
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,8,1,B–C,0.4250200692597187
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,9,1,A–B,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,9,1,A–C,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,9,1,B–C,0.2
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,9,1,A–B,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,9,1,A–C,0.2333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,9,1,B–C,0.26666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,9,1,A–B,0.3748631139537406
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,9,1,A–C,0.2438472656140322
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,9,1,B–C,0.2822408374959378
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,10,1,A–B,0.1
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,10,1,A–C,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,10,1,B–C,0.2
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,10,1,A–B,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,10,1,A–C,0.20000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,10,1,B–C,0.13333333333333333
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,10,1,A–B,0.32024007858932474
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,10,1,A–C,0.31979703914806323
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,10,1,B–C,0.25581383315919687
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,11,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,11,1,A–C,0.5
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,11,1,B–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,11,1,A–B,0.26666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,11,1,A–C,0.3666666666666667
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,11,1,B–C,0.2333333333333333
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,11,1,A–B,0.33751909102664607
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,11,1,A–C,0.3936507116283652
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,11,1,B–C,0.27015999122439266
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,12,1,A–B,0.0
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,12,1,A–C,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,12,1,B–C,0.0
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,12,1,A–B,0.16666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,12,1,A–C,0.43333333333333335
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,12,1,B–C,0.16666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,12,1,A–B,0.33751909102664607
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,12,1,A–C,0.3964096723924012
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,12,1,B–C,0.27015999122439266
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,13,1,A–B,0.1
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,13,1,A–C,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,13,1,B–C,0.6
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,13,1,A–B,0.16666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,13,1,A–C,0.3666666666666667
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,13,1,B–C,0.3
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,13,1,A–B,0.22714776620013766
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,13,1,A–C,0.361975999111826
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,13,1,B–C,0.4794493368941942
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,14,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,14,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,14,1,B–C,0.2
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,14,1,A–B,0.16666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,14,1,A–C,0.30000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,14,1,B–C,0.26666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,14,1,A–B,0.3019108431031923
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,14,1,A–C,0.3403966122344493
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,14,1,B–C,0.3896519921338491
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,15,1,A–B,0.0
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,15,1,A–C,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,15,1,B–C,0.1
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,15,1,A–B,0.16666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,15,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,15,1,B–C,0.3
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,15,1,A–B,0.17817689101172002
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,15,1,A–C,0.36103490439703606
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,15,1,B–C,0.29560913754493706
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,16,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,16,1,A–C,0.6
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,16,1,B–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,16,1,A–B,0.20000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,16,1,A–C,0.4333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,16,1,B–C,0.20000000000000004
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,16,1,A–B,0.18556954310802085
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,16,1,A–C,0.44967180929427786
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,16,1,B–C,0.2968767075377381
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,17,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,17,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,17,1,B–C,0.1
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,17,1,A–B,0.13333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,17,1,A–C,0.43333333333333335
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,17,1,B–C,0.16666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,17,1,A–B,0.19045790926384037
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,17,1,A–C,0.39896997687751706
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,17,1,B–C,0.23018405593281327
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,18,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,18,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,18,1,B–C,0.4
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,18,1,A–B,0.20000000000000004
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,18,1,A–C,0.39999999999999997
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,18,1,B–C,0.26666666666666666
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,18,1,A–B,0.19369032482487009
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,18,1,A–C,0.3654435619461089
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,18,1,B–C,0.2877097822428359
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,19,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,19,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,19,1,B–C,0.5
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,19,1,A–B,0.26666666666666666
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,19,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,19,1,B–C,0.3333333333333333
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,19,1,A–B,0.2980980551766565
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,19,1,A–C,0.3432743336445815
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,19,1,B–C,0.3951441029701457
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,20,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,20,1,A–C,0.5
+LLM-only,conversation_muzintou_ari,20261029_140115_444516,20,1,B–C,0.4
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,20,1,A–B,0.3333333333333333
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,20,1,A–C,0.3666666666666667
+LLM + SMA,conversation_muzintou_ari,20261029_140115_444516,20,1,B–C,0.43333333333333335
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,20,1,A–B,0.3252574221338376
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,20,1,A–C,0.39636568403598343
+MAVeRD,conversation_muzintou_ari,20261029_140115_444516,20,1,B–C,0.3964383185964395

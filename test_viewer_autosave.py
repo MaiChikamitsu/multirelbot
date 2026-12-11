@@ -9,6 +9,43 @@ from unittest.mock import patch
 import text_relation_viewer as viewer
 
 class ViewerAutosaveTest(unittest.TestCase):
+    def test_six_utterance_sessions_use_six_turn_counts_and_separate_context(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            source=root/'sample.txt'
+            speakers=['A','A','A','B','B','C','A','B','B','B','C','C','A','B']
+            source.write_text(''.join(f'[{speaker}]発話{index}\n' for index,speaker in enumerate(speakers,1)))
+            pairs=[('A','B'),('A','C'),('B','C')]
+            responses=[{pair:.2 for pair in pairs},{pair:.7 for pair in pairs}]
+            cfg=SimpleNamespace(llm=SimpleNamespace(relation_model='test',azure_model='test',relation_temperature=.3))
+            with patch.object(viewer.estimator,'estimate_relation_once',side_effect=responses) as estimate, patch.object(viewer.estimator,'DEBUG',False), patch.object(viewer.config,'get_config',return_value=cfg):
+                app=viewer.create_app(source,interval=0,step=6,window_size=6,output_dir=root/'runs')
+                client=app.test_client()
+                self.assertEqual(estimate.call_count,0)
+                client.post('/control/start')
+                deadline=time.monotonic()+5
+                while not client.get('/state').json['done'] and time.monotonic()<deadline:
+                    time.sleep(.01)
+                state=client.get('/state').json
+                self.assertTrue(state['done'])
+                self.assertIn('端数発話',state['status'])
+                self.assertEqual(estimate.call_count,2)
+                self.assertEqual([call.args[0][0]['utterance'] for call in estimate.call_args_list],['発話1','発話7'])
+                self.assertTrue(all(len(call.args[0])==6 for call in estimate.call_args_list))
+            output=Path(state['output'])
+            with (output/'predictions.csv').open() as stream:
+                rows=list(csv.DictReader(stream))
+            self.assertEqual(len(rows),36)
+            self.assertEqual({row['Human_Turn'] for row in rows},{'6','12'})
+            self.assertEqual({row['Round'] for row in rows},{'1','2'})
+            self.assertEqual({row['Window_Start_Log_Index'] for row in rows},{'0','6'})
+            second=next(row for row in rows if (row['Method'],row['Round'],row['Pair'])==('MAVeRD','2','A–B'))
+            alpha=1/(1+2*viewer.estimator.GAMMA)
+            self.assertAlmostEqual(float(second['Prediction']),alpha*.7+(1-alpha)*.2)
+            metadata=json.loads((output/'metadata.json').read_text())
+            self.assertEqual(metadata['step'],6)
+            self.assertEqual(metadata['window_size'],6)
+
     def test_saves_six_methods_each_round_and_keeps_runs(self):
         with tempfile.TemporaryDirectory() as td:
             root=Path(td)

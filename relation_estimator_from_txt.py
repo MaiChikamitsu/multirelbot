@@ -43,7 +43,8 @@ def _pair_label(pair: Tuple[str, str]) -> str:
 class EMAScorer:
     """各試行ごとに独立したEMA状態を保持するクラス"""
 
-    def __init__(self, use_ema: bool = True, gamma: float = 0.8, max_history_sessions: int = 3):
+    def __init__(self, use_ema: bool = True, gamma: float = 0.8, max_history_sessions: int = 3, debug=None):
+        self.debug = DEBUG if debug is None else debug
         self.use_ema = use_ema
         self.gamma = gamma  # 時間減衰率
         self.max_history_sessions = max_history_sessions  # 過去何セッション分保持するか
@@ -77,7 +78,7 @@ class EMAScorer:
             # 初回はそのままセット
             self.scores[pair] = raw_score
             self.history[pair].append(session_utterance)
-            if DEBUG and self.use_ema:
+            if self.debug and self.use_ema:
                 print(
                     f"    EMA {_pair_label(pair)}: raw={raw_score:+.1f}, "
                     f"alpha=1.00, ema={raw_score:+.1f} (初回)"
@@ -101,7 +102,7 @@ class EMAScorer:
                 updated = alpha * raw_score + (1 - alpha) * prev
                 self.scores[pair] = updated
 
-                if DEBUG:
+                if self.debug:
                     print(
                         f"    EMA {_pair_label(pair)}: raw={raw_score:+.1f}, "
                         f"prev={prev:+.1f}, alpha={alpha:.2f}, ema={updated:+.1f}"
@@ -113,7 +114,7 @@ class EMAScorer:
                 # EMA無効時は生スコアをそのまま使用
                 self.scores[pair] = raw_score
                 self.history[pair].append(session_utterance)
-                if DEBUG:
+                if self.debug:
                     print(f"    score {_pair_label(pair)}: {raw_score:+.1f} (EMA無効)")
                 result = raw_score
 
@@ -216,6 +217,68 @@ def split_into_rounds(
     return round_end_indices
 
 
+def build_relation_prompt(logs, participants, max_history):
+    """Build the exact user prompt shared by inference and the viewer."""
+    # 会話履歴をフィルタリング（ロボット発話も含む）
+    filtered_logs = filter_logs_by_human_count(logs, max_history, exclude_robot=False)
+
+    # プロンプト作成（community_analyzer.pyと同じ）
+    conversation = "\n".join(
+        [f"[{log['speaker']}] {log['utterance']}" for log in filtered_logs]
+    )
+    pair_lines = "\n".join(
+        [f"- {a} × {b}" for a, b in combinations(participants, 2)]
+    )
+    output_format = "\n".join(
+        [f"{a}-{b}: " for a, b in combinations(participants, 2)]
+    )
+
+    return f"""
+提示された会話区間について、各ペア間の「受容・協調」と
+「反対・競合」のバランスを−1.0から＋1.0で評価してください。
+
+評価するのは、この区間でのやり取りです。
+普段の仲の良さ、人格、友情の有無は推測しないでください。
+
+正の根拠：
+相手の意見への賛同、提案の採用、相手の懸念を踏まえた修正、
+互いの案を組み合わせること、相手への支持。
+
+負の根拠：
+相手の意見や提案への反対、実現可能性への疑義、
+相手の根拠を退けること、自分の案を優先するための反論、
+折り合いのつかない主張の応酬。
+
+建設的で丁寧な議論でも、反対・競合が優勢なら負の値にしてください。
+負の値は、相手を嫌っていることや敵意があることを意味しません。
+軽い反対・競合には弱い負の値を付けてください。
+
+「なるほど」「確かに」などは、その後の発言も含めて判断してください。
+発言を理解したことと、その意見に賛同したことを区別してください。
+質問や会話への参加だけを正の根拠としないでください。
+
+＋1.0：強い相互支持・協調
+＋0.5：賛同・受容が優勢
+0.0：受容と反対が釣り合う、または判断材料が乏しい
+−0.5：反対・競合が優勢
+−1.0：強い対立が継続し、相互に受け入れない
+
+各ペアを独立に、小数第1位までで評価してください。
+指定された区間外の会話や、最終的な合意を推測して補わないでください。
+出力形式を厳守し、理由・補足説明は加えないでください。
+
+評価対象は以下のペアです（ロボットは含みません）：
+{pair_lines}
+
+会話：
+{conversation}
+
+出力形式：
+{output_format}
+"""
+
+
+
 def estimate_relation_once(
     logs: List[Dict[str, str]],
     participants: List[str],
@@ -236,45 +299,7 @@ def estimate_relation_once(
     Returns:
         {('A', 'B'): 0.5, ...}
     """
-    # 会話履歴をフィルタリング（ロボット発話も含む）
-    filtered_logs = filter_logs_by_human_count(logs, max_history, exclude_robot=False)
-
-    # プロンプト作成（community_analyzer.pyと同じ）
-    conversation = "\n".join(
-        [f"[{log['speaker']}] {log['utterance']}" for log in filtered_logs]
-    )
-    pair_lines = "\n".join(
-        [f"- {a} × {b}" for a, b in combinations(participants, 2)]
-    )
-    output_format = "\n".join(
-        [f"{a}-{b}: " for a, b in combinations(participants, 2)]
-    )
-
-    prompt = f"""
-以下の会話を読み、{', '.join(participants)}の「仲の良さ（親密度）」を -1.0 〜 +1.0 の間の**実数（小数第1位まで）**で評価してください。
-0.0 は特に親しさも対立も感じない「中立的な状態」です。
-そこから -1.0（強い対立） 〜 +1.0（非常に親しい） に向けて、どれくらい離れているかを評価してください。
-出力形式を厳守し、理由・補足説明などは一切加えないでください。
-
-具体例：
--1.0 例：皮肉、批判、無視、相手を無視して話を進める
-+1.0 例：共感、褒める、相手に話題を振る、一緒に行動する
-
-評価対象は以下のペアです（ロボットは含みません）：
-{pair_lines}
-
-会話：
-{conversation}
-
-出力形式：
-{output_format}
-"""
-
-    # if DEBUG:
-        # print(f"\n  📝 LLMへの入力プロンプト:")
-        # print(f"  {'='*60}")
-        # print(prompt)
-        # print(f"  {'='*60}")
+    prompt = build_relation_prompt(logs, participants, max_history)
 
     # Azure OpenAI API呼び出し
     client, deployment = get_azure_chat_completion_client(_CFG.llm, model_type="relation")

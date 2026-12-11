@@ -1,0 +1,244 @@
+Method,Episode,Run,Round,Trial,Pair,Prediction
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–B,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–C,0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,1,1,B–C,0.4
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–B,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–C,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,1,1,B–C,0.4
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–B,0.1
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,1,1,A–C,0.2
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,1,1,B–C,0.4
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–B,0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,2,1,B–C,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–B,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–C,0.15000000000000002
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,2,1,B–C,0.30000000000000004
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–B,0.2111111111111111
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,2,1,A–C,0.1285714285714286
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,2,1,B–C,0.3230769230769231
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–B,0.4
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–C,0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,3,1,B–C,0.4
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–B,0.26666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–C,0.20000000000000004
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,3,1,B–C,0.3333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–B,0.3209302325581395
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,3,1,A–C,0.20943396226415095
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,3,1,B–C,0.3607843137254902
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–B,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,4,1,B–C,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–B,0.26666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–C,0.13333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,4,1,B–C,0.20000000000000004
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–B,0.20570236439499304
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,4,1,A–C,0.20943396226415095
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,4,1,B–C,0.3607843137254902
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–B,-0.5
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–C,0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,5,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–B,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–C,0.19999999999999998
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,5,1,B–C,0.16666666666666666
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–B,-0.0222376757842683
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,5,1,A–C,0.23684499063456527
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,5,1,B–C,0.2673801898983089
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,6,1,B–C,0.3
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–B,-0.3666666666666667
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–C,0.13333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,6,1,B–C,0.13333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–B,-0.22937775042232808
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,6,1,A–C,0.18838713276113567
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,6,1,B–C,0.2789311141552817
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,7,1,B–C,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–B,-0.6333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–C,0.13333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,7,1,B–C,0.20000000000000004
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–B,-0.3760804466747195
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,7,1,A–C,0.11117929146558826
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,7,1,B–C,0.2465822968785269
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,8,1,B–C,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–B,-0.7333333333333334
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–C,0.06666666666666667
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,8,1,B–C,0.16666666666666666
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–B,-0.5196846314055057
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,8,1,A–C,0.1073922686113917
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,8,1,B–C,0.1630517085050422
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,9,1,B–C,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–B,-0.7666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–C,0.03333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,9,1,B–C,0.06666666666666667
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–B,-0.641490266658038
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,9,1,A–C,0.1073922686113917
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,9,1,B–C,0.1630517085050422
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–C,0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,10,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–B,-0.7666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–C,0.13333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,10,1,B–C,0.03333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–B,-0.6517479337937256
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,10,1,A–C,0.22960529614223452
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,10,1,B–C,0.13375258745251328
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–B,-0.6
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–C,0.4
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,11,1,B–C,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–B,-0.7000000000000001
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–C,0.2333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,11,1,B–C,0.10000000000000002
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–B,-0.6337298509964674
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,11,1,A–C,0.28435937835874014
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,11,1,B–C,0.1624063126028103
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,12,1,B–C,0.3
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–B,-0.6666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–C,0.26666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,12,1,B–C,0.20000000000000004
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–B,-0.6476055103355655
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,12,1,A–C,0.19398713406524007
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,12,1,B–C,0.21879716809346178
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–B,-0.9
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,13,1,B–C,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–B,-0.7333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–C,0.16666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,13,1,B–C,0.16666666666666666
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–B,-0.7830102794688458
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,13,1,A–C,0.19398713406524007
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,13,1,B–C,0.21879716809346178
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–B,-0.9
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,14,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–B,-0.8333333333333334
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–C,0.03333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,14,1,B–C,0.13333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–B,-0.8215952796440287
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,14,1,A–C,0.12450750152038333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,14,1,B–C,0.16359402306861895
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,15,1,B–C,-0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–B,-0.8666666666666667
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–C,0.03333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,15,1,B–C,-0.03333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–B,-0.8144350410352659
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,15,1,A–C,0.11168977059968074
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,15,1,B–C,-0.055967585064605016
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–B,-0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–C,0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,16,1,B–C,-0.6
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–B,-0.6000000000000001
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–C,0.10000000000000002
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,16,1,B–C,-0.2333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–B,-0.6825231058367307
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,16,1,A–C,0.13894601424175457
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,16,1,B–C,-0.31258664871337616
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–C,0.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,17,1,B–C,0.4
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–B,-0.5333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–C,0.10000000000000002
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,17,1,B–C,-0.13333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–B,-0.6893714185966324
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,17,1,A–C,0.10026393900741311
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,17,1,B–C,-0.15034014399721582
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–B,-1.0
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–C,0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,18,1,B–C,-0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–B,-0.6
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–C,0.13333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,18,1,B–C,-0.13333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–B,-0.8073913963334742
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,18,1,A–C,0.144948554147461
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,18,1,B–C,-0.16979933522087737
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–C,0.4
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,19,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–B,-0.7999999999999999
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–C,0.20000000000000004
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,19,1,B–C,0.10000000000000002
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–B,-0.7675577923522152
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,19,1,A–C,0.25229343876553295
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,19,1,B–C,-0.06729198901233732
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–C,0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,20,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–B,-0.8333333333333334
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–C,0.43333333333333335
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,20,1,B–C,0.0
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–B,-0.7785477000919798
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,20,1,A–C,0.41835670331837677
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,20,1,B–C,-0.005240064304497069
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–C,0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,21,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–B,-0.7333333333333334
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–C,0.43333333333333335
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,21,1,B–C,0.10000000000000002
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–B,-0.7519394006028268
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,21,1,A–C,0.3738304587591645
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,21,1,B–C,0.016219981434592877
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–B,-0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–C,0.5
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,22,1,B–C,0.2
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–B,-0.5666666666666667
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–C,0.4666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,22,1,B–C,0.13333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–B,-0.6393905831878948
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,22,1,A–C,0.40457352436365657
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,22,1,B–C,0.08823409529251104
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–B,-0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–C,-0.5
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,23,1,B–C,0.4
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–B,-0.39999999999999997
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–C,0.06666666666666665
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,23,1,B–C,0.23333333333333336
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–B,-0.5064005427537668
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,23,1,A–C,-0.0007013521433579528
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,23,1,B–C,0.20668618674672418
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–B,-0.7
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,24,1,B–C,0.3
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–B,-0.39999999999999997
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–C,0.03333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,24,1,B–C,0.30000000000000004
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–B,-0.579956567543369
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,24,1,A–C,0.026138027425767305
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,24,1,B–C,0.2279325012397287
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–B,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–C,-0.3
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,25,1,B–C,0.4
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–B,-0.3
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–C,-0.2333333333333333
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,25,1,B–C,0.3666666666666667
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–B,-0.4251394984305801
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,25,1,A–C,-0.06465763722505875
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,25,1,B–C,0.29535706971945885
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–C,0.1
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,26,1,B–C,0.0
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–B,-0.4666666666666666
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–C,-0.033333333333333326
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,26,1,B–C,0.2333333333333333
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–B,-0.5720284097038638
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,26,1,A–C,-0.017123677287108768
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,26,1,B–C,0.22608946425054263
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–B,-0.8
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–C,0.2
+LLM-only,conversation_experiment_mujinto,20261029_134823_057262,27,1,B–C,0.1
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–B,-0.5
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–C,9.25185853854297e-18
+LLM + SMA,conversation_experiment_mujinto,20261029_134823_057262,27,1,B–C,0.16666666666666666
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–B,-0.6586437555610584
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,27,1,A–C,0.09275672619827018
+MAVeRD,conversation_experiment_mujinto,20261029_134823_057262,27,1,B–C,0.17117245020413904

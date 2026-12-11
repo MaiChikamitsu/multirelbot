@@ -1,0 +1,6 @@
+{
+  "step": 6,
+  "num_trials": 1,
+  "reference": "full conversation",
+  "aggregation": "mean after per-trial MAVeRD; any missing trial leaves aggregate missing"
+}

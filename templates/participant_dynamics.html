@@ -1,0 +1,71 @@
+{% macro delta_row(label, data) %}
+<tr><th scope="row">{{ label }}</th>
+{% if data %}
+<td>{{ data.n }}</td>
+{% for key,name in dynamics.methods %}
+{% set m = data.metrics[key] %}<td>{{ num(m.mae) }} / {{ signed(m.r) }}</td>
+{% endfor %}
+{% else %}<td colspan="5">データなし</td>{% endif %}</tr>
+{% endmacro %}
+{% macro delta_headers() %}
+<thead><tr><th scope="col">対象</th><th scope="col">差分数</th>{% for key,name in dynamics.methods %}<th scope="col">{{ name }}</th>{% endfor %}</tr></thead>
+{% endmacro %}
+<section id="dynamics">
+<h2>前回からの変化とペアの順位</h2>
+<p>対象はP25の同じ5試行平均です。人の値は参加者3人の平均。6発話ごとに、同じペアの前回値との差を計算しました。表の「変化なし」は差分を常に0とする基準です。</p>
+{% if dynamics.adjacent %}
+<h3>前回からの変化量　MAE / 相関 r</h3>
+<div class="table-wrap"><table>
+{{ delta_headers() }}
+<tbody>{{ delta_row('6会話まとめ', dynamics.adjacent) }}
+{% for e in dynamics.experiments %}{{ delta_row(e.title, e.adjacent) }}{% endfor %}
+</tbody></table></div>
+<p class="small">参考として差が0.1未満を横ばいとしたとき、全体での上昇・横ばい・下降の一致率は
+{% for key,name in dynamics.methods %}{{ name }} {{ '%.1f'|format(100*dynamics.adjacent.metrics[key].three_way) }}%{% if not loop.last %}、{% endif %}{% endfor %}。
+人が0.1以上動いた{{ dynamics.adjacent.changed }}点では、同じ方向に0.1以上動いた割合は
+{% for key,name in dynamics.methods[1:] %}{{ name }} {{ '%.1f'|format(100*dynamics.adjacent.metrics[key].changed_match) }}%{% if not loop.last %}、{% endif %}{% endfor %}でした。</p>
+
+{% if dynamics.unanimous %}
+<h3>3人が同じ方向に動いた場面　全{{ dynamics.unanimous.n }}差分</h3>
+<p>3人とも上昇、または3人とも下降と評定した隣接時点のみを比較。上昇は{{ dynamics.unanimous.rises }}件、下降は{{ dynamics.unanimous.falls }}件です。</p>
+<div class="baseline-grid">
+{% for key,name in dynamics.methods %}
+{% set m = dynamics.unanimous.metrics[key] %}
+<div class="baseline-card"><h3>{{ name }}</h3><div class="baseline-bar"><span>差分MAE</span><span class="track" aria-hidden="true"><span class="fill {{ key }}" style="width:{{ 100*m.mae/0.35 }}%"></span></span><strong>{{ num(m.mae) }}</strong></div>
+<p class="small">方向一致 {{ '%.1f'|format(100*m.sign_match) }}%</p></div>
+{% endfor %}
+</div>
+<p class="small">方向一致は差分の正負で判定します。すべて上昇と答えたときの一致率は {{ '%.1f'|format(100*dynamics.unanimous.rises/dynamics.unanimous.n) }}% です。対象は人の評定で事後的に選んだ場面です。</p>
+<div class="table-wrap"><table>
+{{ delta_headers() }}
+<tbody>{{ delta_row('6会話まとめ', dynamics.unanimous) }}
+{% for e in dynamics.experiments %}{{ delta_row(e.title, e.unanimous) }}{% endfor %}
+</tbody></table></div>
+{% endif %}
+
+<h3>参照する時点をずらした比較　MAE / 相関 r</h3>
+<div class="table-wrap"><table>
+{{ delta_headers() }}
+<tbody>{% for gap,s in dynamics.lags %}{{ delta_row(gap ~ '時点前との差（' ~ (gap*6) ~ '発話）', s) }}{% endfor %}</tbody>
+</table></div>
+
+{% if dynamics.calibration %}
+<h3>差分の振れ幅を別の会話で調整</h3>
+<p>対象会話を外し、残りの会話でMAVeRDの差分に掛ける係数を0〜1の範囲で選びました。調整後の全体MAEは {{ num(dynamics.calibrated_mae) }} でした。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">評価会話</th><th scope="col">差分数</th><th scope="col">係数</th><th scope="col">調整後MAE</th><th scope="col">変化なしMAE</th></tr></thead>
+<tbody>{% for row in dynamics.calibration %}<tr><th scope="row">{{ row.id[:4] }}</th><td>{{ row.n }}</td><td>{{ num(row.scale) }}</td><td>{{ num(row.mae) }}</td><td>{{ num(row.zero) }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endif %}
+
+{% if dynamics.ranking %}
+<h3>同じ時点で、どちらの関係を高く評価したか</h3>
+<p>同じ会話・時点で対象ペア2組を比較。人の平均評定が同点の比較は除き、システムが同点を予測した場合は0.5点としました。全ペアを同点とする基準は50%です。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">対象</th><th scope="col">順位の比較数</th>{% for key,name in dynamics.methods[1:] %}<th scope="col">{{ name }}</th>{% endfor %}</tr></thead>
+<tbody>{% for e in [dict(title='6会話まとめ',ranking=dynamics.ranking)] + dynamics.experiments %}
+<tr><th scope="row">{{ e.title }}</th>
+{% if e.ranking %}<td>{{ e.ranking.n }}</td>{% for key,name in dynamics.methods[1:] %}<td>{{ '%.1f' | format(100*e.ranking.scores[key]) }}%</td>{% endfor %}{% else %}<td colspan="4">データなし</td>{% endif %}</tr>
+{% endfor %}</tbody></table></div>
+{% endif %}
+<p class="small">保存済みの会話全文を使った事後評価であり、未来の発話を見ないリアルタイム予測の結果ではありません。同じ会話の時点やペアには依存があるため、件数を独立した標本数として有意差を検定していません。</p>
+{% else %}<p>共通する連続時点の評定がありません。</p>{% endif %}
+</section>

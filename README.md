@@ -42,6 +42,16 @@
    - Web UI でログディレクトリ名を元に画像リフレッシュ対応
 
 ## 実行手順
+
+通常はリポジトリ直下で `python3 experiment_workspace.py` を実行し、
+[実験ワークスペース](http://127.0.0.1:8888/) を開きます。
+リアルタイム、推定、全試行一覧、本実験レポート、予備実験レポートへ
+画面上部のナビゲーションから移動できます。
+録音する場合は、別ターミナルで `python3 realtime_communicator.py` を起動します。
+ワークスペースでは保存済みレポートを表示します。推定結果は全試行一覧で確認できます。
+
+### リアルタイム画面を単独で起動する場合
+
 1. **サーバ起動**  
    python graph_realtime_web.py
    
@@ -274,6 +284,18 @@ APIの応答待ち中は再生も待ちます。一時停止しても実行中�
 ```bash
 python3 text_relation_viewer.py --input estimation_accuracy/conversation1.txt --step 3 --interval 1
 ```
+
+6発話を1セッションとして推定・EMA更新する場合は、次のように指定します。
+
+```bash
+python3 text_relation_viewer.py --input estimation_accuracy/conversation_experiment_mujinto.txt --step 6 --window-size 6
+```
+
+`--step` は推定間隔とEMAの発話数の集計区間、`--window-size` はLLMに読ませる履歴の長さです。
+上の指定では6・12・18発話目……で推定し、EMAの今回の重みも直前の6発話内の各話者の発話数から計算します。
+両者は独立した設定なので、`--window-size 6` だけでは6発話セッションにはなりません。
+既定の更新間隔は3発話のままです。実行ごとの保存先と `metadata.json` により3発話条件と6発話条件を区別できます。
+この指定はセッション間隔・入力長を変更するもので、減衰率やEMAの保持履歴数など論文の他のパラメータまでは変更しません。
 
 入力は `[A] 発言` の形式です。最後に指定間隔に満たない発話が残った場合、
 その発話は表示のみ行い、追加の推定は行いません。

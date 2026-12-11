@@ -196,4 +196,6 @@ def render_summary(records, human_report_path='human_group_report.html', pooled_
 
 def render_page(out, records, pooled_records=(), scatter_points=(), combined_html=''):
     page = '<!doctype html><html lang="ja"><meta charset="utf-8"><title>相関係数の一覧</title><style>body{font:16px system-ui;max-width:1400px;margin:30px auto;padding:0 16px;color:#182335}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:8px;border:1px solid #dce2ea}th{background:#eaf0f8}h3{margin-top:36px}details{margin-top:30px}</style><p><a href="report.html">分析ファイル一覧へ</a> ／ <a href="correlation_summary.csv">相関一覧CSV</a></p>'
+    page += '<nav aria-label="分析ページの移動" style="position:sticky;top:0;z-index:10;background:#eff6ff;border:2px solid #2563eb;border-radius:8px;padding:14px;margin:20px 0;box-shadow:0 2px 5px #0001"><a href="human_rating_distribution.html" style="color:#1746a2;font-size:18px;font-weight:bold">文字版・動画版・実験参加者版：個々の回答の分布図・3グループ同士の散布図を見る →</a></nav>'
+    page += '<p><a href="method_significance.html" style="font-size:18px;font-weight:bold">論文と同じ方法での有意差検定（MAE・相関）を見る →</a></p>'
     (out/'correlation_report.html').write_text(page+combined_html+render_summary(records,pooled_records=pooled_records,scatter_points=scatter_points)+'</html>', encoding='utf-8')

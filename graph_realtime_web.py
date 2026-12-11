@@ -15,7 +15,6 @@ def index():
 
 
 # ====== Socket.IO ======
-@socketio.on("control")           # ブラウザ ▶ / ⏸ ボタン → サーバへ
 def handle_control(data):
     """
     data = {"action": "start"}  または  {"action": "stop"}
@@ -24,7 +23,6 @@ def handle_control(data):
     emit("control", data, broadcast=True, include_self=False)
 
 
-@socketio.on("graph_updated")     # Python クライアント → サーバへ
 def relay_graph_event(data):
     """
     グラフ画像が保存されたら Python クライアントが emit してくる
@@ -39,7 +37,6 @@ def relay_graph_event(data):
     )
 
 
-@socketio.on("conversation_update")  # Python クライアント → サーバへ
 def relay_conversation(msg):
     """
     msg = {"speaker": "小野寺", "utterance": "こんにちは"}
@@ -47,7 +44,6 @@ def relay_conversation(msg):
     emit("conversation_update", msg, broadcast=True)
 
 
-@socketio.on("robot_speak")  # Pythonクライアント → サーバへ
 def relay_robot_speak(msg):
     """
     msg = {"speaker": "ロボット", "utterance": "〇〇さん、どう思いますか？"}
@@ -55,6 +51,16 @@ def relay_robot_speak(msg):
     """
     emit("conversation_update", msg, broadcast=True)
     emit("robot_log", msg, broadcast=True)
+
+
+def register_live_events(server):
+    server.on_event("control", handle_control)
+    server.on_event("graph_updated", relay_graph_event)
+    server.on_event("conversation_update", relay_conversation)
+    server.on_event("robot_speak", relay_robot_speak)
+
+
+register_live_events(socketio)
 
 
 if __name__ == "__main__":

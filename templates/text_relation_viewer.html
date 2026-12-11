@@ -3,20 +3,30 @@
 <style>
 body{font-family:system-ui,sans-serif;margin:24px;background:#f4f6fa;color:#182332}button{padding:10px 20px;margin-right:8px;cursor:pointer}main{display:grid;grid-template-columns:1fr 1fr;gap:20px}section{background:white;border-radius:12px;padding:20px}svg{width:100%;height:320px}#conversation{height:660px;overflow:auto}p{line-height:1.6}#status{font-weight:bold} @media(max-width:800px){main{grid-template-columns:1fr}}
 table{border-collapse:collapse;width:100%;margin-top:12px}th,td{padding:12px 16px;border-bottom:1px solid #dce2eb;text-align:right;font-variant-numeric:tabular-nums}th:first-child{text-align:left}thead th{background:#f0f4fa}caption{text-align:left;margin-bottom:8px;color:#526174}.selected-pair{background:#edf4ff}.positive{color:#1765a7}.negative{color:#b64e24}.neutral{color:#526174}.table-wrap{overflow-x:auto}
+#prompt-panel{margin:0 0 16px;padding:12px 16px;background:#fff;border-radius:8px;color:#526174}#prompt{display:block;box-sizing:border-box;width:100%;margin:0 0 8px;padding:8px;border:1px solid #dce2eb;border-radius:4px;background:#fff;color:inherit;font:14px/1.6 system-ui,sans-serif;resize:vertical;min-height:160px;user-select:text;cursor:text}#copy-prompt{font-size:12px;padding:5px 10px}
 </style>
-<h1>テキストから関係推定：6手法比較</h1>
+<aside id="prompt-panel"><textarea id="prompt" readonly rows="12" aria-label="LLMへの入力プロンプト" spellcheck="false">{{ prompt }}</textarea><button id="copy-prompt" type="button">コピー</button></aside>
+<p><a href="/human-ratings">人の評価の推移（3発話ごと） →</a></p><p><a href="/full-context">全文・相対評価モード →</a></p><h1>テキストから関係推定：6手法比較</h1>
+<p><a href="/llm-only">LLM-onlyの値だけを高速取得 →</a></p>
 <p>LLM-only・SMA（直近3回）・MAVeRDは同じLLM生スコアを使用。各手法は設定したウィンドウ内の会話を評価し、MAVeRDのEMA重みは累積発話数の差分から計算します。感情・スタンスは既存の辞書ルールです。各回1試行です。</p>
 <p>発話頻度の関係値は既存仕様で常に0です。会話の頻度だけでは好意・対立を決めず、別途「交流強度（0〜1）」を表示します。</p>
 <section><h2>ペアごとに6手法の推移を比較</h2><label>ペア <select id="pair"></select></label><svg id="comparison" viewBox="0 0 500 360"></svg><h3>推定インデックスごとの比較表</h3><div id="table" class="table-wrap"></div><p id="intensity"></p></section>
 <h2>手法別の関係図</h2><div id="methods" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px"></div>
 <p id="info"></p><button id="start">▶ 開始・再開</button><button id="pause">一時停止</button><p id="status">読み込み中</p>
-<main><div><section><h2>MAVeRDの関係図</h2><svg id="graph" viewBox="0 0 500 320"></svg><p id="values">推定待ち</p></section><section><h2>MAVeRDの推移</h2><svg id="trend" viewBox="0 0 500 320"></svg><p>横軸：人間の累積発話数 ／ 縦軸：関係値（−1〜+1）</p></section></div><section><h2>会話</h2><div id="conversation"></div></section></main>
+<main><a href="/comparisons" target="_blank" rel="noopener">全試行と人評価の誤差・散布図 →</a><div><section><h2>MAVeRDの関係図</h2><svg id="graph" viewBox="0 0 500 320"></svg><p id="values">推定待ち</p></section><section><h2>MAVeRDの推移</h2><svg id="trend" viewBox="0 0 500 320"></svg><p>横軸：人間の累積発話数 ／ 縦軸：関係値（−1〜+1）</p></section></div><section><h2>会話</h2><div id="conversation"></div></section></main>
 <script>
 const colors=['#2874c9','#db7041','#319776','#955ac5','#aa860b','#253645'];
 let latest=null;
+document.getElementById('copy-prompt').onclick=async()=>{
+const field=document.getElementById('prompt'),button=document.getElementById('copy-prompt');
+try{await navigator.clipboard.writeText(field.value);button.textContent='コピーしました'}
+catch(error){field.focus();field.select();button.textContent=document.execCommand('copy')?'コピーしました':'選択した本文をコピーしてください'}
+setTimeout(()=>{button.textContent='コピー'},2000);
+};
 document.getElementById('pair').onchange=()=>{if(latest)render(latest)};
 function element(svg,tag,attrs,text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;svg.appendChild(e);return e}
 function render(s){latest=s;
+const promptBox=document.getElementById('prompt');if(promptBox.value!==s.prompt)promptBox.value=s.prompt;
 const selector=document.getElementById('pair');if(!selector.options.length){for(let i=0;i<s.participants.length;i++)for(let j=i+1;j<s.participants.length;j++){const o=document.createElement('option');o.value=o.textContent=s.participants[i]+'–'+s.participants[j];selector.appendChild(o)}}
 const selected=selector.value,comp=document.getElementById('comparison');comp.replaceChildren();
 const maximum=Math.max(s.step,...s.history.map(h=>h.turn));

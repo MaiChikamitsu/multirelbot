@@ -1,0 +1,566 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>5試行平均と人評価の比較</title>
+<style>body{font:14px/1.6 system-ui;color:#182332;background:#f4f6fa;margin:24px}main{max-width:1800px;margin:auto}a{margin-right:16px}button,select{padding:7px;margin:4px}article{scroll-margin-top:16px;background:white;border-radius:12px;padding:18px;margin:24px 0}h2{margin:0;font-size:19px}h3{margin:8px 0}.method-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.method-columns.single{grid-template-columns:minmax(0,760px)}.method-columns>section{min-width:0;padding:12px;border:1px solid #dce2eb;border-radius:8px}@media(max-width:1000px){.method-columns{grid-template-columns:1fr}}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.grid section{min-width:0}svg{width:100%;height:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:6px;border-bottom:1px solid #ddd;text-align:right;white-space:nowrap}.scroll{overflow:auto}pre{white-space:pre-wrap;max-height:280px;overflow:auto;font-size:12px}.muted{color:#526174}.legend span{margin-right:14px}.filters{position:sticky;top:0;z-index:2;padding:6px 10px;background:#f4f6fa;border-bottom:1px solid #dce2eb}#detail-heading,#maverd-sweep{scroll-margin-top:115px}#maverd-sweep{padding:16px;border-radius:10px;background:white}#smooth-best{font-weight:700}#smooth-charts{max-width:760px}#smooth-charts button{width:100%;margin:0;border:1px solid #afc8dc;border-radius:5px;font:inherit;font-variant-numeric:tabular-nums}#smooth-charts button[aria-pressed=true]{outline:2px solid #123a66;outline-offset:1px}#warnings{color:#a43a24}#overview{background:white;max-height:320px}#overview th,#overview td{font-size:12px;padding:5px}#overview thead{position:sticky;top:0;background:#eef2f8}details{margin-top:8px}@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(320px,1fr));overflow-x:auto}}</style>
+<main><a href="/results-summary">今回の結果まとめ（No.1〜No.4）</a><a href="/full-context">全文・相対評価</a><a href="/llm-only">LLM-only取得</a><a href="/human-ratings">人の評価</a><h1>5試行平均と人評価の比較</h1>
+<p>人の各群の同じペア・同じ発話時点の平均と比較します。予備実験は3発話ごと、本実験は6発話ごとの人評価を使用し、同じ発話数の推定と比較します。欠測・時点のない値は除外し、補間しません。MAE・RMSEは小さいほど誤差が小さく、偏りは「推定−人評価」です。相関rは値が一定の場合は算出できません。</p>
+<div class="filters"><label>会話 <select id="episode"><option value="">すべて</option></select></label><label>モード <select id="mode"><option value="">すべて</option></select></label><label>一覧の手法 <select id="method"><option value="">すべて</option></select></label><button id="refresh">再読み込み</button><label><input id="auto" type="checkbox" checked>10秒ごとに更新</label></div><p id="status"></p><details><summary>比較対象外・読み込み情報</summary><div id="warnings"></div></details>
+<p class="muted">5回平均の保存結果を新しい順に表示します。旧試行で保存されていないプロンプトは復元できません。人評価CSVに登録された対象会話を使用します。</p>
+<details id="maverd-sweep" open><summary>MAVeRD・SMAの設定を比較</summary>
+<p>一括実行を選ぶと、保存済みのLLM値から6会話に同じ設定を適用します。APIを呼ばず、各試行を平滑化してから平均します。</p>
+<label>保存済みの実行 <select id="smooth-source"></select></label><br>
+<label>手法 <select id="smooth-method"><option>MAVeRD</option><option>SMA</option></select></label>
+<span id="maverd-parameters"><label>γ（カンマ区切り） <input id="smooth-gammas" value="0.5,0.6,0.7,0.8,0.9,0.95" size="34"></label>
+<label>保持履歴数 <input id="smooth-histories" value="2,3,4,6" size="16"></label></span>
+<label id="sma-parameters" hidden>SMA窓幅（評定回数、カンマ区切り） <input id="smooth-windows" value="1,2,3,4,6,8" size="16"></label>
+<button id="smooth-run" type="button">設定をまとめて比較</button><p id="smooth-status" role="status"></p>
+<div id="smooth-results" hidden>
+<label>評価範囲 <select id="smooth-episode"></select></label>
+<label>指標 <select id="smooth-metric"><option value="mae">評定値のMAE（小さいほど良い）</option><option value="pearson">評定値の相関 r（大きいほど良い）</option><option value="change_mae">変化量のMAE（小さいほど良い）</option><option value="change_pearson">変化量の相関 r（大きいほど良い）</option></select></label>
+<label id="smooth-group-label">人評価 <select id="smooth-group"><option value="experiment">実験参加者</option><option value="text">文字版</option><option value="video">動画版</option></select></label>
+<p id="smooth-best" role="status"></p><p class="muted">色が濃いほど、選んだ指標で良い結果です。</p><div id="smooth-charts"></div><div id="smooth-breakdown"></div>
+<details><summary>全設定の数値を見る</summary><div id="smooth-table"></div></details></div></details>
+
+<details open><summary>本実験6会話の一括評価</summary>
+<p>各ペア・時点の参加者平均と推定値を比較します。「全対応点」は6会話の対応点をまとめた指標、「会話均等MAE」は会話別MAEの平均です。</p><div id="main-batch-overview" class="scroll"></div></details>
+<details><summary>両会話の総合評価（同じプロンプト・設定）</summary><p>r・MAE・偏りは各会話の3群平均を求め、2会話を等重みで平均します。rはデータを連結した相関ではありません。「悪い方」は会話別の平均rの小さい方／平均MAEの大きい方です。正負一致は両会話・3群の対応点を合算します。片方の結果がない場合、総合値は—です。</p><div id="batch-overview" class="scroll"></div></details>
+<details><summary>実行の早見表（No.・何を試したか）</summary><div id="run-index" class="scroll"></div></details>
+<details><summary>5試行平均の誤差一覧</summary><p>1行＝1実行・1手法の5回平均。数値は3ペア合算の全データです。r・MAE・偏りの代表値は、比較データがある評価群を等重みで集計します。1群のみの場合はその群の値を表示します。対象群のいずれかで指標が算出不能なら—です。正負一致は0以上（正側）・0未満（負側）の2区分が一致した割合（％）です。0は正側に含めます。代表の正負一致は対象群の一致数の合計÷比較数の合計（％）、括弧内は、人評価が負の時点で推定も負だった数／人評価が負の対象数です。負の対象がなければ0/0と表示します。欠測は比較に含めません。ペア別の指標は各グラフ下に表示しています。</p><div id="overview" class="scroll"></div></details>
+<div class="legend"><span style="color:#2874c9">● A−B</span><span style="color:#db7041">● B−C</span><span style="color:#319776">● C−A</span></div>
+<p>散布図：横軸＝人の平均、縦軸＝推定値。灰色の点線は完全一致（y=x）、色付きの実線は各ペアの回帰直線、濃紺の破線は全データの回帰直線です。線は表示範囲の端まで延長しています。点線に近いほど値が一致します。色はペア、各点の説明に発話時点・人数・誤差を表示します。指標はペア別と3ペア合算で算出しています。合算rにはペア間の平均値の違いも反映されます。</p><details><summary>プロンプトの一覧（会話本文・ペア・出力形式は省略）</summary><div id="prompts"></div></details><h2 id="detail-heading">会話別の評価</h2><label>保存結果 <select id="selected-run"></select></label><div id="runs"></div></main>
+<script>
+const groups={text:'文字版',video:'動画版',experiment:'実験参加者'},pairs=[['A-B','A−B','#2874c9'],['B-C','B−C','#db7041'],['A-C','C−A','#319776']];
+let data={runs:[],warnings:[],prompts:[]},signature='';
+const episodeLabels={
+    '1122_mujinto_ari':'11/22 無人島・縛りあり',
+    '1125_ai_ari':'11/25 AI・縛りあり',
+    '1128_mujinto_nashi':'11/28 無人島・縛りなし',
+    '1129_ai_nashi':'11/29 AI・縛りなし',
+    '1201_ai_ari':'12/01 AI・縛りあり',
+    '1202_gaikoku_ari':'12/02 外国人受け入れ・縛りあり',
+    muzintou_ari:'予備実験・無人島',ai_nashi:'予備実験・AI'
+};
+const episodeLabel=id=>episodeLabels[id]||id;
+function methodLabel(method){
+    if(/-relative$/.test(method))return 'LLM-only';
+    if(method==='LLM + SMA'||method.endsWith('-SMA'))return 'SMA';
+    if(method.endsWith('-MAVeRD'))return 'MAVeRD';
+    if(method.endsWith('-EMA'))return 'EMA';
+    return method;
+}
+const comparisonView=new Map();
+const sideBySideMethods=['LLM-only','SMA','MAVeRD'];
+let selectedRunKey='';
+function smoothingLabel(r){const s=r.smoothing;if(!s)return '保存設定';return r.method.endsWith('-SMA')?'窓幅'+s.sma_window+'回':r.method.endsWith('-EMA')?'α='+s.ema_alpha:r.method.endsWith('-MAVeRD')?'γ='+s.gamma+'・履歴'+s.history:'なし'}
+const fmt=v=>v==null?'—':v.toFixed(3);
+const signMatch=m=>!m?.sign_total?'—':(100*m.sign_matches/m.sign_total).toFixed(1)+'%（負 '+(m.negative_hits||0)+'/'+(m.negative_n||0)+'）';
+function node(tag,text,parent){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function table(headers,rows,parent){const wrap=node('div',undefined,parent);wrap.className='scroll';const t=node('table',undefined,wrap),head=node('tr',undefined,node('thead',undefined,t));for(const h of headers)node('th',h,head);const body=node('tbody',undefined,t);for(const values of rows){const tr=node('tr',undefined,body);for(const v of values)node('td',String(v),tr)}return t}
+function scatter(points,parent,stats,overall,change=false){
+const pooled=node('p','全データ（3ペア合算）：r = '+fmt(overall.pearson)+' ｜ n = '+overall.n,parent);pooled.style.fontWeight='bold';
+const legend=node('div',undefined,parent);legend.className='legend';for(const [pair,label,color] of pairs){const m=stats[pair];const item=node('span',label+': r='+fmt(m.pearson)+(m.pearson==null?'（算出不可）':''),legend);item.style.color=color}
+const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 400 340');svg.setAttribute('role','img');svg.setAttribute('aria-label','人評価と推定値の散布図');parent.appendChild(svg);const limit=change?2:1,x=v=>205+v*140/limit,y=v=>160-v*130/limit;function e(tag,attrs,text){const item=document.createElementNS(svg.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))item.setAttribute(k,v);if(text!==undefined)item.textContent=text;svg.appendChild(item);return item}
+for(const v of [-limit,-limit/2,0,limit/2,limit]){e('path',{d:`M${x(v)} 30 V290 M65 ${y(v)} H345`,stroke:v===0?'#aab4c2':'#e2e8f0',fill:'none'});e('text',{x:x(v),y:310,'text-anchor':'middle','font-size':12},v);e('text',{x:54,y:y(v)+4,'text-anchor':'end','font-size':12},v)}e('line',{x1:x(-limit),y1:y(-limit),x2:x(limit),y2:y(limit),stroke:'#64748b','stroke-dasharray':'5 4'});
+for(const [pair,label,color,m] of [...pairs.map(([pair,label,color])=>[pair,label,color,stats[pair]]),['all','全データ','#172554',overall]]){if(m.slope==null)continue;let left=-limit,right=limit;if(m.slope!==0){const a=(-limit-m.intercept)/m.slope,b=(limit-m.intercept)/m.slope;left=Math.max(left,Math.min(a,b));right=Math.min(right,Math.max(a,b))}else if(Math.abs(m.intercept)>limit)continue;if(left>right)continue;const line=e('line',{x1:x(left),y1:y(m.slope*left+m.intercept),x2:x(right),y2:y(m.slope*right+m.intercept),stroke:color,'stroke-width':pair==='all'?3.5:2.5,'stroke-dasharray':pair==='all'?'8 4':'none'});const title=document.createElementNS(svg.namespaceURI,'title');title.textContent=label+' 回帰直線: y='+fmt(m.slope)+'x '+(m.intercept>=0?'+':'')+fmt(m.intercept);line.appendChild(title)}
+e('text',{x:205,y:335,'text-anchor':'middle','font-size':13},change?'人の平均評定の変化量':'人の平均評価');e('text',{transform:'translate(18 160) rotate(-90)','text-anchor':'middle','font-size':13},change?'推定値の変化量':'推定値');
+for(const p of points){const color=pairs.find(pair=>pair[0]===p.pair)?.[2]||'#666',dot=e('circle',{cx:x(p.human),cy:y(p.prediction),r:4,fill:color,opacity:.6});const title=document.createElementNS(svg.namespaceURI,'title');title.textContent=`${p.pair} / 評定${p.human_turn}（${p.from_turn==null?p.turn:p.from_turn+'→'+p.turn}発話） / 人=${fmt(p.human)} (n=${p.n}) / 推定=${fmt(p.prediction)} / 誤差=${fmt(p.error)}`;dot.appendChild(title)}}
+function timeline(points,parent,step,ratingInterval,maxTurn,participantRatings=[],change=false){
+let a=step||ratingInterval,b=ratingInterval;
+while(b) [a,b]=[b,a%b];
+const interval=change?ratingInterval:(step||ratingInterval)*ratingInterval/a;
+const limit=change?2:1;
+const rawStyles={A:['#2563eb','6 4'],B:['#b45309','2 4'],C:['#08765a','10 4 2 4']};
+const hasRatings=participantRatings.length>0;
+let selectedSeries='';
+if(hasRatings){
+    const label=node('label','表示する人評価 ',parent);
+    const select=node('select',undefined,label);
+    for(const [value,name] of [['','参加者平均'],['all','A・B・C 全員'],['A','参加者A'],['B','参加者B'],['C','参加者C']]){
+        node('option',name,select).value=value;
+    }
+    select.onchange=()=>{selectedSeries=select.value;draw()};
+}
+const chart=node('div',undefined,parent);
+function draw(){
+chart.replaceChildren();
+const legend=node('p',selectedSeries
+    ? '実線：システム ／ 青：参加者A ／ 茶：参加者B ／ 緑：参加者C'
+    : '実線：システム ／ 破線：人の平均評価',chart);
+legend.className='muted';
+for(const [pair,label,color] of pairs){
+const selected=points.filter(p=>p.pair===pair).sort((a,b)=>a.turn-b.turn);node('h4',label,chart);
+const individual=participantRatings.filter(p=>p.pair===pair).sort((a,b)=>a.turn-b.turn);
+if(!selected.length&&!individual.length){node('p','対応する評価時点がありません',chart);continue}
+const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 420 235');svg.setAttribute('role','img');svg.setAttribute('aria-label',label+'の人とシステムの評価推移');chart.appendChild(svg);
+const first=change?2*interval:interval,last=Math.max(first,maxTurn||0,selected.at(-1)?.turn||0,selectedSeries?(individual.at(-1)?.turn||0):0),x=t=>48+(t-first)/Math.max(1,last-first)*350,y=v=>100-v*75/limit;
+function e(tag,attrs,text){const item=document.createElementNS(svg.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))item.setAttribute(k,v);if(text!==undefined)item.textContent=text;svg.appendChild(item);return item}
+for(const v of [-limit,-limit/2,0,limit/2,limit]){e('line',{x1:48,y1:y(v),x2:398,y2:y(v),stroke:v===0?'#94a3b8':'#e2e8f0'});e('text',{x:40,y:y(v)+4,'text-anchor':'end','font-size':11},v)}
+const tickStep=interval*Math.max(1,Math.ceil((last-first)/interval/6));
+for(let t=first;t<=last;t+=tickStep)e('text',{x:x(t),y:194,'text-anchor':'middle','font-size':11},t);
+if((last-first)%tickStep)e('text',{x:x(last),y:194,'text-anchor':'middle','font-size':11},last);
+e('text',{x:225,y:220,'text-anchor':'middle','font-size':12},(change?'区間の終了時点':'比較時点')+'（累積人間発話数・'+interval+'発話ごと）');
+function plot(points,key,name,stroke,dash,spacing){
+for(let i=1;i<points.length;i++){
+    const a=points[i-1],b=points[i];
+    if(b.turn-a.turn===spacing&&Number.isFinite(a[key])&&Number.isFinite(b[key])){
+        e('line',{x1:x(a.turn),y1:y(a[key]),x2:x(b.turn),y2:y(b[key]),stroke,'stroke-width':2,'stroke-dasharray':dash});
+    }
+}
+for(const p of points){
+    if(!Number.isFinite(p[key]))continue;
+    const dot=e('circle',{cx:x(p.turn),cy:y(p[key]),r:3.3,fill:key==='prediction'?stroke:'white',stroke,'stroke-width':1.5});
+    const title=document.createElementNS(svg.namespaceURI,'title');
+    title.textContent=label+' / '+p.turn+'発話 / '+name+'='+fmt(p[key]);
+    dot.appendChild(title);
+}}
+plot(selected,'prediction','システム',selectedSeries?'#263446':color,'none',interval);
+if(selectedSeries){
+    for(const role of selectedSeries==='all'?['A','B','C']:[selectedSeries]){
+        const [stroke,dash]=rawStyles[role];
+        plot(individual,role,'参加者'+role,stroke,dash,ratingInterval);
+    }
+}else{
+    plot(selected,'human','人の平均',color,'6 4',interval);
+}
+if(individual.length){
+    const raw=node('details',undefined,chart);
+    node('summary',change?'参加者A・B・Cの変化量':'参加者A・B・Cの生評定',raw);
+    raw.ontoggle=()=>{
+        if(!raw.open)return;
+        table(['発話','参加者A','参加者B','参加者C'],
+            individual.map(p=>[p.turn,...['A','B','C'].map(role=>fmt(p[role]))]),raw);
+        raw.ontoggle=null;
+    };
+}
+}}
+draw();
+}
+const resultKey=r=>JSON.stringify([r.id,r.method,r.mode,r.trial]);
+function jumpToResult(link,r){
+    link.href='#detail-heading';
+    link.onclick=()=>{selectedRunKey=resultKey(r);render()};
+}
+function ratingChanges(ratings,interval){
+    const byPoint=new Map(ratings.map(p=>[p.pair+'|'+p.turn,p]));
+    return ratings.flatMap(p=>{
+        const previous=byPoint.get(p.pair+'|'+(p.turn-interval));
+        if(!previous)return [];
+        const point={pair:p.pair,turn:p.turn};
+        for(const role of ['A','B','C']){
+            if(Number.isFinite(p[role])&&Number.isFinite(previous[role]))point[role]=p[role]-previous[role];
+        }
+        return Object.keys(point).length>2?[point]:[];
+    });
+}
+function render(){const runs=data.runs.filter(r=>(!document.getElementById('episode').value||r.experiment===document.getElementById('episode').value)&&(!document.getElementById('mode').value||r.mode===document.getElementById('mode').value)&&(!document.getElementById('method').value||methodLabel(r.method)===document.getElementById('method').value));document.getElementById('status').textContent=`${runs.length}件の保存結果（API呼び出しなし）`;
+const batchBox=document.getElementById('batch-overview');batchBox.replaceChildren();
+const methodFilter=document.getElementById('method').value;
+const batches=(data.batches||[]).filter(b=>!methodFilter||methodLabel(b.method)===methodFilter);
+const batchRows=batches.filter(b=>!b.main_batch).map(b=>{const island=b.episodes.find(e=>e.experiment==='muzintou_ari'),ai=b.episodes.find(e=>e.experiment==='ai_nashi');return [b.batch_id,b.method,b.complete?'両会話完了':'片方のみ・未完了',fmt(b.r),fmt(b.mae),fmt(b.bias),b.complete?signMatch(b):'—',fmt(b.worst_r),fmt(b.worst_mae),fmt(island?.r),fmt(island?.mae),fmt(ai?.r),fmt(ai?.mae)]});
+if(batchRows.length)table(['実行セット','手法','状態','総合平均r','総合平均MAE','総合平均偏り','正負一致（負）','悪い方のr','悪い方のMAE','無人島r','無人島MAE','AI r','AI MAE'],batchRows,batchBox);else node('p','まだ両会話評価の結果がありません。評価画面で「無人島＋AI」を選んで実行してください。',batchBox);
+const index=document.getElementById('run-index');index.replaceChildren();
+const indexTable=node('table',undefined,index),indexHead=node('tr',undefined,node('thead',undefined,indexTable));for(const title of ['No.','何を試したか'])node('th',title,indexHead);const indexBody=node('tbody',undefined,indexTable);
+for(const [i,r] of runs.entries()){const row=node('tr',undefined,indexBody),number=node('td',undefined,row),link=node('a',String(i+1),number);jumpToResult(link,r);const cell=node('td',undefined,row);cell.style.textAlign='left';cell.style.whiteSpace='normal';const scope=r.mode.startsWith('全文・相対評価')?'全文参照':r.window_size==null?'参照範囲不明':'直近'+r.window_size+'発話';const description=node('a',`${r.experiment} ／ ${r.mode}・${r.method} ／ ${r.step??'不明'}発話ごと・${scope} ／ 試行${r.trial} ／ ${r.prompt_id||'プロンプト未保存'}`,cell);jumpToResult(description,r);
+if(r.prompt_id){const prompt=(data.prompts||[]).find(p=>p.id===r.prompt_id);const text=prompt?.base?r.prompt_delta.replace(/\n/g,' ／ '):prompt?.instructions.split('\n').filter(Boolean).slice(0,2).join(' ');if(text){const note=node('div',text,cell);note.className='muted';note.style.fontSize='12px'}}}
+const overview=document.getElementById('overview');overview.replaceChildren();
+const overviewTable=node('table',undefined,overview),overviewHead=node('thead',undefined,overviewTable),groupHeader=node('tr',undefined,overviewHead),metricHeader=node('tr',undefined,overviewHead);
+for(const label of ['No.','会話','モード','手法','試行','プロンプト','推定間隔','参照範囲','平滑化設定','実行','集計対象','代表r','代表MAE','代表偏り','正負一致（負の一致数／対象数）']){const th=node('th',label,groupHeader);th.rowSpan=2;th.scope='col'}
+for(const metric of ['r','MAE','偏り','正負一致（負の一致数／対象数）']){const th=node('th',metric,groupHeader);th.colSpan=3;th.scope='colgroup';th.style.textAlign='center';th.style.borderLeft='2px solid #cbd5e1';for(const [j,group] of ['text','video','experiment'].entries()){const cell=node('th',groups[group],metricHeader);cell.scope='col';if(j===0)cell.style.borderLeft='2px solid #cbd5e1'}}
+const overviewBody=node('tbody',undefined,overviewTable);
+function appendOverviewRow(r,i){
+const tr=node('tr',undefined,overviewBody);
+const number=node('td',undefined,tr),jump=node('a',String(i+1),number);
+jumpToResult(jump,r);
+for(const value of [({muzintou_ari:'無人島',ai_nashi:'AI'})[r.experiment]||r.experiment,r.mode,r.method,r.trial,r.prompt_id||'未保存',r.step==null?'不明':r.step+'発話',r.window_size==null?(r.mode.startsWith('全文・相対評価')?'全文':'不明'):'直近'+r.window_size+'発話',smoothingLabel(r),r.id])node('td',String(value),tr);
+const metricsByGroup=['text','video','experiment'].map(group=>r.comparisons.find(c=>c.group===group)?.overall);
+const rs=metricsByGroup.map(m=>m?.pearson),maes=metricsByGroup.map(m=>m?.mae),biases=metricsByGroup.map(m=>m?.bias);
+const availableGroups=r.comparisons.filter(c=>c.overall.n>0);
+node('td',availableGroups.map(c=>groups[c.group]).join('・')||'—',tr);
+function average(metric){
+    const values=availableGroups.map(c=>c.overall[metric]);
+    return values.length&&values.every(Number.isFinite)
+        ? values.reduce((sum,value)=>sum+value,0)/values.length
+        : null;
+}
+for(const value of ['pearson','mae','bias'].map(average))node('td',fmt(value),tr);
+const combined=metricsByGroup.reduce((sum,m)=>{for(const key of ['sign_matches','sign_total','negative_hits','negative_n'])sum[key]+=m?.[key]||0;return sum},{sign_matches:0,sign_total:0,negative_hits:0,negative_n:0});node('td',signMatch(combined),tr);
+for(const [key,values] of [['r',rs],['MAE',maes],['偏り',biases],['正負一致',metricsByGroup]])for(const [j,value] of values.entries()){const td=node('td',key==='正負一致'?signMatch(value):fmt(value),tr);if(j===0)td.style.borderLeft='2px solid #cbd5e1'}}
+for(const [i,r] of runs.entries())appendOverviewRow(r,i);
+const promptRoot=document.getElementById('prompts');promptRoot.replaceChildren();for(const prompt of data.prompts||[]){const entry=node('details',undefined,promptRoot);entry.open=true;node('summary',prompt.id+' ｜ '+prompt.family+(prompt.base?' ｜ '+prompt.base+'からの変更':' ｜ 基準'),entry);if(prompt.base){node('p',prompt.base+'からの変更（−削除／＋追加）',entry);node('pre',prompt.delta,entry)}const full=node('details',undefined,entry);full.open=!prompt.base;node('summary','評価方針の全文（'+prompt.id+'）',full);const field=node('textarea',undefined,full);field.value=prompt.instructions;field.readOnly=true;field.rows=12;field.style.cssText='box-sizing:border-box;width:100%;font:14px/1.6 system-ui;resize:vertical';field.setAttribute('aria-label',prompt.id+'の評価方針全文');const copy=node('button','全文をコピー',full);copy.type='button';copy.onclick=async()=>{try{await navigator.clipboard.writeText(field.value);copy.textContent='コピーしました'}catch(e){field.focus();field.select();copy.textContent=document.execCommand('copy')?'コピーしました':'選択した全文をコピーしてください'}setTimeout(()=>copy.textContent='全文をコピー',2000)}}
+
+const mainBox=document.getElementById('main-batch-overview');mainBox.replaceChildren();
+const mainBatches=batches.filter(b=>b.main_batch);
+if(!mainBatches.length)node('p','推定画面で「本実験の6会話を一括推定」を選んで実行してください。',mainBox);
+for(const b of mainBatches){
+  const summary=node('details',undefined,mainBox);summary.open=true;
+  node('summary',`${b.batch_id} ／ ${methodLabel(b.method)} ／ ${b.episodes.length}/${b.expected_count}会話`,summary);
+  const m=b.pooled;
+  if(m)table(['対応点数','全対応点 Pearson r','全対応点 MAE','全対応点 RMSE','会話均等MAE'],[[m.n,fmt(m.pearson),fmt(m.mae),fmt(m.rmse),fmt(b.macro_mae)]],summary);
+  else node('p','6会話すべてに比較可能な結果が揃うと総合値を表示します。',summary);
+  if(b.pooled_change){
+    const d=b.pooled_change;
+    table(['変化の比較区間数','変化量 Pearson r','変化量 MAE','変化量 RMSE','変化量 会話均等MAE'],[[d.n,fmt(d.pearson),fmt(d.mae),fmt(d.rmse),fmt(b.macro_change_mae)]],summary);
+  }
+  const episodeTable=table(['会話','保存ID','Pearson r','MAE','変化量 r','変化量 MAE'],b.episodes.map(e=>[episodeLabel(e.experiment),e.run_id,fmt(e.r),fmt(e.mae),fmt(e.change?.pearson),fmt(e.change?.mae)]),summary);
+  b.episodes.forEach((episode,index)=>{
+    const run=data.runs.find(r=>r.id===episode.run_id&&r.method===b.method&&!r.mode.includes('個別試行'));
+    if(!run)return;
+    const cell=episodeTable.tBodies[0].rows[index].cells[0];
+    cell.replaceChildren();
+    const link=node('a',episodeLabel(episode.experiment),cell);
+    link.href='#detail-heading';
+    link.onclick=()=>{
+        document.getElementById('episode').value=run.experiment;
+        document.getElementById('method').value=methodLabel(run.method);
+        document.getElementById('mode').value='';
+        selectedRunKey=resultKey(run);render();
+    };
+  });
+}
+const runPicker=document.getElementById('selected-run');
+const episodeFilter=document.getElementById('episode').value;
+const modeFilter=document.getElementById('mode').value;
+const resultSets=new Map();
+for(const r of data.runs){
+    if(episodeFilter&&r.experiment!==episodeFilter||modeFilter&&r.mode!==modeFilter)continue;
+    const method=methodLabel(r.method);
+    const key=JSON.stringify([r.id,r.mode,r.trial,sideBySideMethods.includes(method)?'':method]);
+    if(!resultSets.has(key))resultSets.set(key,new Map());
+    resultSets.get(key).set(method,r);
+}
+const batchSets=new Map();
+for(const batch of data.batches||[]){
+    if(!batch.main_batch)continue;
+    const key=JSON.stringify([batch.batch_id,'main-batch']);
+    if(!batchSets.has(key))batchSets.set(key,new Map());
+    batchSets.get(key).set(methodLabel(batch.method),batch);
+}
+runPicker.replaceChildren();
+for(const [key,methods] of batchSets){
+    const batch=methods.values().next().value;
+    node('option',`6会話まとめ ／ 5回平均 ／ ${batch.batch_id.replace(/^batch_/,'')}`,runPicker).value=key;
+}
+for(const [key,methods] of resultSets){
+    const r=methods.values().next().value;
+    const label=sideBySideMethods.some(method=>methods.has(method))?'比較':methodLabel(r.method);
+    node('option',`${episodeLabel(r.experiment)} ／ ${label} ／ ${r.mode}・試行${r.trial} ／ ${r.id}`,runPicker).value=key;
+}
+runPicker.disabled=!resultSets.size&&!batchSets.size;
+const previousId=selectedRunKey?JSON.parse(selectedRunKey)[0]:null;
+if(resultSets.has(selectedRunKey)||batchSets.has(selectedRunKey))runPicker.value=selectedRunKey;
+else if(previousId){
+    const related=[...resultSets].find(([,methods])=>[...methods.values()].some(r=>resultKey(r)===selectedRunKey))
+        || [...resultSets].find(([key])=>JSON.parse(key)[0]===previousId);
+    if(related)runPicker.value=related[0];
+}
+selectedRunKey=runPicker.value;
+runPicker.onchange=()=>{selectedRunKey=runPicker.value;render()};
+
+const root=document.getElementById('runs');root.replaceChildren();
+if(batchSets.has(selectedRunKey)){
+    renderBatchDetail(root,batchSets.get(selectedRunKey));
+    return;
+}
+const methods=resultSets.get(selectedRunKey);
+if(!methods){node('p','この会話の保存結果はありません。',root);return}
+const r=methods.values().next().value,card=node('article',undefined,root);
+node('h2',episodeLabel(r.experiment),card);
+const scope=r.mode.startsWith('全文・相対評価')?'全文参照':r.window_size==null?'参照範囲不明':'直近'+r.window_size+'発話を参照';
+node('p',`${r.mode} ｜ ${scope} ｜ 試行${r.trial} ｜ 人評価 ${r.rating_interval}発話ごと ｜ 推定 ${r.step??'不明'}発話ごと`,card);
+if(r.note)node('p',r.note,card);
+const details=node('details',undefined,card);
+node('summary','保存先・評価方針',details);
+node('p',r.id+' ｜ '+r.path,details);
+if(r.prompt_id)node('p','評価方針 '+r.prompt_id,details);
+if(r.prompt_base)node('pre',r.prompt_delta,details);
+
+const groupOptions=Object.keys(groups).filter(group=>[...methods.values()]
+    .some(run=>run.comparisons.some(c=>c.group===group&&c.overall.n>0)));
+if(!groupOptions.length)groupOptions.push('experiment');
+const groupPicker=node('select',undefined,node('label','比較する人評価 ',card));
+for(const group of groupOptions)node('option',groups[group],groupPicker).value=group;
+const priorGroup=comparisonView.get(r.experiment+'|group');
+if(groupOptions.includes(priorGroup))groupPicker.value=priorGroup;
+else if(groupOptions.includes('experiment'))groupPicker.value='experiment';
+const picker=node('select',undefined,node('label','表示する評価 ',card));
+node('option','評定値',picker).value='level';
+node('option','前回からの変化量',picker).value='change';
+picker.value=comparisonView.get(r.experiment)?'change':'level';
+const explanation=node('p',undefined,card);
+explanation.className='muted';
+const columns=node('div',undefined,card);
+const displayMethods=sideBySideMethods.some(method=>methods.has(method))?sideBySideMethods:[...methods.keys()];
+columns.className=displayMethods.length===1?'method-columns single':'method-columns';
+groupPicker.onchange=()=>{comparisonView.set(r.experiment+'|group',groupPicker.value);drawMethods()};
+picker.onchange=()=>{comparisonView.set(r.experiment,picker.value==='change');drawMethods()};
+
+function drawMethods(){
+    columns.replaceChildren();
+    const group=groupPicker.value;
+    picker.disabled=group!=='experiment';
+    const change=group==='experiment'&&picker.value==='change';
+    explanation.textContent=change?`今回の値 − 前回の値を比較します。同じペアで連続する人評価時点（${r.rating_interval}発話間隔）に、双方の値が揃った区間を使います。`:'';
+    let ratings=group==='experiment'?(data.participant_ratings?.[r.experiment]||[]):[];
+    if(change)ratings=ratingChanges(ratings,r.rating_interval);
+
+    for(const method of displayMethods){
+        const charts=node('section',undefined,columns);
+        node('h3',method,charts);
+        const run=methods.get(method);
+        if(!run){node('p','この実行の保存結果がありません。',charts);continue}
+        if(run.smoothing&&method!=='LLM-only')node('p','平滑化設定 '+smoothingLabel(run),charts);
+        const c=run.comparisons.find(row=>row.group===group);
+        const view=change?c?.change:c;
+        if(!view){node('p','比較できる評価がありません。',charts);continue}
+        scatter(view.points,charts,view.metrics,view.overall,change);
+        const rows=pairs.map(([pair,label])=>[label,view.metrics[pair]]).concat([['全データ',view.overall]]);
+        table(['ペア',change?'区間数':'時点数','r','MAE','偏り',change?'増加・減少・横ばいの一致率':'正負一致'],
+            rows.map(([label,m])=>[label,m.n,fmt(m.pearson),fmt(m.mae),fmt(m.bias),
+                change?(m.n?(100*m.direction_matches/m.n).toFixed(1)+'%':'—'):signMatch(m)]),charts);
+        if(!change)node('p',`欠測${c.missing}点・対応する人評価なし${c.unmatched}点を除外`,charts);
+        const trend=node('details',undefined,charts);
+        node('summary',change?'人とシステムの変化量の推移（折れ線グラフ）':'人とシステムの推移（折れ線グラフ）',trend);
+        node('p',change?'平均表示は散布図と同じ区間を使用します。個人表示では各参加者の前回からの変化量を表示します。':'平均表示は散布図と同じ対応時点を使用します。個人表示には保存された各参加者の評定を表示します。',trend);
+        timeline(view.points,trend,run.step,run.rating_interval,run.max_turn,ratings,change);
+        const raw=node('details',undefined,charts);
+        node('summary',change?'区間ごとの誤差を見る':'時点ごとの誤差を見る',raw);
+        table(['ペア',change?'発話区間':'発話',change?'人の変化量':'人の平均','終了時点の人数',change?'推定の変化量':'推定','誤差'],
+            view.points.map(p=>[p.pair,change?p.from_turn+' → '+p.turn:p.turn,fmt(p.human),p.n,fmt(p.prediction),fmt(p.error)]),raw);
+    }
+}
+drawMethods();
+}
+function renderBatchDetail(root,methods){
+    const card=node('article',undefined,root);
+    node('h2','6会話まとめ',card);
+    node('p','各会話の5試行平均と実験参加者の平均評定を比較します。',card);
+    const batch=methods.get('LLM-only');
+    if(batch?.complete){
+        const sweepLink=node('a','この6会話でMAVeRD・SMAの設定を試す',card);
+        sweepLink.href='#maverd-sweep';
+        sweepLink.onclick=()=>{
+            document.getElementById('maverd-sweep').open=true;
+            document.getElementById('smooth-source').value=JSON.stringify(batch.episodes.map(e=>e.run_id));
+        };
+    }
+    const picker=node('select',undefined,node('label','表示する評価 ',card));
+    node('option','評定値',picker).value='level';
+    node('option','前回からの変化量',picker).value='change';
+    picker.value=comparisonView.get('main-batch')?'change':'level';
+    const columns=node('div',undefined,card);
+    columns.className='method-columns';
+    function draw(){
+        const change=picker.value==='change';
+        comparisonView.set('main-batch',change);
+        columns.replaceChildren();
+        for(const method of sideBySideMethods){
+            const panel=node('section',undefined,columns);
+            node('h3',method,panel);
+            const batch=methods.get(method);
+            if(!batch){node('p','この一括実行の保存結果がありません。',panel);continue}
+            const metric=change?batch.pooled_change:batch.pooled;
+            if(metric?.n){
+                table(['総合指標','値'],[
+                    [change?'比較区間数':'対応点数',metric.n],
+                    ['Pearson r',fmt(metric.pearson)],
+                    ['MAE',fmt(metric.mae)],
+                    ['RMSE',fmt(metric.rmse)],
+                    ['会話均等MAE',fmt(change?batch.macro_change_mae:batch.macro_mae)]
+                ],panel);
+            }else{
+                node('p',`総合値を表示できません（保存結果 ${batch.episodes.length}/${batch.expected_count}会話）。`,panel);
+            }
+            const episodes=table(['会話','r','MAE'],batch.episodes.map(episode=>[
+                episodeLabel(episode.experiment),fmt(change?episode.change?.pearson:episode.r),
+                fmt(change?episode.change?.mae:episode.mae)
+            ]),panel);
+            batch.episodes.forEach((episode,index)=>{
+                const run=data.runs.find(r=>r.id===episode.run_id&&r.method===batch.method);
+                if(!run)return;
+                const cell=episodes.tBodies[0].rows[index].cells[0];
+                cell.replaceChildren();
+                const link=node('a',episodeLabel(episode.experiment),cell);
+                link.href='#detail-heading';
+                link.onclick=()=>{
+                    document.getElementById('episode').value=run.experiment;
+                    document.getElementById('mode').value='';
+                    comparisonView.set(run.experiment,change);
+                    selectedRunKey=resultKey(run);
+                    render();
+                };
+            });
+        }
+    }
+    picker.onchange=draw;
+    draw();
+}
+let smoothingResult=null, activeSetting=null;
+function smoothingChoices(){
+    const select=document.getElementById('smooth-source'),previous=select.value;
+    const eligible=data.runs.filter(r=>['Full-context-relative','Window-relative'].includes(r.method));
+    select.replaceChildren();
+    const batchOptions=node('optgroup',undefined,select);batchOptions.label='6会話の一括実行';
+    for(const batch of data.batches||[]){
+        if(!batch.main_batch||!batch.complete||!batch.method.endsWith('-relative'))continue;
+        const ids=batch.episodes.map(e=>e.run_id);
+        node('option',`6会話まとめ ／ ${batch.batch_id.replace(/^batch_/,'')} ／ 5回平均`,batchOptions).value=JSON.stringify(ids);
+    }
+    const pilot=node('optgroup',undefined,select);pilot.label='予備実験の一括実行';
+    for(const batch of data.batches||[]){
+        if(batch.main_batch||!batch.complete||!batch.method.endsWith('-relative'))continue;
+        node('option',`予備実験2会話 ／ ${batch.batch_id} ／ 5回平均`,pilot).value=JSON.stringify(batch.episodes.map(e=>e.run_id));
+    }
+    const singles=node('optgroup',undefined,select);singles.label='会話別';
+    for(const run of eligible){
+        node('option',`${episodeLabel(run.experiment)} ／ ${run.id} ／ ${run.trial}`,singles).value=JSON.stringify([run.id]);
+    }
+    if([...select.options].some(option=>option.value===previous))select.value=previous;
+    document.getElementById('smooth-run').disabled=!select.value;
+}
+function renderSmoothing(){
+    if(!smoothingResult)return;
+    const episode=document.getElementById('smooth-episode').value;
+    const group=smoothingResult.main_batch?'experiment':document.getElementById('smooth-group').value;
+    const key=document.getElementById('smooth-metric').value;
+    const change=key.startsWith('change_'),metric=key.replace('change_',''),ascending=metric==='mae';
+    function value(row,scope=episode){
+        if(!scope&&smoothingResult.main_batch)return row[change?'pooled_change':'pooled'][metric];
+        const scores=row.episodes.filter(e=>!scope||e.experiment===scope).map(e=>{
+            const stats=e.groups[group];
+            return (change?stats.change:stats)[metric];
+        });
+        return scores.length&&scores.every(Number.isFinite)?scores.reduce((sum,v)=>sum+v,0)/scores.length:null;
+    }
+    const rows=smoothingResult.results;
+    const valid=rows.filter(row=>Number.isFinite(value(row))).sort((a,b)=>ascending?value(a)-value(b):value(b)-value(a));
+    const best=valid[0],score=value(best||rows[0]),worst=valid.length?value(valid.at(-1)):null;
+    const winners=valid.filter(row=>Math.abs(value(row)-score)<1e-12);
+    const sma=smoothingResult.method==='SMA';
+    const setting=row=>sma?'窓幅'+row.window+'回':'γ='+row.gamma+'・履歴'+row.history;
+    document.getElementById('smooth-best').textContent=best
+        ?`最良 ${fmt(score)}（${winners.map(setting).join('、')}）`
+        :'この範囲では指標を算出できません。';
+
+    const root=document.getElementById('smooth-charts');root.replaceChildren();
+    const gridRows=sma?['SMA']:[...new Set(rows.map(row=>row.gamma))];
+    const gridColumns=[...new Set(rows.map(row=>sma?row.window:row.history))];
+    const heatmap=table([sma?'窓幅（回）':'γ ＼ 履歴数',...gridColumns],gridRows.map(label=>[label,...gridColumns.map(()=> '')]),root);
+    const buttons=new Map();
+    const bySetting=new Map(rows.map(row=>[setting(row),row]));
+    for(const [i,label] of gridRows.entries()){
+        for(const [j,column] of gridColumns.entries()){
+            const row=bySetting.get(setting(sma?{window:column}:{gamma:label,history:column})),v=value(row);
+            const cell=heatmap.tBodies[0].rows[i].cells[j+1];
+            const button=node('button',fmt(v),cell);
+            button.type='button';
+            button.setAttribute('aria-label',setting(row)+'、'+fmt(v));
+            if(Number.isFinite(v)){
+                const intensity=score===worst?1:Math.abs((v-worst)/(score-worst));
+                const lightness=96-66*intensity;
+                button.style.backgroundColor=`hsl(213 76% ${lightness}%)`;
+                button.style.color=lightness<53?'#fff':'#101d30';
+            }else{
+                button.style.backgroundColor='#f3f4f6';
+                button.style.color='#526174';
+            }
+            if(winners.includes(row))button.style.fontWeight='bold';
+            button.onclick=()=>{activeSetting=row;drawBreakdown()};
+            buttons.set(row,button);
+        }
+    }
+    function drawBreakdown(){
+        for(const [row,button] of buttons)button.setAttribute('aria-pressed',String(row===activeSetting));
+        const detail=document.getElementById('smooth-breakdown');detail.replaceChildren();
+        if(!activeSetting)return;
+        node('h3',setting(activeSetting)+'の会話別結果',detail);
+        table(['会話','評定値 r','評定値 MAE','変化量 r','変化量 MAE'],activeSetting.episodes.map(e=>{
+            const m=e.groups[group];
+            return [episodeLabel(e.experiment),fmt(m.pearson),fmt(m.mae),fmt(m.change.pearson),fmt(m.change.mae)];
+        }),detail);
+    }
+    activeSetting=best||null;
+    drawBreakdown();
+    const numbers=document.getElementById('smooth-table');numbers.replaceChildren();
+    table(['順位',...(sma?['窓幅（回）']:['γ','保持履歴数']),'値'],valid.map((row,i)=>[
+        i&&Math.abs(value(row)-value(valid[i-1]))<1e-12?'同順位':i+1,
+        ...(sma?[row.window]:[row.gamma,row.history]),fmt(value(row))
+    ]),numbers);
+}
+document.getElementById('smooth-run').onclick=async()=>{
+    const button=document.getElementById('smooth-run'),status=document.getElementById('smooth-status');
+    const source=document.getElementById('smooth-source');
+    button.disabled=true;source.disabled=true;document.getElementById('smooth-method').disabled=true;status.textContent='保存済みの値から再計算中…';
+    document.getElementById('smooth-results').hidden=true;
+    try{
+        function parse(id){
+            const value=document.getElementById(id).value.trim();
+            if(!value)throw Error('比較する値を入力してください');
+            return value.split(/[,、\s]+/).map(v=>{const n=Number(v);if(!Number.isFinite(n))throw Error('数値をカンマ区切りで入力してください');return n});
+        }
+        const ids=JSON.parse(source.value||'[]');
+        const method=document.getElementById('smooth-method').value;
+        const parameters=method==='SMA'?{windows:parse('smooth-windows')}:{gammas:parse('smooth-gammas'),histories:parse('smooth-histories')};
+        const response=await fetch('/comparisons/smoothing',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids,method,...parameters})});
+        const result=await response.json();
+        if(!response.ok)throw Error(result.error||'計算失敗');
+        smoothingResult=result;
+        const select=document.getElementById('smooth-episode');select.replaceChildren();
+        if(result.main_batch)node('option','6会話まとめ（実験参加者・全対応点）',select).value='';
+        else if(result.ids.length>1)node('option','会話ごとの指標を平均',select).value='';
+        for(const e of result.results[0].episodes)node('option',episodeLabel(e.experiment),select).value=e.experiment;
+        document.getElementById('smooth-group-label').hidden=result.main_batch;
+        document.getElementById('smooth-results').hidden=false;
+        status.textContent=`${result.method} ／ ${result.ids.length}会話・${result.results.length}通り ／ ${source.selectedOptions[0]?.textContent||''}`;
+        renderSmoothing();
+    }catch(error){
+        status.textContent='再計算できません：'+error.message;
+    }finally{
+        button.disabled=false;source.disabled=false;document.getElementById('smooth-method').disabled=false;
+    }
+};
+document.getElementById('smooth-method').onchange=event=>{
+    const sma=event.target.value==='SMA';
+    document.getElementById('sma-parameters').hidden=!sma;
+    document.getElementById('maverd-parameters').hidden=sma;
+    document.getElementById('smooth-results').hidden=smoothingResult?.method!==event.target.value;
+};
+for(const id of ['smooth-episode','smooth-group','smooth-metric'])document.getElementById(id).onchange=renderSmoothing;
+
+function setChoices(id,values,label,defaultValue=''){
+    const select=document.getElementById(id);
+    const previous=select.options.length>1?select.value:defaultValue;
+    select.replaceChildren();
+    node('option','すべて',select).value='';
+    for(const value of values)node('option',label(value),select).value=value;
+    select.value=values.includes(previous)?previous:'';
+}
+async function refresh(){
+    try{
+        const response=await fetch('/comparisons/data'),next=await response.json();
+        if(!response.ok)throw Error(next.error||'読込失敗');
+        const nextSignature=JSON.stringify(next);
+        if(signature===nextSignature)return;
+        const first=!signature;
+        signature=nextSignature;
+        const runs=next.runs.filter(run=>run.trial==='5回平均'&&!run.mode.includes('個別試行'));
+        const batchKeys=new Set(runs.map(run=>JSON.stringify([run.batch_id,run.method])));
+        const promptIds=new Set(runs.flatMap(run=>[run.prompt_id,run.prompt_base]));
+        data={...next,runs,
+            batches:(next.batches||[]).filter(batch=>batchKeys.has(JSON.stringify([batch.batch_id,batch.method]))),
+            prompts:(next.prompts||[]).filter(prompt=>promptIds.has(prompt.id))};
+        smoothingChoices();
+        const latest=data.runs[0];
+        const episodes=[...new Set(data.runs.map(r=>r.experiment))].sort();
+        const methods=[...new Set(data.runs.map(r=>methodLabel(r.method)))];
+        setChoices('episode',episodes,episodeLabel,first?latest?.experiment:'');
+        setChoices('method',methods,v=>v);
+        setChoices('mode',[...new Set(data.runs.map(r=>r.mode))],v=>v);
+        const warnings=document.getElementById('warnings');
+        warnings.replaceChildren();
+        for(const warning of data.warnings)node('p',warning,warnings);
+        render();
+    }catch(e){document.getElementById('status').textContent='読込失敗: '+e.message}
+}
+for(const id of ['episode','mode','method'])document.getElementById(id).onchange=render;
+document.getElementById('refresh').onclick=refresh;
+setInterval(()=>{if(document.getElementById('auto').checked)refresh()},10000);
+refresh();
+</script></html>

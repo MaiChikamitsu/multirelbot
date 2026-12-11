@@ -177,7 +177,13 @@ def analyze(config_path):
                     if row['Episode'] != exp.get('episode', eid): continue
                     method = row['Method']
                     if method not in METHODS: raise ValueError(f'Unknown method: {method}')
-                    index = int(row['Round']) + exp.get('index_offset', 0)
+                    index = int(row['Round'])
+                    if 'rating_interval' in exp:
+                        turn = int(row.get('Human_Turn') or index * 3)
+                        index, remainder = divmod(turn, exp['rating_interval'])
+                        if remainder:
+                            continue
+                    index += exp.get('index_offset', 0)
                     p = pair(row['Pair'])
                     run = row.get('Run') or file.stem
                     if (eid, run) in excluded_keys:
@@ -329,6 +335,11 @@ def render(out, rows, summary, coverage, detail_links=(), exclusions=(), observe
     from correlation_scatter import build_scatter_points
     scatter_points = build_scatter_points(rows, observers)
     write_csv(out/'correlation_scatter_points.csv', scatter_points)
+    if config is not None:
+        from method_significance import build_report as build_significance_report
+        build_significance_report(out, scatter_points, config, write_csv)
+        from paper_significance import build_report as build_paper_significance
+        build_paper_significance(out, scatter_points, config, write_csv)
     combined_html = ''
     if config is not None:
         from combined_comparison import build_combined, render_combined
@@ -373,9 +384,11 @@ def render(out, rows, summary, coverage, detail_links=(), exclusions=(), observe
              '<h1>分析ファイル一覧</h1><p>見たい実行ファイルを選んでください。集計表・グラフ・対応状況は、実行ごとの別ページに表示します。</p>']
     from report_management import button, controls
     parts.append('<p><a href="correlation_report.html">LLM-only・LLM + SMA・MAVeRDの相関係数をまとめて見る →</a></p>')
+    parts.append('<p><a href="method_significance.html">論文と同じ方法での有意差検定（MAE・相関）を見る →</a></p>')
     parts.append('<p><a href="correlation_report.html#combined-comparison">AI＋無人島を合わせた3手法の散布図・相関・MAEを見る →</a></p>')
     parts.append('<p><a href="correlation_report.html#scatter-correlations">システムと3グループの相関の散布図（全ペアまとめ）を見る →</a></p>')
     parts.append('<p><a href="human_group_report.html">文字版・動画版・実験参加者版の違い・相関・ばらつきを見る →</a></p>')
+    parts.append('<p><a href="human_rating_distribution.html">個々の回答の分布図・3グループ同士の散布図を見る →</a></p>')
     parts.append(controls(exclusions))
     manifest = [dict(experiment=e, run=r, count=n, path=p) for e,r,n,p in pages]
     (out/'report_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')

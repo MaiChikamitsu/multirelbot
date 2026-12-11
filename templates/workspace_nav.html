@@ -1,0 +1,5 @@
+<nav aria-label="実験ワークスペース" style="display:flex;flex-wrap:wrap;gap:4px 14px;padding:12px 18px;margin:0 0 18px;background:#101d30;color:white;font:14px/1.5 system-ui,sans-serif">
+  {% for url, label, description in pages %}
+  <a href="{{ url }}" style="color:white;padding:3px 0;{% if current == url %}font-weight:700;{% endif %}" {% if current == url %}aria-current="page"{% endif %}>{{ label }}</a>
+  {% endfor %}
+</nav>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><title>LLM-only取得</title>
+<style>body{font:14px/1.6 system-ui,sans-serif;margin:24px;background:#f4f6fa;color:#182332}main{max-width:1000px;margin:auto}button{padding:8px 16px;cursor:pointer}textarea{box-sizing:border-box;width:100%;font:14px/1.6 system-ui;resize:vertical}table{border-collapse:collapse;width:100%;background:white}th,td{padding:8px 16px;border-bottom:1px solid #ddd;text-align:right}a{margin-right:16px}.table-wrap{overflow-x:auto;margin:20px 0}th,td{white-space:nowrap;font-variant-numeric:tabular-nums}tbody th{position:sticky;left:0;background:white;text-align:left}#trend,#maverd-trend{width:100%;height:auto;background:white;border-radius:8px}.legend{display:flex;gap:20px;flex-wrap:wrap}</style>
+<main><a href="/comparisons" target="_blank" rel="noopener">全試行と人評価の誤差・散布図 →</a>
+{% set mode_title = "関係性評価（全文／直近参照）" if full_context else "LLM-only取得" %}
+{% set api_base = "/full-context" if full_context else "/llm-only" %}
+<a href="/full-context">全文・相対評価</a><a href="/llm-only">LLM-only取得</a><a href="/comparison">← 6手法比較画面</a><a href="/human-ratings">人の評価の推移（3発話ごと） →</a><h1>{{ mode_title }}</h1>
+{% if full_context %}
+<p id="run-settings">{{ input_file }} ｜ 全文を参照・{{ step }}発話ごとに事後評価 ｜ {{ num_trials }}試行の平均（API呼び出し{{ num_trials }}回）</p>
+<p>上段はLLM-only、下段では同じ生の値から選択した平滑化手法を比較できます。全文参照は未来を含む事後評価、直近参照は各時点までの指定発話数だけを送信します。</p>
+{% else %}
+<p>{{ input_file }} ｜ {{ step }}発話ごと・直近{{ window_size }}発話 ｜ 各時点{{ num_trials }}試行</p>
+<p>再生の待ち時間を省き、LLMの生の値だけを順に取得します。平滑化・試行平均は行いません。開始するとAPIを呼び出します。</p>
+{% endif %}
+{% if full_context %}
+<p><label for="conversation-source">評価する会話</label> <select id="conversation-source">{% for source in sources %}<option value="{{ source.id }}" {% if source.id == selected_source %}selected{% endif %}>{{ source.label }}</option>{% endfor %}</select></p>
+<p><span id="batch-hint">一括推定は同じ設定で会話ごとに実行します。全文参照の場合、本実験6会話のAPI呼び出しは試行回数×6回です。アンケートとの比較は6発話ごとの対応点で行います。</span></p><p><label for="reference-mode">参照方式</label> <select id="reference-mode"><option value="full" {% if reference_mode == 'full' %}selected{% endif %}>会話全文</option><option value="window" {% if reference_mode == 'window' %}selected{% endif %}>直近の会話のみ</option></select>　<label for="context-window">参照する人間発話数</label> <input id="context-window" type="number" min="1" step="1" value="{{ window_size_selected }}" style="width:70px"></p>
+<p><label for="evaluation-step">評価間隔（人間発話数）</label> <input id="evaluation-step" type="number" min="1" step="1" value="{{ step }}" style="width:70px">　<label for="trial-count">平均する試行回数</label> <input id="trial-count" type="number" min="1" step="1" value="{{ num_trials }}" style="width:70px"></p>
+<fieldset id="smoothing-settings"><legend>同じLLM値から比較する平滑化手法</legend>
+<p><label><input type="checkbox" id="method-maverd" checked>MAVeRD</label>　<label>γ <input id="setting-gamma" type="number" min="0" max="1" step="0.01" value="{{ gamma }}" style="width:70px"></label>　<label>保持履歴数 <input id="setting-history" type="number" min="1" max="100" value="{{ max_history_sessions }}" style="width:60px"></label></p>
+<p><label><input type="checkbox" id="method-sma">SMA（単純移動平均）</label>　<label>窓幅（評価回数） <input id="setting-sma" type="number" min="1" max="100" value="3" style="width:60px"></label></p>
+<p><label><input type="checkbox" id="method-ema">EMA（固定αの指数移動平均）</label>　<label>α <input id="setting-alpha" type="number" min="0.01" max="1" step="0.01" value="0.3" style="width:70px"></label></p>
+<p>LLM-onlyは常に保存します。平滑化は各試行で計算してから平均します。追加のAPI呼び出しはありません。SMAの窓幅3は、直近3回の評価値の平均です。欠測は補完しません。</p></fieldset>
+
+<button id="reset-instructions" type="button">選択方式の初期文を入れる</button><p>独自の評価方針は切り替えても残します。直近参照では、全文比較や未来の会話を要求しない指示にしてください。</p>
+<details id="saved-prompts" style="margin:12px 0">
+<summary>保存済みプロンプト</summary>
+<p><label for="prompt-choice">評価方針</label> <select id="prompt-choice" disabled style="max-width:70%"></select>
+<button id="apply-prompt" type="button" disabled>入力欄に適用</button></p>
+<p id="prompt-choice-status" role="status"></p>
+<textarea id="prompt-preview" readonly rows="6" aria-label="保存済み評価方針のプレビュー" hidden></textarea>
+</details>
+<label for="instructions">評価方針（自由に編集できます）</label>
+<textarea id="instructions" rows="16" spellcheck="false">{{ instructions }}</textarea>
+<p>会話全文・指定した発話数ごとの評価区間・JSON出力形式は自動で付けます。評価間隔を変更すると、評価方針内の「○人間発話ごと」も合わせます。完了後は書き換えて再実行できます。過去の結果は別の試行として残ります。</p>
+{% endif %}
+<button id="start">取得開始</button><a id="download" href="{{ api_base }}/download" hidden>CSVダウンロード</a><p id="status" role="status">開始待ち</p>{% if full_context %}<ul id="batch-progress" hidden></ul><p id="batch-result" hidden><a href="/comparisons" target="_blank" rel="noopener">一括集計・会話別の評価を見る →</a></p>{% endif %}
+{% if full_context %}<details><summary>送信プロンプト全文（会話・評価区間を含む）</summary>{% endif %}
+<textarea id="prompt" readonly rows="8" aria-label="LLMへの入力プロンプト"></textarea><button id="copy">コピー</button>{% if full_context %}</details>{% endif %}
+<h2>LLM-only：生の評価値</h2><div class="table-wrap"><table><thead id="columns"></thead><tbody id="rows"></tbody></table></div>
+<h2>評価値の推移</h2><div id="legend" class="legend"></div><svg id="trend" viewBox="0 0 960 360" role="img" aria-label="ターンごとのLLM-only値の推移"></svg>
+{% if full_context %}
+<h2>平滑化した評価値</h2><label>表示する手法 <select id="derived-method"><option value="MAVeRD">MAVeRD</option></select></label><p id="derived-settings"></p>
+<p><span id="reference-description">全文参照による事後評価</span> ｜ <span id="maverd-step">{{ step }}</span>発話ごとに更新。欠測は補完しません。</p>
+<div class="table-wrap"><table><thead id="maverd-columns"></thead><tbody id="maverd-rows"></tbody></table></div>
+<div id="maverd-legend" class="legend"></div><svg id="maverd-trend" viewBox="0 0 960 360" role="img" aria-label="全文評価MAVeRDの推移"></svg>
+{% endif %}
+</main>
+<script>
+let rowCount=-1,activeStep={{ step|tojson }};
+let participants={{ participants|tojson }};const numTrials={{ 1 if full_context else num_trials|tojson }};
+const pairSpecs=[];
+function configurePairs(list){participants=list;pairSpecs.length=0;
+for(let i=0;i<participants.length;i++)for(let j=i+1;j<participants.length;j++)pairSpecs.push({key:participants[i]+'–'+participants[j],label:participants[i]+'−'+participants[j]});
+if(participants.length===3){const [a,b,c]=participants;pairSpecs.splice(0,pairSpecs.length,{key:a+'–'+b,label:a+'−'+b},{key:b+'–'+c,label:b+'−'+c},{key:a+'–'+c,label:c+'−'+a})}
+}
+configurePairs(participants);
+const colors=['#2874c9','#db7041','#319776','#955ac5','#aa860b'];
+function svgElement(tag,attrs,text,target="trend"){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;document.getElementById(target).appendChild(e);return e}
+function renderValues(rows,prefix=''){
+const svgElement=(tag,attrs,text)=>window.svgElement(tag,attrs,text,prefix+'trend');
+const columns=[...new Map(rows.map(r=>[r.round+':'+r.trial,{round:r.round,trial:r.trial}])).values()].sort((a,b)=>a.round-b.round||a.trial-b.trial);
+const lookup=new Map(rows.map(r=>[r.pair+':'+r.round+':'+r.trial,r.value]));
+const head=document.getElementById(prefix+'columns');head.replaceChildren();const header=head.insertRow();
+for(const label of ['ペア',...columns.map(c=>c.round+'ターン'+(numTrials>1?' / 試行'+c.trial:''))]){const th=document.createElement('th');th.scope='col';th.textContent=label;header.appendChild(th)}
+const body=document.getElementById(prefix+'rows');body.replaceChildren();
+pairSpecs.forEach((pair,i)=>{const tr=body.insertRow(),th=document.createElement('th');th.scope='row';th.textContent=pair.label;th.style.color=colors[i%colors.length];tr.appendChild(th);for(const c of columns){const v=lookup.get(pair.key+':'+c.round+':'+c.trial);tr.insertCell().textContent=v==null?'—':String(v)}});
+const svg=document.getElementById(prefix+'trend');svg.replaceChildren();const max=Math.max(1,...rows.map(r=>r.round)),x=r=>60+(r-1)/Math.max(1,max-1)*850,y=v=>150-v*115;
+for(const v of [-1,-.5,0,.5,1]){svgElement('line',{x1:60,y1:y(v),x2:910,y2:y(v),stroke:v===0?'#aab4c2':'#e2e6ed'});svgElement('text',{x:48,y:y(v)+5,'text-anchor':'end',fill:'#526174'},v)}
+const tickStep=Math.max(1,Math.ceil(max/12));for(let r=1;r<=max;r+=tickStep)svgElement('text',{x:x(r),y:292,'text-anchor':'middle',fill:'#526174'},r);
+if((max-1)%tickStep)svgElement('text',{x:x(max),y:292,'text-anchor':'middle',fill:'#526174'},max);
+svgElement('text',{x:480,y:330,'text-anchor':'middle'},'推定ターン（'+activeStep+'人間発話ごと）');
+const legend=document.getElementById(prefix+'legend');legend.replaceChildren();
+pairSpecs.forEach((pair,i)=>{const color=colors[i%colors.length];for(let trial=1;trial<=numTrials;trial++){const values=rows.filter(r=>r.pair===pair.key&&r.trial===trial&&r.value!=null).sort((a,b)=>a.round-b.round);if(!values.length)continue;const label=pair.label+(numTrials>1?' / 試行'+trial:'');const item=document.createElement('span');item.style.color=color;item.textContent=label;legend.appendChild(item);for(let k=1;k<values.length;k++){const a=values[k-1],b=values[k];if(b.round===a.round+1)svgElement('line',{x1:x(a.round),y1:y(a.value),x2:x(b.round),y2:y(b.value),stroke:color,'stroke-width':2,'stroke-dasharray':trial===1?'none':(trial+2)+' 3'})}for(const r of values){const dot=svgElement('circle',{cx:x(r.round),cy:y(r.value),r:4,fill:color});const title=document.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=label+' / '+r.round+'ターン: '+r.value;dot.appendChild(title)}}});
+}
+renderValues([]);
+{% if full_context %}renderValues([], 'maverd-');{% endif %}
+{% if full_context %}
+let derivedRows={},lastSmoothing={};
+function renderDerived(){const selected=document.getElementById('derived-method').value;renderValues(derivedRows[selected]||[], 'maverd-');document.getElementById('derived-settings').textContent=selected==='SMA'?'SMA：窓幅 '+lastSmoothing.sma_window+'回':selected==='EMA'?'EMA：α='+lastSmoothing.ema_alpha:selected==='MAVeRD'?'MAVeRD：γ='+lastSmoothing.gamma+'・保持履歴数='+lastSmoothing.history:'平滑化手法が選択されていません';}
+document.getElementById('derived-method').onchange=renderDerived;
+const initialFull={{ full_instructions|tojson }},initialWindow={{ window_instructions|tojson }};
+const refSelect=document.getElementById('reference-mode'),windowInput=document.getElementById('context-window'),editor=document.getElementById('instructions');
+let previousReference=refSelect.value;
+function selectReference(){const next=refSelect.value;const previousDefault=previousReference==='full'?initialFull:initialWindow;if(editor.value.trim()===previousDefault.trim())editor.value=next==='full'?initialFull:initialWindow;windowInput.disabled=next==='full';previousReference=next}
+const library=document.getElementById('saved-prompts');
+const promptChoice=document.getElementById('prompt-choice'), applyPrompt=document.getElementById('apply-prompt');
+const preview=document.getElementById('prompt-preview'), libraryStatus=document.getElementById('prompt-choice-status');
+const stepInput=document.getElementById('evaluation-step');
+let savedPrompts=null, loadingPrompts=false;
+function showPromptPreview(){
+    const option=promptChoice.value===''?null:savedPrompts?.[Number(promptChoice.value)];
+    const interval=Number(stepInput.value);
+    preview.hidden=!option;
+    preview.value=option?(Number.isInteger(interval)&&interval>0
+        ?option.instructions.replace(/\d+(?=人間発話ごと)/g,String(interval)):option.instructions):'';
+    applyPrompt.disabled=!option||editor.disabled;
+}
+function populatePromptChoices(){
+    if(!savedPrompts)return;
+    const current=promptChoice.value;
+    promptChoice.replaceChildren(new Option('評価方針を選択',''));
+    for(const [index,option] of savedPrompts.entries()){
+        if(option.mode!==refSelect.value)continue;
+        const firstLine=option.instructions.split('\n')[0];
+        const title=firstLine.length>34?firstLine.slice(0,34)+'…':firstLine;
+        const date=option.run.match(/^(\d{4})(\d{2})(\d{2})_(\d{2})(\d{2})/);
+        promptChoice.add(new Option((option.prompt_id?option.prompt_id+' ／ ':'')+title+' ／ '+(date?date[2]+'/'+date[3]+' '+date[4]+':'+date[5]:option.run),String(index)));
+    }
+    if([...promptChoice.options].some(option=>option.value===current))promptChoice.value=current;
+    promptChoice.disabled=promptChoice.options.length===1;
+    libraryStatus.textContent=promptChoice.disabled?'この参照方式の保存済みプロンプトはありません。':'';
+    showPromptPreview();
+}
+library.addEventListener('toggle',async()=>{
+    if(!library.open||loadingPrompts)return;
+    loadingPrompts=true;
+    libraryStatus.textContent='読み込み中…';
+    try{
+        const response=await fetch('/full-context/saved-prompts',{cache:'no-store'});
+        if(!response.ok)throw Error();
+        savedPrompts=(await response.json()).prompts;
+        populatePromptChoices();
+    }catch{
+        libraryStatus.textContent='読み込めませんでした。閉じて開き直してください。';
+    }finally{loadingPrompts=false}
+});
+promptChoice.onchange=()=>{libraryStatus.textContent='';showPromptPreview()};
+stepInput.addEventListener('input',showPromptPreview);
+applyPrompt.onclick=()=>{
+    if(!preview.hidden&&!editor.disabled){
+        editor.value=preview.value;
+        libraryStatus.textContent='評価方針の入力欄に適用しました。';
+    }
+};
+refSelect.onchange=()=>{selectReference();populatePromptChoices()};windowInput.disabled=refSelect.value==='full';
+document.getElementById('reset-instructions').onclick=()=>{editor.value=refSelect.value==='full'?initialFull:initialWindow};
+{% endif %}
+document.getElementById('start').onclick=async()=>{
+const button=document.getElementById('start');button.disabled=true;
+const options={method:'POST'};
+{% if full_context %}
+options.headers={'Content-Type':'application/json'};const selectedStep=Number(document.getElementById('evaluation-step').value),selectedTrials=Number(document.getElementById('trial-count').value);
+if(!Number.isInteger(selectedStep)||selectedStep<1||!Number.isInteger(selectedTrials)||selectedTrials<1){alert('評価間隔と試行回数は1以上の整数にしてください。');button.disabled=false;return}
+const smoothing={methods:[['MAVeRD','method-maverd'],['SMA','method-sma'],['EMA','method-ema']].filter(([name,id])=>document.getElementById(id).checked).map(([name])=>name),gamma:Number(document.getElementById('setting-gamma').value),history:Number(document.getElementById('setting-history').value),sma_window:Number(document.getElementById('setting-sma').value),ema_alpha:Number(document.getElementById('setting-alpha').value)};
+options.body=JSON.stringify({smoothing,reference_mode:refSelect.value,window_size:Number(windowInput.value),source:document.getElementById('conversation-source').value,instructions:document.getElementById('instructions').value,step:selectedStep,num_trials:selectedTrials});
+{% endif %}
+try{const r=await fetch('{{ api_base }}/start',options);if(!r.ok){alert((await r.json()).error);button.disabled=false}else{rowCount=-1;await poll(false)}}catch(e){alert('サーバに接続できません');button.disabled=false}
+};
+document.getElementById('copy').onclick=async()=>{const field=document.getElementById('prompt');try{await navigator.clipboard.writeText(field.value)}catch(e){field.focus();field.select();document.execCommand('copy')}};
+async function poll(schedule=true){try{const r=await fetch('{{ api_base }}/state');if(!r.ok)throw Error();const s=await r.json();document.getElementById('status').textContent=(s.running&&s.batch_current?s.batch_current+'：':'')+s.status;document.getElementById('start').disabled=s.running{% if not full_context %}||s.done{% endif %};{% if full_context %}activeStep=s.step;document.getElementById('smoothing-settings').disabled=s.running;document.getElementById('batch-result').hidden=!s.done;const progress=document.getElementById('batch-progress');progress.hidden=!s.batch_id;progress.replaceChildren(...(s.batch_results||[]).map(result=>{const item=document.createElement('li');item.textContent=result.source+'：'+(result.error||'推定完了');return item}));refSelect.disabled=s.running;windowInput.disabled=s.running||refSelect.value==='full';document.getElementById('reset-instructions').disabled=s.running;document.getElementById('reference-description').textContent=s.reference_mode==='window'?'直近'+s.window_size+'発話参照':'全文参照による事後評価';document.getElementById('conversation-source').disabled=s.running;if(JSON.stringify(participants)!==JSON.stringify(s.participants)){configurePairs(s.participants);rowCount=-1}document.getElementById('evaluation-step').disabled=s.running;document.getElementById('trial-count').disabled=s.running;document.getElementById('maverd-step').textContent=s.step;document.getElementById('run-settings').textContent=s.input+' ｜ '+(s.reference_mode==='window'?'直近'+s.window_size+'発話参照':'全文参照')+'・'+s.step+'発話ごと ｜ '+s.num_trials+'試行の平均';if(s.running)document.getElementById('instructions').value=s.instructions;editor.disabled=s.running;applyPrompt.disabled=s.running||preview.hidden;document.getElementById('start').textContent=s.done?'この評価方針で新しく実行':'取得開始';{% endif %}const download=document.getElementById('download');download.hidden=!s.done||Boolean(s.batch_id)||Boolean(s.error);const p=document.getElementById('prompt');if(p.value!==s.prompt)p.value=s.prompt;if(rowCount!==s.rows.length){renderValues(s.rows);{% if full_context %}derivedRows=s.smoothing_rows||{MAVeRD:s.maverd_rows||[]};lastSmoothing=s.smoothing||{};const select=document.getElementById('derived-method'),old=select.value;select.replaceChildren();for(const method of Object.keys(derivedRows)){const option=document.createElement('option');option.value=method;option.textContent=method;select.appendChild(option)}if(Object.prototype.hasOwnProperty.call(derivedRows,old))select.value=old;renderDerived();{% endif %}rowCount=s.rows.length}}catch(e){document.getElementById('status').textContent='サーバに接続できません'}if(schedule)setTimeout(poll,1000)}poll();
+</script></html>

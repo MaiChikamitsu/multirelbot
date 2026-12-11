@@ -1,0 +1,18 @@
+{
+  "input": "/Users/kinmai/Desktop/multirelbot/estimation_accuracy/conversation/1201_ai_ari.txt",
+  "input_sha256": "92987656265e0fe8e9ecce8eb509bed1ffb22d15c1e6fac77f9000a882995f8c",
+  "step": 6,
+  "window_size": 6,
+  "sma_window": 3,
+  "num_trials": 5,
+  "aggregation": "mean across independent trials after per-trial smoothing",
+  "gamma": 0.8,
+  "max_history_sessions": 3,
+  "model": "gpt-5-chat",
+  "relation_temperature": 0.3,
+  "score_range": [
+    -1,
+    1
+  ],
+  "index_definition": "Round=turn/step; log_index is zero-based parsed conversation position; no recording time is available"
+}
