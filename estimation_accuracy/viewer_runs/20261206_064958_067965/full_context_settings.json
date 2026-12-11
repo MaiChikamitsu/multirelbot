@@ -1,0 +1,26 @@
+{
+  "step": 6,
+  "num_trials": 5,
+  "reference_mode": "full",
+  "window_size": 6,
+  "batch_id": "batch_20261206_064607_847997",
+  "batch_sources": [
+    "1122_mujinto_ari",
+    "1125_ai_ari",
+    "1128_mujinto_nashi",
+    "1129_ai_nashi",
+    "1201_ai_ari",
+    "1202_gaikoku_ari"
+  ],
+  "smoothing": {
+    "methods": [
+      "MAVeRD",
+      "SMA",
+      "EMA"
+    ],
+    "gamma": 0.8,
+    "history": 3,
+    "sma_window": 3,
+    "ema_alpha": 0.3
+  }
+}

@@ -1,0 +1,43 @@
+{% macro percent(value) -%}{{ '—' if value is none else ('%.1f%%' | format(100*value)) }}{%- endmacro %}
+{% macro metrics_rows(group) %}
+{% for s in group.scores %}
+<tr><th scope="row">{{ s.label }}</th><td>{{ group.n }}</td><td>{{ s.predicted }}</td><td>{{ s.hits }}</td>
+<td>{{ percent(s.recall) }}</td><td>{{ percent(s.precision) }}</td>
+{% for count in s.delays %}<td>{{ count }}</td>{% endfor %}
+<td>{{ '—' if s.median is none else '%g'|format(s.median) }}</td></tr>
+{% endfor %}
+{% endmacro %}
+{% macro event_table(group) %}
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">手法</th><th scope="col">人の変化</th><th scope="col">検出候補</th><th scope="col">一致</th><th scope="col">検出率</th><th scope="col">適合率</th><th scope="col">同じ時点</th><th scope="col">1時点遅れ</th><th scope="col">2時点遅れ</th><th scope="col">遅れの中央値</th></tr></thead>
+<tbody>{{ metrics_rows(group) }}</tbody></table></div>
+{% endmacro %}
+<section id="sustained">
+<h2>改善・悪化が2時点続いた場面</h2>
+<p>同じペアで、直前2時点の平均を基準に、その後の2時点がどちらも0.2以上上がれば改善、どちらも0.2以上下がれば悪化としました。人の値は3名の平均評定です。変化が隣接して同じ方向に続く場合は最初の時点を採用しました。</p>
+<p class="small">同じペア・同じ方向で、開始が同じ時点から2時点後までの候補を1対1で対応させました。先行した候補は一致に含めません。1時点は6人間発話です。判定には次の1時点の確認も必要です。追跡期間が足りない終端の人の変化と、それに対応した検出候補は集計から外しました。</p>
+<h3>6実験まとめ</h3>
+{{ event_table(sustained.primary.overall) }}
+<p class="small">検出率は一致数÷人の変化数、適合率は一致数÷検出候補数。遅れは一致した場面だけで集計しました。比較対象はP25の同じ保存済み5試行平均です。</p>
+<h3>改善・悪化別</h3>
+<details><summary>改善 {{ sustained.primary.improvements.n }} 件</summary>{{ event_table(sustained.primary.improvements) }}</details>
+<details><summary>悪化 {{ sustained.primary.declines.n }} 件</summary>{{ event_table(sustained.primary.declines) }}</details>
+<h3>会話別</h3>
+{% for group in sustained.primary.experiments %}
+<details><summary>{{ group.title }} ／ 人の変化 {{ group.n }} 件</summary>{{ event_table(group) }}</details>
+{% endfor %}
+<h3>判定幅を変えた場合</h3>
+<p class="small">人とシステムの基準を一緒に変えた結果に加え、人の基準を0.2に固定してシステムの基準だけを緩めた結果も掲載しています。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">人の判定幅</th><th scope="col">システムの判定幅</th><th scope="col">変化数</th><th scope="col">LLM単体</th><th scope="col">LLM＋SMA</th><th scope="col">LLM＋MAVeRD</th></tr></thead>
+<tbody>{% for row in sustained.sensitivities %}
+<tr><th scope="row">{{ row.threshold }}</th><td>{{ row.system_threshold }}</td><td>{{ row.overall.n }}</td>{% for s in row.overall.scores[1:] %}<td>{{ s.hits }}件（適合率 {{ percent(s.precision) }}）</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+<details><summary>変化が起きた場面と検出結果を1件ずつ見る</summary>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">会話</th><th scope="col">対象ペア</th><th scope="col">開始時点</th><th scope="col">方向</th><th scope="col">前2時点の平均</th><th scope="col">開始時点</th><th scope="col">次の時点</th><th scope="col">LLMの遅れ</th><th scope="col">SMAの遅れ</th><th scope="col">MAVeRDの遅れ</th></tr></thead>
+<tbody>{% for e in sustained.details %}
+<tr><th scope="row">{{ e.title }}</th><td>{{ e.pair }}</td><td>{{ e.index }}</td><td>{{ '改善' if e.sign > 0 else '悪化' }}</td><td>{{ num(e.baseline) }}</td><td>{{ num(e.first) }}</td><td>{{ num(e.second) }}</td>
+{% for key,name in dynamics.methods[1:] %}<td>{{ (e.delays[key] ~ '時点') if key in e.delays else '未検出' }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div></details>
+<p class="small">会話全文を使った事後評価です。ここでの遅れは予測系列と人の評定系列の変化開始のずれであり、実時間の処理遅延は測っていません。</p>
+</section>

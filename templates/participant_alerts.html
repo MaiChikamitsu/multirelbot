@@ -1,0 +1,30 @@
+{% macro alert_rate(value) -%}{{ '—' if value is none else ('%.1f%%'|format(value*100)) }}{%- endmacro %}
+{% macro alert_table(group) %}
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">変化候補を出す方法</th><th scope="col">一致した件数</th><th scope="col">対応しなかった候補</th><th scope="col">検出率</th><th scope="col">適合率</th><th scope="col">遅れ0／1／2時点</th></tr></thead>
+<tbody>{% for s in group.scores %}
+<tr><th scope="row">{{ s.label }}</th><td>{{ s.hits }} / {{ group.n }}</td><td>{{ s.predicted-s.hits }}</td><td>{{ alert_rate(s.recall) }}</td><td>{{ alert_rate(s.precision) }}</td><td>{{ s.delays|join(' ／ ') }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% endmacro %}
+<section id="alert-comparison">
+<h2>MAVeRDの表示に、変化の候補を重ねる</h2>
+<p>表示する点数はどの条件でもMAVeRDです。変化の目印を出す根拠だけを変え、P25の保存済み5試行平均で比較しました。</p>
+<ul>
+<li>「両方の候補を統合」は、MAVeRDと生出力のどちらかで変化を検出した場合に候補を出します。同方向で1時点以内に続く候補はまとめ、最初の時点を使います。</li>
+<li>「MAVeRD＋同方向の生出力候補」は、MAVeRD自体で検出した変化に加え、生出力側の候補のうち、MAVeRDでも同じ方向に{{ alerts.confirm_threshold }}以上の変化が2時点続いた候補を使います。</li>
+</ul>
+<h3>6会話まとめ</h3>
+{{ alert_table(alerts.overall) }}
+<h3>悪化のみ</h3>
+{{ alert_table(alerts.decline) }}
+<h3>会話別</h3>
+{% for e in alerts.experiments %}<details><summary>{{ e.title }} ／ 人の変化 {{ e.n }} 件</summary>{{ alert_table(e) }}</details>{% endfor %}
+{% if alerts.examples %}
+<h3>生出力では拾えた場面の例</h3>
+{% set example = alerts.examples[0] %}
+<p>{{ example.title }}・{{ example.pair }}の第{{ example.onset }}時点に始まった{{ '悪化' if example.sign < 0 else '改善' }}。生出力の開始は{{ example.delay }}時点遅れでした。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">時点</th><th scope="col">参加者平均</th><th scope="col">LLM生出力</th><th scope="col">MAVeRDの表示値</th></tr></thead>
+<tbody>{% for row in example.rows %}<tr><th scope="row">{{ row.index }}</th>{% for val in row['values'] %}<td>{{ signed(val) }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+{% endif %}
+<p class="small">人・システムとも、直前2時点の平均から同方向に0.2以上の変化が2時点続いた場合を基本とします。同じペア・同じ方向で開始が2時点以内の候補を一対一で照合しました。会話全文を用いた保存出力の再評価です。</p>
+</section>

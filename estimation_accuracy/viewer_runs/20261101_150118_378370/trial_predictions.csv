@@ -1,0 +1,28 @@
+Method,Episode,Run,Round,Trial,Pair,Prediction
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,1,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,1,1,A–C,0.3
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,1,1,B–C,0.5
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,1,1,A–B,0.4
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,1,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,1,1,B–C,0.5
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,1,1,A–B,0.4
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,1,1,A–C,0.3
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,1,1,B–C,0.5
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,2,1,A–B,0.4
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,2,1,A–C,0.5
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,2,1,B–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,2,1,A–B,0.4
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,2,1,A–C,0.4
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,2,1,B–C,0.4
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,2,1,A–B,0.4
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,2,1,A–C,0.44285714285714284
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,2,1,B–C,0.38888888888888884
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,3,1,A–B,0.2
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,3,1,A–C,0.1
+LLM-only,conversation_muzintou_ari,20261101_150118_378370,3,1,B–C,0.7
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,3,1,A–B,0.3333333333333333
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,3,1,A–C,0.3
+LLM + SMA,conversation_muzintou_ari,20261101_150118_378370,3,1,B–C,0.5
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,3,1,A–B,0.3382716049382716
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,3,1,A–C,0.337037037037037
+MAVeRD,conversation_muzintou_ari,20261101_150118_378370,3,1,B–C,0.5163934426229507

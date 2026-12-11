@@ -1,0 +1,19 @@
+{
+  "step": 3,
+  "num_trials": 5,
+  "reference_mode": "full",
+  "window_size": 6,
+  "smoothing": {
+    "methods": [
+      "MAVeRD",
+      "SMA",
+      "EMA"
+    ],
+    "gamma": 0.8,
+    "history": 3,
+    "sma_window": 3,
+    "ema_alpha": 0.3
+  },
+  "reference": "full conversation",
+  "aggregation": "mean after per-trial MAVeRD; any missing trial leaves aggregate missing"
+}

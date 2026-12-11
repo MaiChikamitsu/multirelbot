@@ -1,0 +1,113 @@
+{
+  "output": "estimation_accuracy/questionnaire_analysis_november",
+  "experiments": [
+    {
+      "id": "1122_mujinto_ari",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "無人島ー縛りあり",
+      "episode": "1122_mujinto_ari",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "100",
+        "101",
+        "102"
+      ],
+      "roles": {
+        "A": "100",
+        "B": "101",
+        "C": "102"
+      }
+    },
+    {
+      "id": "1125_ai_ari",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "AIー縛りあり",
+      "episode": "1125_ai_ari",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "103",
+        "104",
+        "105"
+      ],
+      "roles": {
+        "A": "103",
+        "B": "104",
+        "C": "105"
+      }
+    },
+    {
+      "id": "1128_mujinto_nashi",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "無人島ー縛りなし",
+      "episode": "1128_mujinto_nashi",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "106",
+        "107",
+        "108"
+      ],
+      "roles": {
+        "A": "106",
+        "B": "107",
+        "C": "108"
+      }
+    },
+    {
+      "id": "1129_ai_nashi",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "AIー縛りなし",
+      "episode": "1129_ai_nashi",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "109",
+        "110",
+        "111"
+      ],
+      "roles": {
+        "A": "109",
+        "B": "110",
+        "C": "111"
+      }
+    },
+    {
+      "id": "1201_ai_ari",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "AIー縛りあり",
+      "episode": "1201_ai_ari",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "112",
+        "113",
+        "114"
+      ],
+      "roles": {
+        "A": "112",
+        "B": "113",
+        "C": "114"
+      }
+    },
+    {
+      "id": "1202_gaikoku_ari",
+      "survey": "/Users/kinmai/Downloads/【修正版】（直後）予備実験アンケート （回答） (4).xlsx",
+      "theme": "外国人受け入れー縛りあり",
+      "episode": "1202_gaikoku_ari",
+      "rating_interval": 6,
+      "predictions": "estimation_accuracy/viewer_runs/*/predictions.csv",
+      "respondent_ids": [
+        "115",
+        "116",
+        "117"
+      ],
+      "roles": {
+        "A": "115",
+        "B": "116",
+        "C": "117"
+      }
+    }
+  ]
+}

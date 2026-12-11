@@ -1,0 +1,1387 @@
+Method,Episode,Run,Round,Pair,Prediction,Human_Turn,Log_Index,Window_Start_Log_Index,Estimated_At,Interaction_Intensity,Num_Trials
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.0,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.3,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.3,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–B,0.3,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,A–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,1,B–C,0.2,3,2,0,2026-10-29T14:46:13.507336+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,1.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,1.0,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,0.3,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,0.3,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–B,0.3,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,A–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,2,B–C,0.2,6,5,0,2026-10-29T14:46:18.442074+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,1.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,1.0,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,0.3,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.2,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,0.2,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,0.3,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.20000000000000004,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,0.20000000000000004,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–B,0.3,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,A–C,0.2,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,3,B–C,0.2,9,8,3,2026-10-29T14:46:22.736033+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,1.0,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.4,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.3,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,0.3,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.3333333333333333,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.2333333333333333,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,0.2333333333333333,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–B,0.3338753387533876,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,A–C,0.23387533875338753,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,4,B–C,0.23387533875338753,12,11,6,2026-10-29T14:46:26.790816+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,1.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,1.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,1.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.0,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,0.3,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,0.2,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.1,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,0.3333333333333333,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,0.2333333333333333,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.19999999999999998,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–B,0.32239995299682,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,A–C,0.23387533875338753,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,5,B–C,0.23387533875338753,15,14,9,2026-10-29T14:46:31.205343+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,1.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,1.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.0,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,0.1,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.2,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.3,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,0.26666666666666666,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.2333333333333333,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.2333333333333333,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–B,0.32239995299682,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,A–C,0.23387533875338753,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,6,B–C,0.26460241182337474,18,17,12,2026-10-29T14:46:35.502953+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.0,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.1,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.2,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.2,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.16666666666666666,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.20000000000000004,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.20000000000000004,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–B,0.2190542499313832,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,A–C,0.23387533875338753,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,7,B–C,0.26460241182337474,21,20,15,2026-10-29T14:46:39.604972+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.1,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.3,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.10000000000000002,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.13333333333333333,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.26666666666666666,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–B,0.16756019719289567,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,A–C,0.0,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,8,B–C,0.2861863070530243,24,23,18,2026-10-29T14:46:44.001529+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.1,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.3,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.10000000000000002,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.06666666666666667,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.26666666666666666,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–B,0.1398715917859712,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,A–C,0.0,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,9,B–C,0.2921610877394325,27,26,21,2026-10-29T14:46:48.342406+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.0,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.1,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.3,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.2,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.10000000000000002,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.09999999999999999,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.26666666666666666,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–B,0.1398715917859712,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,A–C,0.12295081967213113,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,10,B–C,0.2921610877394325,30,29,24,2026-10-29T14:46:52.705939+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,-0.2,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.4,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,0.0,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.2333333333333333,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.16666666666666666,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–B,-0.01806130402535372,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,A–C,0.12295081967213113,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,11,B–C,0.2921610877394325,33,32,27,2026-10-29T14:46:57.057418+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,0.25,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,-1.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.0,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,0.3,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.4,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.2,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,0.06666666666666667,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.3666666666666667,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.13333333333333333,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–B,0.11950846415170238,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,A–C,0.251691145103297,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,12,B–C,0.231207987382665,36,35,30,2026-10-29T14:47:01.495563+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.0,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.2,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.5,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.4,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.09999999999999999,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.43333333333333335,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.20000000000000004,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–B,0.15249679851575876,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,A–C,0.251691145103297,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,13,B–C,0.231207987382665,39,38,33,2026-10-29T14:47:05.748517+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.3,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.2,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.0,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.26666666666666666,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.3666666666666667,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.20000000000000004,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–B,0.20246400769063722,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,A–C,0.22017215418665248,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,14,B–C,0.0902275072712839,42,41,36,2026-10-29T14:47:09.907011+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.0,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.2,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.3,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.1,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.2333333333333333,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.3333333333333333,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.16666666666666666,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–B,0.20162931673852436,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,A–C,0.22017215418665248,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,15,B–C,0.0902275072712839,45,44,39,2026-10-29T14:47:14.001532+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.3,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.0,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.1,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.26666666666666666,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.16666666666666666,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.06666666666666667,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–B,0.23495271892737113,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,A–C,0.08592084065820585,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,16,B–C,0.09618634430098884,48,47,42,2026-10-29T14:47:18.408920+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.0,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.5,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.4,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.4,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.3333333333333333,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.2333333333333333,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.20000000000000004,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–B,0.32473838324736737,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,A–C,0.2217682279167673,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,17,B–C,0.2275936348282428,51,50,45,2026-10-29T14:47:22.586287+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,1.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,1.0,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.3,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.1,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,0.4,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.3666666666666667,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.16666666666666666,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,0.3,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–B,0.31635817212021045,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,A–C,0.2217682279167673,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,18,B–C,0.2275936348282428,54,53,48,2026-10-29T14:47:26.700729+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.0,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.1,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.4,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.2,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.3,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.3,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.3333333333333333,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–B,0.2430661083938519,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,A–C,0.3045896833457788,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,19,B–C,0.21477131381140135,57,56,51,2026-10-29T14:47:30.965128+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,-1.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,1.0,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,-0.3,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.2,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,0.1,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,0.03333333333333335,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.2333333333333333,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,0.23333333333333336,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–B,0.059100624520595835,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,A–C,0.2593519310335908,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,20,B–C,0.1651297420936672,60,59,54,2026-10-29T14:47:35.074175+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,0.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,1.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,1.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,1.0,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,-0.2,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,0.2,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,0.3,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,-0.13333333333333333,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,0.26666666666666666,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,0.20000000000000004,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–B,-0.028670589747898698,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,A–C,0.23502736913457817,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,21,B–C,0.22040443795691833,63,62,57,2026-10-29T14:47:39.300512+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,1.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.0,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,0.4,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.2,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.2,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,-0.033333333333333326,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.20000000000000004,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.20000000000000004,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–B,0.11654302466534613,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,A–C,0.22316172918384033,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,22,B–C,0.21349236547828748,66,65,60,2026-10-29T14:47:43.588735+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.0,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.2,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.3,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.2,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.13333333333333333,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.2333333333333333,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.2333333333333333,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–B,0.1448143577732912,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,A–C,0.24919095371505975,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,23,B–C,0.2089217809666725,69,68,63,2026-10-29T14:47:48.437188+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,1.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,1.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,0.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,1.0,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.2,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,0.4,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,0.3,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.26666666666666666,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,0.3,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,0.2333333333333333,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–B,0.1448143577732912,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,A–C,0.3002780290148363,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,24,B–C,0.2089217809666725,72,71,66,2026-10-29T14:47:52.612730+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,1.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.0,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.5,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,0.3,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.2,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.3,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,0.3333333333333333,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.2333333333333333,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–B,0.309863448027338,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,A–C,0.3002780290148363,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,25,B–C,0.2089217809666725,75,74,69,2026-10-29T14:47:56.872408+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,-1.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,1.0,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.1,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.2,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,0.2,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.26666666666666666,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.3,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,0.2333333333333333,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–B,0.219092060472261,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,A–C,0.253680431888983,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,26,B–C,0.2030211321791907,78,77,72,2026-10-29T14:48:01.213764+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,-1.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,1.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,1.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.0,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,0.2,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,0.2,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.19999999999999998,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,0.2333333333333333,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,0.20000000000000004,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–B,0.12930023240985897,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,A–C,0.23046225200620488,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,27,B–C,0.20134272541297366,81,80,75,2026-10-29T14:48:05.547278+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.0,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.2,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.1,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.1,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.10000000000000002,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.16666666666666666,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.16666666666666666,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–B,0.15325001817887696,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,A–C,0.23046225200620488,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,28,B–C,0.20134272541297366,84,83,78,2026-10-29T14:48:09.859593+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,0.25,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.1,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.0,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.10000000000000002,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.10000000000000002,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.10000000000000002,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–B,0.13521139413454197,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,A–C,0.12337012746800557,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,29,B–C,0.10778197940322752,87,86,81,2026-10-29T14:48:14.148100+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,1.0,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.2,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.3,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,0.4,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.16666666666666666,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.13333333333333333,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,0.16666666666666666,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–B,0.157158753845063,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,A–C,0.19976713115831457,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,30,B–C,0.23417385682397684,90,89,84,2026-10-29T14:48:18.394433+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.0,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.5,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.6,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.5,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.26666666666666666,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.3,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.3,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–B,0.27329738736638315,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,A–C,0.36379699543769384,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,31,B–C,0.34311899746988794,93,92,87,2026-10-29T14:48:22.506462+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.0,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.5,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.3,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.3,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.39999999999999997,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.39999999999999997,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.39999999999999997,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–B,0.3500936653588008,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,A–C,0.34218554711869187,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,32,B–C,0.3285122910098988,96,95,90,2026-10-29T14:48:26.627742+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.0,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.3,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.3,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.5,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.43333333333333335,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.39999999999999997,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.43333333333333335,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–B,0.3331242665245187,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,A–C,0.3278950501272651,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,33,B–C,0.38660433335071903,99,98,93,2026-10-29T14:48:30.762753+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,1.0,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.4,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.5,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,0.6,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.4000000000000001,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.3666666666666667,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,0.4666666666666666,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–B,0.3557786477831506,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,A–C,0.3861961849080019,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,34,B–C,0.4588928383132126,102,101,96,2026-10-29T14:48:34.981879+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,1.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,1.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.3,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,0.0,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,0.4,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.3333333333333333,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,0.26666666666666666,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,0.5,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–B,0.3557786477831506,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,A–C,0.2553709190177574,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,35,B–C,0.4588928383132126,105,104,99,2026-10-29T14:48:39.457062+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,-1.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,1.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,1.0,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,0.2,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.3,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,0.5,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,0.3,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.26666666666666666,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,0.5,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–B,0.2833908003002739,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,A–C,0.27048917138301576,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,36,B–C,0.4779946792457346,108,107,102,2026-10-29T14:48:43.785499+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,0.0,111,110,105,2026-10-29T14:48:48.017219+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,0.0,111,110,105,2026-10-29T14:48:48.017219+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,0.0,111,110,105,2026-10-29T14:48:48.017219+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,1.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,0.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,-1.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,1.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,1.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,1.0,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,0.4,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,0.3,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,0.4,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,0.3,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,0.19999999999999998,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,0.43333333333333335,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–B,0.33382730536070904,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,A–C,0.2804860645459508,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,37,B–C,0.44425995638858296,111,110,105,2026-10-29T14:48:48.017219+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,1.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,1.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,1.0,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,0.5,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.2,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,0.3,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,0.3666666666666667,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.26666666666666666,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,0.39999999999999997,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–B,0.40193086873746764,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,A–C,0.2804860645459508,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,38,B–C,0.44425995638858296,114,113,108,2026-10-29T14:48:52.407576+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,-1.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,0.0,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.4,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.2,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,0.3,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.43333333333333335,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.2333333333333333,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,0.3333333333333333,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–B,0.40127678041176723,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,A–C,0.24308547693166138,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,39,B–C,0.3772246606689812,117,116,111,2026-10-29T14:48:56.607699+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,-1.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,0.0,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.2,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.1,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,0.6,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.3666666666666667,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.16666666666666666,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,0.39999999999999997,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–B,0.40127678041176723,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,A–C,0.24308547693166138,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,40,B–C,0.47358077629658446,120,119,114,2026-10-29T14:49:00.638166+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,0.25,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,-1.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,0.0,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.2,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.2,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,0.7,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.26666666666666666,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.16666666666666666,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,0.5333333333333333,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–B,0.3077466779899423,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,A–C,0.21681384465625808,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,41,B–C,0.5663755401094597,123,122,117,2026-10-29T14:49:04.830297+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,1.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,-1.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,1.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,0.3,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.0,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,0.4,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,0.2333333333333333,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.10000000000000002,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,0.5666666666666665,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–B,0.3043960387209361,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,A–C,0.21681384465625808,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,42,B–C,0.5663755401094597,126,125,120,2026-10-29T14:49:08.996443+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,1.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,1.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.0,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,0.2,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.1,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.1,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,0.2333333333333333,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.10000000000000002,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.4000000000000001,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–B,0.3043960387209361,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,A–C,0.14558589059756413,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,43,B–C,0.5663755401094597,129,128,123,2026-10-29T14:49:13.195712+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,1.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,0.1,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.3,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.0,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,0.19999999999999998,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.13333333333333333,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.16666666666666666,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–B,0.20941646682459034,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,A–C,0.14558589059756413,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,44,B–C,0.5663755401094597,132,131,126,2026-10-29T14:49:17.767383+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,1.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,1.0,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.1,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.4,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,0.3,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.13333333333333333,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.26666666666666666,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,0.13333333333333333,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–B,0.16209100539526927,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,A–C,0.3007164451112445,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,45,B–C,0.3,135,134,129,2026-10-29T14:49:22.032548+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,1.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,1.0,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.1,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.4,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,0.2,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.10000000000000002,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.3666666666666667,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,0.16666666666666666,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–B,0.13664387203655234,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,A–C,0.3007164451112445,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,46,B–C,0.3,138,137,132,2026-10-29T14:49:26.415545+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.0,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.4,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.3,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.1,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.20000000000000004,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.3666666666666667,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.19999999999999998,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–B,0.225856652511975,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,A–C,0.3002795883360954,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,47,B–C,0.17804878048780487,141,140,135,2026-10-29T14:49:31.523524+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,0.25,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.0,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.3,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.4,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.2,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.26666666666666666,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.3666666666666667,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.16666666666666666,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–B,0.2509729626366447,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,A–C,0.3002795883360954,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,48,B–C,0.17804878048780487,144,143,138,2026-10-29T14:49:35.807940+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.0,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.2,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.2,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.3,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.3,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.3,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.20000000000000004,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–B,0.23370569887084366,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,A–C,0.23913349788725674,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,49,B–C,0.2524092801903629,147,146,141,2026-10-29T14:49:40.024319+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,1.0,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.4,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.4,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,0.5,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.3,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.3333333333333333,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,0.3333333333333333,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–B,0.29003845670592376,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,A–C,0.3087124347872322,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,50,B–C,0.35949869187273187,150,149,144,2026-10-29T14:49:44.327606+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,1.0,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.4,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.2,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,0.3,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.3333333333333333,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.26666666666666666,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,0.3666666666666667,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–B,0.327288301995245,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,A–C,0.26415815823508787,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,51,B–C,0.33511398208882537,153,152,147,2026-10-29T14:49:48.521841+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.0,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.4,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.5,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.5,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.4000000000000001,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.3666666666666667,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.43333333333333335,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–B,0.35191963600769594,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,A–C,0.34405038105518004,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,52,B–C,0.390969679213207,156,155,150,2026-10-29T14:49:52.798260+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,1.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,1.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.0,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,0.4,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.4,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.5,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,0.4000000000000001,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.3666666666666667,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.43333333333333335,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–B,0.35191963600769594,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,A–C,0.34405038105518004,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,53,B–C,0.42790406972363826,159,158,153,2026-10-29T14:49:57.121821+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.0,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,-0.4,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,-0.1,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.3,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,0.13333333333333333,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,0.26666666666666666,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.43333333333333335,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–B,0.002514600688134583,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,A–C,0.34405038105518004,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,54,B–C,0.42790406972363826,162,161,156,2026-10-29T14:50:01.363141+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.0,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,-0.2,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.5,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.3,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,-0.06666666666666667,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.26666666666666666,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.3666666666666667,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–B,-0.08507821967870563,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,A–C,0.44719166342609273,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,55,B–C,0.36846909308625986,165,164,159,2026-10-29T14:50:05.641954+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.0,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,0.4,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.3,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.5,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,-0.0666666666666667,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.2333333333333333,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.3666666666666667,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–B,0.1137243293699442,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,A–C,0.36541851707826345,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,56,B–C,0.4253596237582928,168,167,162,2026-10-29T14:50:09.771591+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.0,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.2,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.3,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.4,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.13333333333333333,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.3666666666666667,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.4000000000000001,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–B,0.1429505050576325,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,A–C,0.3386076494232374,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,57,B–C,0.41496633533276295,171,170,165,2026-10-29T14:50:14.124829+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.0,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.3,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.5,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.3,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.30000000000000004,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.3666666666666667,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.39999999999999997,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–B,0.1961515534798437,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,A–C,0.3932798549031705,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,58,B–C,0.37602109978643405,174,173,168,2026-10-29T14:50:18.432779+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,-1.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.0,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.2,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,0.5,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.3,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.2333333333333333,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,0.43333333333333335,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.3333333333333333,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–B,0.1961515534798437,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,A–C,0.4294316655728282,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,59,B–C,0.37602109978643405,177,176,171,2026-10-29T14:50:22.935986+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,-1.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,1.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,0.4,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,0.3,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.0,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,0.3,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,0.43333333333333335,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.19999999999999998,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–B,0.2908766680338197,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,A–C,0.4294316655728282,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,60,B–C,0.37602109978643405,180,179,174,2026-10-29T14:50:27.922040+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.0,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.5,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.4,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.2,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.3666666666666667,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.4000000000000001,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.16666666666666666,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–B,0.3813279361852817,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,A–C,0.4157552410501385,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,61,B–C,0.25960502849910994,183,182,177,2026-10-29T14:50:32.157132+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,0.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.0,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.3,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.5,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.2,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.39999999999999997,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.39999999999999997,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.13333333333333333,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–B,0.3813279361852817,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,A–C,0.4521932855786253,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,62,B–C,0.25960502849910994,186,185,180,2026-10-29T14:50:36.350735+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,1.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,1.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,1.0,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,0.4,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.5,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,0.3,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,0.4000000000000001,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.4666666666666666,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,0.2333333333333333,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–B,0.39000454576461174,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,A–C,0.4717862013250903,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,63,B–C,0.2842361086825795,189,188,183,2026-10-29T14:50:40.604782+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,0.0,192,191,186,2026-10-29T14:50:44.884927+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,0.0,192,191,186,2026-10-29T14:50:44.884927+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,0.0,192,191,186,2026-10-29T14:50:44.884927+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,1.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,1.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,1.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,0.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,0.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,1.0,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,0.6,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,0.3,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,0.4,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,0.4333333333333333,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,0.43333333333333335,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,0.3,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–B,0.4808330294304371,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,A–C,0.4135930436946397,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,64,B–C,0.33430699593059876,192,191,186,2026-10-29T14:50:44.884927+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,0.6666666666666666,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.0,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.5,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.3,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.4,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.5,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.3666666666666667,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.3666666666666667,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–B,0.48868834523763494,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,A–C,0.375113015342797,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,65,B–C,0.36123035825412386,195,194,189,2026-10-29T14:50:49.757101+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,1.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.0,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,0.2,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.3,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.4,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,0.43333333333333335,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.3,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.4000000000000001,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–B,0.39089419034683726,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,A–C,0.375113015342797,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,66,B–C,0.36123035825412386,198,197,192,2026-10-29T14:50:54.162669+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,0.0,201,200,195,2026-10-29T14:50:59.386218+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,0.0,201,200,195,2026-10-29T14:50:59.386218+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,0.0,201,200,195,2026-10-29T14:50:59.386218+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,0.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,1.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,0.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,1.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,1.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,1.0,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,0.5,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,0.3,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,0.2,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,0.39999999999999997,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,0.3,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,0.3333333333333333,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–B,0.42785415296647233,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,A–C,0.34020919780432257,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,67,B–C,0.2863091880616871,201,200,195,2026-10-29T14:50:59.386218+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,1.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,1.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,1.0,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.4,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,0.4,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,0.4,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.3666666666666667,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,0.3333333333333333,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,0.3333333333333333,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–B,0.41841846429219315,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,A–C,0.3660702714183699,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,68,B–C,0.33548341467860443,204,203,198,2026-10-29T14:51:04.414034+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,1.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,1.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.0,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,0.6,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,0.4,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.5,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,0.5,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,0.3666666666666667,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.3666666666666667,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–B,0.4799298246268161,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,A–C,0.3660702714183699,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,69,B–C,0.33548341467860443,207,206,201,2026-10-29T14:51:08.825518+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,0.6666666666666666,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.0,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.6,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.4,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.5,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.5333333333333333,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.4000000000000001,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.4666666666666666,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–B,0.5206040032762687,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,A–C,0.38183687391912735,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,70,B–C,0.4119316420584351,210,209,204,2026-10-29T14:51:13.002506+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,1.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,1.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.0,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,0.5,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.5,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.5,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,0.5666666666666667,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.43333333333333335,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.5,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–B,0.5136243273696736,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,A–C,0.4329454924662176,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,71,B–C,0.45002349237918116,213,212,207,2026-10-29T14:51:17.197648+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,1.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,1.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.0,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,0.1,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.3,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.3,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,0.4000000000000001,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.39999999999999997,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.43333333333333335,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–B,0.373507685306776,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,A–C,0.3784596348980956,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,72,B–C,0.388538454518861,216,215,210,2026-10-29T14:51:21.602725+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,1.0,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.1,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.4,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,0.5,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.2333333333333333,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.4000000000000001,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,0.43333333333333335,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–B,0.2808560303925565,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,A–C,0.3857565065450822,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,73,B–C,0.42629643063035794,219,218,213,2026-10-29T14:51:25.901451+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,0.5,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.0,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.5,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.4,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.5,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.2333333333333333,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.3666666666666667,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.43333333333333335,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–B,0.35509179245469863,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,A–C,0.3905815382032522,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,74,B–C,0.45126376442766214,222,221,216,2026-10-29T14:51:30.104359+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,0.3333333333333333,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,0.3333333333333333,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.0,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.4,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.3,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.3,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.3333333333333333,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.3666666666666667,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.43333333333333335,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–B,0.37030459988874387,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,A–C,0.3905815382032522,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,75,B–C,0.45126376442766214,225,224,219,2026-10-29T14:51:34.340239+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,0.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,0.25,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,1.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.0,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,0.6,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.4,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.5,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,0.5,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.3666666666666667,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.43333333333333335,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–B,0.44811469477738075,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,A–C,0.39495814684486363,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,76,B–C,0.47391071404306073,228,227,222,2026-10-29T14:51:38.497820+09:00,,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,0.0,231,230,225,2026-10-29T14:51:43.822906+09:00,1.0,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,0.0,231,230,225,2026-10-29T14:51:43.822906+09:00,0.5,1
+Interaction Frequency,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,0.0,231,230,225,2026-10-29T14:51:43.822906+09:00,1.0,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,0.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,1.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+Stance-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,0.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,1.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,1.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+Sentiment-based,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,1.0,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,0.4,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,0.3,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM-only,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,0.5,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,0.4666666666666666,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,0.3333333333333333,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+LLM + SMA,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,0.43333333333333335,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–B,0.4318156789313846,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,A–C,0.3538862840226908,231,230,225,2026-10-29T14:51:43.822906+09:00,,1
+MAVeRD,conversation_muzintou_sukoshi_tairitsu,20261029_144553_066454,77,B–C,0.485195007277031,231,230,225,2026-10-29T14:51:43.822906+09:00,,1

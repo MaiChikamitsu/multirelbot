@@ -17,22 +17,34 @@ from azure_clients import get_azure_chat_completion_client, build_chat_completio
 from log_filtering import filter_logs_by_human_count
 
 # ========== 設定 ==========
-INPUT_FILE = "estimation_accuracy/conversation.txt"
-OUTPUT_FILE = "estimation_accuracy/relation_scores.csv"
-LLM_MODEL = "gpt-4.1"  # Noneの場合はconfig.yamlのrelation_modelを使用
+INPUT_FILE = "estimation_accuracy/conversation1.txt"
+OUTPUT_FILE = "estimation_accuracy/relation_scores_es.csv"
+# 変更前: LLM_MODEL = "gpt-4.1"
+# 変更理由: 現在のAzureリソースに同名のdeploymentがなく404になるため、.envのAZURE_MODELを使用する。
+LLM_MODEL = None
 USE_EMA = True
 GAMMA = 0.8  # 時間減衰率（過去の発話の重みを減衰）
 MAX_HISTORY_SESSIONS = 3  # 過去何セッション分の発話数を参照するか
 MAX_HISTORY_HUMAN = 9  # 人間発話数（その間のロボット発話も含む）をどれくらいLLMに入れるか
+# 変更前: ソート後の最後の参加者（A/B/CならC）が発言するたびにセッションを区切っていた。
+# 変更理由: 論文の定量評価では、話者順ではなく人間3発話ごとに推定すると定義しているため。
+K_STEP = 3  # 関係推定を行う間隔。実会話の6発話条件を再現する場合は6にする。
 DEBUG = True
-NUM_TRIALS = 5  # 各推定を繰り返す回数
+# 変更前: NUM_TRIALS = 5
+# 変更理由: 論文の定量評価では同一条件を10回繰り返して平均するため。
+NUM_TRIALS = 10
 # ==========================
+
+
+def _pair_label(pair: Tuple[str, str]) -> str:
+    return f"{pair[0]}-{pair[1]}"
 
 
 class EMAScorer:
     """各試行ごとに独立したEMA状態を保持するクラス"""
 
-    def __init__(self, use_ema: bool = True, gamma: float = 0.8, max_history_sessions: int = 3):
+    def __init__(self, use_ema: bool = True, gamma: float = 0.8, max_history_sessions: int = 3, debug=None):
+        self.debug = DEBUG if debug is None else debug
         self.use_ema = use_ema
         self.gamma = gamma  # 時間減衰率
         self.max_history_sessions = max_history_sessions  # 過去何セッション分保持するか
@@ -66,9 +78,11 @@ class EMAScorer:
             # 初回はそのままセット
             self.scores[pair] = raw_score
             self.history[pair].append(session_utterance)
-            if DEBUG and self.use_ema:
-                print(f"    🔢 α計算: {pair}, session={session_utterance}, past=0, α=1.00 (初回)")
-                print(f"    🔁 EMA初期化: {pair} = {raw_score:+.1f}")
+            if self.debug and self.use_ema:
+                print(
+                    f"    EMA {_pair_label(pair)}: raw={raw_score:+.1f}, "
+                    f"alpha=1.00, ema={raw_score:+.1f} (初回)"
+                )
             result = raw_score
         else:
             if self.use_ema:
@@ -88,9 +102,11 @@ class EMAScorer:
                 updated = alpha * raw_score + (1 - alpha) * prev
                 self.scores[pair] = updated
 
-                if DEBUG:
-                    print(f"    🔢 α計算: {pair}, session={session_utterance}, weighted_past={weighted_past:.2f}, total={weighted_total:.2f}, α={alpha:.2f}")
-                    print(f"    🔁 EMA更新: {pair} = {alpha:.2f}×{raw_score:+.1f} + {(1-alpha):.2f}×{prev:+.1f} → {updated:+.1f}")
+                if self.debug:
+                    print(
+                        f"    EMA {_pair_label(pair)}: raw={raw_score:+.1f}, "
+                        f"prev={prev:+.1f}, alpha={alpha:.2f}, ema={updated:+.1f}"
+                    )
 
                 self.history[pair].append(session_utterance)
                 result = updated
@@ -98,8 +114,8 @@ class EMAScorer:
                 # EMA無効時は生スコアをそのまま使用
                 self.scores[pair] = raw_score
                 self.history[pair].append(session_utterance)
-                if DEBUG:
-                    print(f"    🔄 スコア更新（EMA無効）: {pair} = {raw_score:+.1f}")
+                if self.debug:
+                    print(f"    score {_pair_label(pair)}: {raw_score:+.1f} (EMA無効)")
                 result = raw_score
 
         return result
@@ -166,31 +182,101 @@ def detect_participants(logs: List[Dict[str, str]]) -> List[str]:
     return sorted(list(participants))
 
 
-def split_into_rounds(logs: List[Dict[str, str]], participants: List[str]) -> List[int]:
+def split_into_rounds(
+    logs: List[Dict[str, str]],
+    participants: List[str],
+    k_step: int = 3,
+) -> List[int]:
     """
     ラウンド終了位置（推定タイミング）のインデックスリストを返す
 
-    ラウンド: 全参加者が1回ずつ発言した単位
-    3人なら3発話ごと、4人なら4発話ごとに推定
+    ロボット発話を除く人間発話が k_step 件蓄積されるごとに推定する。
+    論文の定量評価では k_step=3、実会話条件では k_step=6 を用いる。
 
     Args:
         logs: 会話ログリスト
         participants: 参加者リスト
+        k_step: 関係推定を行う人間発話間隔
 
     Returns:
         推定を行うログインデックスのリスト
     """
-    round_end_indices = []
-    num_participants = len(participants)
-    last_participant = participants[-1]  # 参加者リストの最後（CまたはD）
+    if k_step <= 0:
+        raise ValueError("k_step must be a positive integer")
 
+    round_end_indices = []
+    participant_set = set(participants)
+    human_utterance_count = 0
     for i, log in enumerate(logs):
-        speaker = log['speaker']
-        if speaker == last_participant:
-            # 最後の参加者が発言したタイミングをラウンド終了とする
+        if log['speaker'] not in participant_set:
+            continue
+        human_utterance_count += 1
+        if human_utterance_count % k_step == 0:
             round_end_indices.append(i)
 
     return round_end_indices
+
+
+def build_relation_prompt(logs, participants, max_history):
+    """Build the exact user prompt shared by inference and the viewer."""
+    # 会話履歴をフィルタリング（ロボット発話も含む）
+    filtered_logs = filter_logs_by_human_count(logs, max_history, exclude_robot=False)
+
+    # プロンプト作成（community_analyzer.pyと同じ）
+    conversation = "\n".join(
+        [f"[{log['speaker']}] {log['utterance']}" for log in filtered_logs]
+    )
+    pair_lines = "\n".join(
+        [f"- {a} × {b}" for a, b in combinations(participants, 2)]
+    )
+    output_format = "\n".join(
+        [f"{a}-{b}: " for a, b in combinations(participants, 2)]
+    )
+
+    return f"""
+提示された会話区間について、各ペア間の「受容・協調」と
+「反対・競合」のバランスを−1.0から＋1.0で評価してください。
+
+評価するのは、この区間でのやり取りです。
+普段の仲の良さ、人格、友情の有無は推測しないでください。
+
+正の根拠：
+相手の意見への賛同、提案の採用、相手の懸念を踏まえた修正、
+互いの案を組み合わせること、相手への支持。
+
+負の根拠：
+相手の意見や提案への反対、実現可能性への疑義、
+相手の根拠を退けること、自分の案を優先するための反論、
+折り合いのつかない主張の応酬。
+
+建設的で丁寧な議論でも、反対・競合が優勢なら負の値にしてください。
+負の値は、相手を嫌っていることや敵意があることを意味しません。
+軽い反対・競合には弱い負の値を付けてください。
+
+「なるほど」「確かに」などは、その後の発言も含めて判断してください。
+発言を理解したことと、その意見に賛同したことを区別してください。
+質問や会話への参加だけを正の根拠としないでください。
+
+＋1.0：強い相互支持・協調
+＋0.5：賛同・受容が優勢
+0.0：受容と反対が釣り合う、または判断材料が乏しい
+−0.5：反対・競合が優勢
+−1.0：強い対立が継続し、相互に受け入れない
+
+各ペアを独立に、小数第1位までで評価してください。
+指定された区間外の会話や、最終的な合意を推測して補わないでください。
+出力形式を厳守し、理由・補足説明は加えないでください。
+
+評価対象は以下のペアです（ロボットは含みません）：
+{pair_lines}
+
+会話：
+{conversation}
+
+出力形式：
+{output_format}
+"""
+
 
 
 def estimate_relation_once(
@@ -213,45 +299,7 @@ def estimate_relation_once(
     Returns:
         {('A', 'B'): 0.5, ...}
     """
-    # 会話履歴をフィルタリング（ロボット発話も含む）
-    filtered_logs = filter_logs_by_human_count(logs, max_history, exclude_robot=False)
-
-    # プロンプト作成（community_analyzer.pyと同じ）
-    conversation = "\n".join(
-        [f"[{log['speaker']}] {log['utterance']}" for log in filtered_logs]
-    )
-    pair_lines = "\n".join(
-        [f"- {a} × {b}" for a, b in combinations(participants, 2)]
-    )
-    output_format = "\n".join(
-        [f"{a}-{b}: " for a, b in combinations(participants, 2)]
-    )
-
-    prompt = f"""
-以下の会話を読み、{', '.join(participants)}の「仲の良さ（親密度）」を -1.0 〜 +1.0 の間の**実数（小数第1位まで）**で評価してください。
-0.0 は特に親しさも対立も感じない「中立的な状態」です。
-そこから -1.0（強い対立） 〜 +1.0（非常に親しい） に向けて、どれくらい離れているかを評価してください。
-出力形式を厳守し、理由・補足説明などは一切加えないでください。
-
-具体例：
--1.0 例：皮肉、批判、無視、相手を無視して話を進める
-+1.0 例：共感、褒める、相手に話題を振る、一緒に行動する
-
-評価対象は以下のペアです（ロボットは含みません）：
-{pair_lines}
-
-会話：
-{conversation}
-
-出力形式：
-{output_format}
-"""
-
-    # if DEBUG:
-        # print(f"\n  📝 LLMへの入力プロンプト:")
-        # print(f"  {'='*60}")
-        # print(prompt)
-        # print(f"  {'='*60}")
+    prompt = build_relation_prompt(logs, participants, max_history)
 
     # Azure OpenAI API呼び出し
     client, deployment = get_azure_chat_completion_client(_CFG.llm, model_type="relation")
@@ -271,17 +319,19 @@ def estimate_relation_once(
     res = client.chat.completions.create(**params)
     response_text = res.choices[0].message.content.strip()
 
-    # if DEBUG:
-    #     print(f"\n  🤖 LLM生応答:")
-    #     print(f"  {response_text}")
+    if DEBUG:
+        print(f"\n{'=' * 18} RELATION ESTIMATION {'=' * 18}")
+        print("  LLM raw:")
+        for line in response_text.splitlines():
+            print(f"    {line}")
 
     # レスポンスをパース
     scores = parse_scores_from_response(response_text, participants)
 
     if DEBUG:
-        print(f"\n  📊 パース結果:")
+        print("  parsed scores:")
         for pair, score in sorted(scores.items()):
-            print(f"    {pair}: {score:+.1f}")
+            print(f"    {_pair_label(pair)}: {score:+.1f}")
 
     return scores
 
@@ -363,6 +413,11 @@ def main():
     """メイン処理"""
     # 設定読み込み
     _CFG = config.get_config()
+    configured_relation_model = (
+        getattr(_CFG.llm, "relation_model", None)
+        or getattr(_CFG.llm, "azure_model", None)
+    )
+    effective_llm_model = LLM_MODEL or configured_relation_model
 
     if DEBUG:
         print("=" * 80)
@@ -371,11 +426,12 @@ def main():
         print(f"\n📋 設定:")
         print(f"  入力ファイル: {INPUT_FILE}")
         print(f"  出力ファイル: {OUTPUT_FILE}")
-        print(f"  LLMモデル: {LLM_MODEL if LLM_MODEL else '(config.yamlのrelation_model)'}")
+        print(f"  LLMモデル: {effective_llm_model}")
         print(f"  EMA使用: {USE_EMA}")
         print(f"  Gamma (時間減衰率): {GAMMA}")
         print(f"  履歴セッション数: {MAX_HISTORY_SESSIONS}")
         print(f"  会話履歴長: {MAX_HISTORY_HUMAN} 人間発話")
+        print(f"  セッション間隔: {K_STEP} 人間発話")
         print(f"  試行回数: {NUM_TRIALS}")
 
     # txtファイルを読み込み
@@ -400,7 +456,7 @@ def main():
             print(f"  - {pair[0]}-{pair[1]}")
 
     # ラウンド分割
-    round_end_indices = split_into_rounds(logs, participants)
+    round_end_indices = split_into_rounds(logs, participants, K_STEP)
     if DEBUG:
         print(f"\n🔄 ラウンド数: {len(round_end_indices)}")
         for idx, end_idx in enumerate(round_end_indices, 1):
@@ -475,7 +531,8 @@ def main():
         writer = csv.writer(csvfile)
 
         # ヘッダー行
-        writer.writerow(['ペア-ラウンド', '試行1', '試行2', '試行3', '試行4', '試行5', '平均'])
+        trial_headers = [f'試行{i}' for i in range(1, NUM_TRIALS + 1)]
+        writer.writerow(['ペア-ラウンド'] + trial_headers + ['平均'])
 
         # ペアごとにまとめて出力
         for pair in pairs:
@@ -485,7 +542,7 @@ def main():
             for round_idx in range(len(round_end_indices)):
                 row_label = f"{round_idx + 1}-{pair_name}"
 
-                # 5試行分のスコア
+                # NUM_TRIALS試行分のスコア
                 trial_scores = [
                     round(results[pair][trial_idx][round_idx], 1)
                     for trial_idx in range(NUM_TRIALS)
@@ -500,8 +557,8 @@ def main():
         print(f"✅ 完了: {OUTPUT_FILE} を出力しました")
         print(f"\n📊 出力形式:")
         print(f"  - A列: ペア-ラウンド（例: 1-A-B, 2-A-B, ...）")
-        print(f"  - B〜F列: 5回の試行結果（EMA適用済み）")
-        print(f"  - G列: 平均値")
+        print(f"  - 続く{NUM_TRIALS}列: 各試行結果（EMA適用済み）")
+        print(f"  - 最終列: 平均値")
 
 
 if __name__ == "__main__":

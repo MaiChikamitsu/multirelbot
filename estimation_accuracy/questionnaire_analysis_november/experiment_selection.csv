@@ -1,0 +1,7 @@
+﻿experiment,episode,theme,respondents,run,condition,status
+1122_mujinto_ari,1122_mujinto_ari,無人島ー縛りあり,"100,101,102",,,excluded_no_predictions
+1125_ai_ari,1125_ai_ari,AIー縛りあり,"103,104,105",,,excluded_no_predictions
+1128_mujinto_nashi,1128_mujinto_nashi,無人島ー縛りなし,"106,107,108",,,excluded_no_predictions
+1129_ai_nashi,1129_ai_nashi,AIー縛りなし,"109,110,111",,,excluded_no_predictions
+1201_ai_ari,1201_ai_ari,AIー縛りあり,"112,113,114",,,excluded_no_predictions
+1202_gaikoku_ari,1202_gaikoku_ari,外国人受け入れー縛りあり,"115,116,117",,,excluded_no_predictions

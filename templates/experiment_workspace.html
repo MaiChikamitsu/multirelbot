@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>実験ワークスペース</title>
+<style>
+body{margin:0;background:#f2f5fa;color:#142238;font:16px/1.55 system-ui,sans-serif}
+main{max-width:960px;margin:48px auto;padding:0 24px 40px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0 0 32px}
+section{margin:28px 0}h2{font-size:1rem;margin:0 0 12px;color:#42556e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.card{display:block;padding:18px;background:white;border:1px solid #d4deeb;border-radius:10px;color:#153c72;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:#245995;background:#f9fbff}
+.card span{display:block;color:#42556e;font-size:.9rem;margin-top:5px}
+</style>
+</head>
+<body>
+<main>
+<h1>実験ワークスペース</h1>
+{% for heading, items in [('実行・確認', pages[1:4]), ('分析レポート', pages[4:])] %}
+<section>
+<h2>{{ heading }}</h2>
+<div class="grid">
+{% for url, label, description in items %}
+<a class="card" href="{{ url }}"><strong>{{ label }}</strong><span>{{ description }}</span></a>
+{% endfor %}
+</div>
+</section>
+{% endfor %}
+</main>
+</body>
+</html>

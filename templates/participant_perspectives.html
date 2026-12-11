@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>参加者3人の評定差</title>
+<style>
+:root{color-scheme:light;--ink:#17283a;--muted:#495e70;--line:#d9e2e8;--blue:#235a94;--teal:#08766e}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:40px clamp(14px,4vw,44px) 72px}
+h1{font-size:clamp(1.85rem,4.8vw,3.2rem);line-height:1.15;margin:0 0 14px}h2{line-height:1.3;margin:0 0 14px}h3{font-size:1rem;margin:22px 0 8px}
+p{margin:8px 0}.intro{max-width:78ch;color:var(--muted)}a{color:var(--blue)}.jump{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.jump a{background:white;border:1px solid var(--line);border-radius:6px;padding:5px 11px;text-decoration:none}
+section,.method{background:white;border:1px solid var(--line);border-radius:10px;padding:clamp(12px,2.4vw,28px);margin:16px 0;scroll-margin:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:10px;margin:18px 0}
+.card{padding:12px 14px;background:#edf4f9;border-radius:8px}.card span{display:block;color:var(--muted);font-size:.87rem}
+.card strong{font-size:1.7rem;font-variant-numeric:tabular-nums}.small{font-size:.9rem;color:var(--muted)}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.89rem;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:right;white-space:nowrap}th{background:#eef3f6}
+th:first-child,td:first-child{text-align:left}tbody tr:hover{background:#f1f8fa}
+.distribution{display:grid;grid-template-columns:max-content 1fr max-content;gap:4px 9px;align-items:center;max-width:580px;font-size:.85rem}
+.track{background:#e9f0f1;height:12px;border-radius:3px;overflow:hidden}.fill{display:block;height:100%;background:var(--teal)}
+details{margin-top:14px}summary{cursor:pointer;color:var(--blue);font-weight:650}
+select{margin:8px 0;padding:5px;font:inherit}tr[hidden]{display:none}
+.baseline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:10px;margin:16px 0}
+.baseline-card{border:1px solid var(--line);border-radius:8px;padding:10px 12px}.baseline-card h3{margin:0 0 6px}.baseline-card p{margin:0 0 8px}
+.baseline-bar{display:grid;grid-template-columns:112px minmax(18px,1fr) 46px;align-items:center;gap:6px;font-size:.82rem;font-variant-numeric:tabular-nums;margin:4px 0}
+.baseline-bar .fill{background:#6685a5}.baseline-bar .human{background:#8056a3}.baseline-bar .zero{background:#6b7482}.baseline-bar .Full-context-MAVeRD{background:var(--teal)}
+</style>
+</head>
+<body>
+<main>
+<h1>参加者3人の評定差</h1>
+<p class="intro">同じ会話・ペア・評定時点を3人がどう見たかを比較します。A–Bを評価する場合、AとBが当事者、Cが第三者です。ここでの第三者も会話に参加しています。</p>
+<nav class="jump" aria-label="会話を選ぶ">
+<a href="#all">6会話まとめ</a>
+<a href="#human-baseline">人同士のズレとシステムの比較</a>
+{% for e in experiments %}<a href="#{{ e.id }}">{{ e.title }}</a>{% endfor %}
+<a href="#kappa">カッパ係数</a>
+<a href="#dynamics">前回からの推移</a>
+<a href="#sustained">改善・悪化が続いた場面</a>
+<a href="#alert-comparison">表示と変化の検出を分けた比較</a>
+<a href="#method">集計方法</a>
+</nav>
+
+{% macro num(value) -%}{{ '—' if value is none else '%.3f'|format(value) }}{%- endmacro %}
+{% macro signed(value) -%}{{ '—' if value is none else '%+.3f'|format(value) }}{%- endmacro %}
+{% macro overview_row(label, s) %}
+<tr><th scope="row">{{ label }}</th>
+{% if s %}
+<td>{{ s.n }}</td><td>{{ num(s.width) }}</td><td>{{ num(s.median) }}</td><td>{{ num(s.party) }}</td><td>{{ num(s.third) }}</td>
+<td>{{ signed(s.difference) }}</td><td>{{ num(s.absolute) }}</td><td>{{ signed(s.r) }}</td>
+{% else %}<td colspan="8">データなし</td>{% endif %}</tr>
+{% endmacro %}
+{% macro agreement_cells(a) -%}
+<td>{{ signed(a.kappa) }}</td><td>{{ '%.1f'|format(100*a.observed) }}%</td>
+{%- endmacro %}
+{% macro kappa_table(title, scoped_rows) %}
+<h3>{{ title }}</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr><th scope="col" rowspan="2">対象</th><th scope="col" rowspan="2">点数</th><th scope="colgroup" colspan="4">点数の完全一致</th><th scope="colgroup" colspan="4">負・中立・正の一致</th></tr>
+<tr><th scope="col">当事者2人 κ</th><th scope="col">一致率</th><th scope="col">3人 κ</th><th scope="col">一致率</th><th scope="col">当事者2人 κ</th><th scope="col">一致率</th><th scope="col">3人 κ</th><th scope="col">一致率</th></tr>
+</thead>
+<tbody>{% for label,s in scoped_rows %}
+<tr><th scope="row">{{ label }}</th>
+{% if s %}
+<td>{{ s.n }}</td>{{ agreement_cells(s.party_score_agreement) }}{{ agreement_cells(s.score_agreement) }}
+{{ agreement_cells(s.party_sign_agreement) }}{{ agreement_cells(s.sign_agreement) }}
+{% else %}<td colspan="9">データなし</td>{% endif %}</tr>
+{% endfor %}</tbody></table></div>
+{% endmacro %}
+{% macro summary_cards(s) %}
+<div class="grid">
+<div class="card"><span>3人の回答幅・平均</span><strong>{{ num(s.width) }}</strong><span>中央値 {{ num(s.median) }} ／ 最大 {{ num(s.maximum) }}</span></div>
+<div class="card"><span>当事者平均と第三者の絶対差・平均</span><strong>{{ num(s.absolute) }}</strong><span>当事者 − 第三者の平均 {{ signed(s.difference) }}</span></div>
+<div class="card"><span>3人の回答に正と負が混在</span><strong>{{ '%.1f'|format(100*s.mixed/s.n) }}%</strong><span>{{ s.mixed }} / {{ s.n }} 点</span></div>
+</div>
+<p class="small">回答幅の中央50%は {{ num(s.q1) }}〜{{ num(s.q3) }}。項目ごとの標本標準偏差の平均は {{ num(s.sd) }}。当事者平均が第三者より高い {{ s.higher }} 点、低い {{ s.lower }} 点、同じ {{ s.tied }} 点。</p>
+{% endmacro %}
+{% macro width_chart(s) %}
+<h3>3人の回答幅の分布</h3>
+<div class="distribution">
+{% for label in ['0〜0.25未満','0.25〜0.50未満','0.50〜0.75未満','0.75〜1.00未満','1.00〜2.00'] %}
+{% set count = s.bins[loop.index0] %}
+<span>{{ label }}</span><span class="track" aria-hidden="true"><span class="fill" style="width:{{ 100*count/s.n }}%"></span></span>
+<span>{{ count }} 点（{{ '%.1f'|format(100*count/s.n) }}%）</span>
+{% endfor %}
+</div>
+{% endmacro %}
+{% macro pairs_table(e) %}
+<h3>ペア別</h3>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">ペア</th><th scope="col">点数</th><th scope="col">回答幅の平均</th><th scope="col">当事者平均</th><th scope="col">第三者平均</th><th scope="col">当事者 − 第三者</th><th scope="col">絶対差の平均</th><th scope="col">相関 r</th><th scope="col">左の当事者と第三者<br>絶対差の平均</th><th scope="col">右の当事者と第三者<br>絶対差の平均</th></tr></thead>
+<tbody>
+{% for pair,s in e.pairs %}
+<tr><th scope="row">{{ pair }}</th>
+{% if s %}
+<td>{{ s.n }}</td><td>{{ num(s.width) }}</td><td>{{ num(s.party) }}</td><td>{{ num(s.third) }}</td><td>{{ signed(s.difference) }}</td><td>{{ num(s.absolute) }}</td><td>{{ signed(s.r) }}</td><td>{{ num(s.member_absolute[0]) }}</td><td>{{ num(s.member_absolute[1]) }}</td>
+{% else %}<td colspan="9">データなし</td>{% endif %}</tr>
+{% endfor %}
+</tbody></table></div>
+{% if e.id == 'all' %}<p class="small">合算のA・B・Cは各会話内の話者ラベルです。</p>{% endif %}
+{% endmacro %}
+
+<section id="all">
+<h2>6会話まとめ</h2>
+{% if overall.summary %}
+<p>同じペア・同じ時点で3人の評定がそろった {{ overall.summary.n }} 点。</p>
+{{ summary_cards(overall.summary) }}
+{% else %}<p>3人の回答がそろった項目がありません。</p>{% endif %}
+<h3>会話別の比較</h3>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">会話</th><th scope="col">点数</th><th scope="col">回答幅の平均</th><th scope="col">回答幅の中央値</th><th scope="col">当事者平均</th><th scope="col">第三者平均</th><th scope="col">当事者 − 第三者</th><th scope="col">絶対差の平均</th><th scope="col">相関 r</th></tr></thead>
+<tbody>{{ overview_row(overall.title, overall.summary) }}
+{% for e in experiments %}{{ overview_row(e.title, e.summary) }}{% endfor %}
+</tbody></table></div>
+{% if overall.summary %}{{ width_chart(overall.summary) }}{{ pairs_table(overall) }}{% endif %}
+<div id="kappa">
+{% set combined = namespace(rows=[(overall.title, overall.summary)]) %}
+{% for e in experiments %}{% set combined.rows = combined.rows + [(e.title, e.summary)] %}{% endfor %}
+<p class="small">当事者2人はCohenのκ、参加者3人はFleissのκです。同じ評価点を使っています。偶然一致の計算方法が異なるため、一致率も並べています。</p>
+{{ kappa_table('カッパ係数（6会話まとめ・会話別）', combined.rows) }}
+{{ kappa_table('カッパ係数のペア別集計（6会話）', overall.pairs) }}
+</div>
+</section>
+
+{% for e in experiments %}
+<section id="{{ e.id }}">
+<h2>{{ e.title }}</h2>
+{% if e.summary %}
+<p>{{ e.summary.n }} 点{% if e.skipped %} ／ 回答者がそろわず除外 {{ e.skipped }} 点{% endif %}</p>
+{{ summary_cards(e.summary) }}
+{{ width_chart(e.summary) }}
+{{ pairs_table(e) }}
+{{ kappa_table("カッパ係数のペア別集計", e.pairs) }}
+<details>
+<summary>評定時点ごとのA・B・Cの回答を見る</summary>
+<label>ペア
+<select data-pair-filter><option value="">すべて</option>{% for pair,s in e.pairs %}<option>{{ pair }}</option>{% endfor %}</select>
+</label>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">ペア</th><th scope="col">評定時点</th><th scope="col">人間発話数</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">回答幅</th><th scope="col">当事者平均</th><th scope="col">第三者</th><th scope="col">当事者 − 第三者</th></tr></thead>
+<tbody>{% for p in e.points %}
+<tr data-pair="{{ p.pair }}"><th scope="row">{{ p.pair }}</th><td>{{ p.index }}</td><td>{{ p.turn }}</td>
+{% for value in p['values'] %}<td>{{ '%+.1f'|format(value) }}</td>{% endfor %}
+<td>{{ num(p.width) }}</td><td>{{ num(p.party) }}</td><td>{{ num(p.third) }}</td><td>{{ signed(p.difference) }}</td></tr>
+{% endfor %}</tbody>
+</table></div>
+</details>
+{% else %}<p>3人の回答がそろった項目がありません。{% if e.skipped %}除外 {{ e.skipped }} 点。{% endif %}</p>{% endif %}
+</section>
+{% endfor %}
+
+{% if baseline is defined %}
+<section id="human-baseline">
+<h2>人同士のズレとシステムの比較</h2>
+<p class="intro">同じ場面でAとBの評定を平均し、それを基準にCの回答とシステムの推定値を比べます。次に外す人をA、Bにも交代し、3通りを集計します。各手法は同じ場面・同じ2人の平均を参照します。</p>
+{% if baseline.missing_runs %}<p class="small">P25の保存実行 {{ baseline.missing_runs }} 件が見つかりません。比較に使えた会話・場面を表示しています。</p>{% endif %}
+{% if baseline.overall.comparisons %}
+<p><strong>共通する {{ baseline.overall.n }} 場面</strong>を使用。各場面に3通りの比較があるため、比較数は {{ baseline.overall.comparisons }} 件です。</p>
+<h3>平均絶対誤差（MAE）</h3>
+<p class="small">横棒は全パネルで共通尺度です。短いほど、残り2人の平均に近いことを示します。</p>
+<div class="baseline-grid">
+{% for e in [baseline.overall] + baseline.experiments %}
+<article class="baseline-card">
+<h3>{{ e.title }}</h3>
+<p class="small">{{ e.n }} 場面{% if e.skipped %} ／ 推定値がそろわず除外 {{ e.skipped }} 場面{% endif %}</p>
+{% for m in e.metrics %}
+<div class="baseline-bar"><span>{{ m.name }}</span><span class="track" aria-hidden="true"><span class="fill {{ m.id }}" style="width:{{ 100*m.mae/baseline.scale }}%"></span></span><strong>{{ num(m.mae) }}</strong></div>
+{% else %}<p>比較できる場面がありません。</p>{% endfor %}
+</article>
+{% endfor %}
+</div>
+<h3>図の数値と相関係数</h3>
+<p class="small">各欄は「MAE / ピアソン相関 r」。固定値0は値が一定なので相関を算出できません。</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">対象</th><th scope="col">場面数</th><th scope="col">比較数</th>
+{% for m in baseline.overall.metrics %}<th scope="col">{{ m.name }}</th>{% endfor %}</tr></thead>
+<tbody>{% for e in [baseline.overall] + baseline.experiments %}
+<tr><th scope="row">{{ e.title }}</th><td>{{ e.n }}</td><td>{{ e.comparisons }}</td>
+{% for m in e.metrics %}<td>{{ num(m.mae) }} / {{ signed(m.r) }}</td>{% else %}<td colspan="5">データなし</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+{% if baseline.example %}
+{% set sample = baseline.example %}
+<h3>計算例　1122のB–C・第33時点</h3>
+<p>参加者の回答は A {{ signed(sample['values'][0]) }}、B {{ signed(sample['values'][1]) }}、C {{ signed(sample['values'][2]) }} でした。MAVeRDの推定値は場面に対して1つなので、どの回答者を外しても同じ値を使います。</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">外した人</th><th scope="col">残り2人の平均</th><th scope="col">外した人の評定</th><th scope="col">MAVeRD</th><th scope="col">人の絶対誤差</th><th scope="col">MAVeRDの絶対誤差</th></tr></thead>
+<tbody>{% for r in sample.rotations %}<tr><th scope="row">{{ r.role }}</th><td>{{ signed(r.reference) }}</td><td>{{ signed(r.human) }}</td><td>{{ signed(r.model) }}</td><td>{{ num(r.human_error) }}</td><td>{{ num(r.model_error) }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endif %}
+<p class="small">システムはP25の同じ5試行平均を使い、SMAは3時点、MAVeRDは減衰率0.8・保持履歴3です。全体は場面数に応じて集計しています。1場面の3通りには共通の回答が含まれ、相関には会話やペアによる水準差も入ります。人の誤差は個人差の目安です。</p>
+{% else %}<p>P25の生出力・SMA・MAVeRDと参加者の評定が共通する場面がありません。</p>{% endif %}
+</section>
+{% endif %}
+
+{% if dynamics is defined %}{% include "participant_dynamics.html" %}{% endif %}
+{% if sustained is defined %}{% include "participant_sustained.html" %}{% endif %}
+{% if alerts is defined %}{% include "participant_alerts.html" %}{% endif %}
+<section class="method" id="method">
+<h2>集計方法</h2>
+<ul>
+<li>1点は「会話 × 評価対象ペア × 評定時点」です。対象は6人間発話ごとの参加者評定で、3人の回答がそろった点を使います。3人未満のため除外した点は全体で {{ overall.skipped }} 点です。</li>
+<li>回答幅は3人の最高点 − 最低点です。標本標準偏差も評定時点ごとに3人で計算してから平均しました。正負の混在は、同じ点で0より大きい回答と0より小さい回答が両方ある場合です。</li>
+<li>当事者 − 第三者が正なら、その点では当事者2人の平均の方が高いことを表します。平均絶対差は差の向きを無視した大きさ、ピアソン相関は対応する値の並び方を示します。</li>
+<li>当事者2人のCohenのκは、ペア名の左・右の当事者を列に取り、各列のカテゴリ比率から偶然一致を求めます。参加者3人のFleissのκは、3人の回答を合わせたカテゴリ比率から偶然一致を求めます。「点数一致」は元の0.1刻みの点数をカテゴリとし、「符号一致」は負（0未満）・中立（0）・正（0超）の3カテゴリを使います。一致率は、Cohenでは当事者2人が一致した項目の割合、Fleissでは項目ごとの3つの回答者の組のうち一致した割合の平均です。カテゴリが1種類だけで偶然一致率が1になるとκは算出できません。</li>
+<li>全体は会話別平均の等重み平均ではなく、6会話の全点をまとめた集計です。会話ごとの点数が異なるため、点数の多い会話ほど全体値に反映されます。第三者の評定も参加者の主観を含みます。</li>
+</ul>
+</section>
+</main>
+<script>
+for (const filter of document.querySelectorAll('[data-pair-filter]')) {
+    const rows = filter.closest('details').querySelectorAll('tr[data-pair]');
+    filter.addEventListener('change', () => {
+        for (const row of rows) row.hidden = !!filter.value && row.dataset.pair !== filter.value;
+    });
+}
+</script>
+</body>
+</html>

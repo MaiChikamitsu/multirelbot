@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>動画の区間プレーヤー</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+<main>
+  <header><h1>動画の区間プレーヤー</h1></header>
+  <div class="workspace">
+    <section class="player-panel" aria-label="動画プレーヤー">
+      <label for="file" class="file-label">動画ファイルを選択</label>
+      <input id="file" type="file" accept=".move,.mov,.mp4,.m4v,.webm,video/*">
+      <div class="screen">
+        <video id="video" playsinline preload="metadata" aria-label="選択した動画" hidden></video>
+        <p id="empty">.MOVE / .MOV などの動画を選択してください</p>
+      </div>
+      <p id="media-status" role="status"></p>
+      <fieldset id="playback" disabled>
+        <legend>再生操作</legend>
+        <div class="timeline">
+          <input id="position" type="range" min="0" max="0" step="any" value="0" aria-label="区間内の再生位置">
+          <output id="time">0:00 / 0:00</output>
+        </div>
+        <div class="actions">
+          <button id="previous">前の区間</button>
+          <button id="play" class="primary">再生</button>
+          <button id="next">次の区間</button>
+          <button id="restart">区間の先頭から</button>
+        </div>
+        <div class="actions offsets">
+          <button id="early">現在位置 −1 秒</button>
+          <button id="late">現在位置 ＋1 秒</button>
+          <label class="toggle"><input id="repeat" type="checkbox"> この区間を繰り返す</label>
+        </div>
+        <div class="actions offsets">
+          <label for="speed">再生速度</label>
+          <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1" aria-valuetext="1倍速">
+          <output id="speed-value" for="speed">1倍速</output>
+        </div>
+      </fieldset>
+    </section>
+    <section class="transcript-panel" aria-label="文字起こし">
+      <label for="transcript" class="file-label">文字起こし</label>
+      <p id="transcript-help">Enter で再生・一時停止、Shift + Enter で改行</p>
+      <div class="transcript-editor">
+        <div class="line-gutter index-gutter" aria-hidden="true"><pre id="transcript-indices">1</pre></div>
+        <div class="line-gutter" aria-hidden="true"><pre id="transcript-lines">1</pre></div>
+        <textarea id="transcript" wrap="off" aria-describedby="transcript-help" placeholder="動画を見ながら文字起こしを入力"></textarea>
+      </div>
+    </section>
+    <section class="markers-panel" aria-label="区間設定">
+      <form id="markers">
+        <label for="memo">区切りのメモ</label>
+        <p id="memo-help">開始時刻と、各区間の終了時刻を1行ずつ入力します。最終行に「最後まで」と書くと、動画の末尾まで再生できます。</p>
+        <textarea id="memo" rows="7" spellcheck="false" aria-describedby="memo-help" placeholder="スタート 0:23&#10;1. 0:43&#10;2. 0:52&#10;3. 2:02"></textarea>
+        <button class="primary" type="submit">区切りを反映</button>
+        <p id="memo-status" role="status"></p>
+      </form>
+      <h2>区間一覧</h2>
+      <p id="segment-empty">動画を読み込むと区間が表示されます。</p>
+      <ol id="segments" aria-label="再生区間"></ol>
+    </section>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "step": 6,
+  "gamma": 0.95,
+  "max_history_sessions": 6,
+  "missing": "leave score missing; advance utterance history without updating score"
+}

@@ -1,0 +1,1 @@
+{"ratings":[{"round":1,"scores":{"A-B":0.7,"A-C":null,"B-C":null}}]}
